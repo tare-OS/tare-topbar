@@ -19,7 +19,7 @@ Four top-bar extensions joined into one, with one settings window.</p>
 
 </div>
 
-> **Tare Topbar is unofficial and is maintained on its own.** The authors of the extensions it joins did not make it and do not support it. Please report problems with it <a href="https://github.com/mordilloSan/tare-topbar/issues">here</a>, not to them.
+> **Tare Topbar is unofficial and is maintained on its own.** The authors of the extensions it joins did not make it and do not support it. Please report problems with it <a href="https://github.com/tare-OS/tare-topbar/issues">here</a>, not to them.
 >
 > Tare Topbar was developed with the help of generative AI. See <a href="#use-of-ai">Use of AI</a>.
 
@@ -67,7 +67,7 @@ Tare Topbar needs GNOME Shell 46 or newer.
 
 Please read and understand what Tare Topbar changes before you install it. Its code was written with generative AI and has been tested on few machines. It runs inside GNOME Shell, the program that draws your desktop, so a fault in it can disturb your whole session.
 
-The <a href="https://github.com/mordilloSan/tare-topbar/commits/main">commits</a> say what each change does and why. If the desktop misbehaves after you turn Tare Topbar on, turn it off from a terminal:
+The <a href="https://github.com/tare-OS/tare-topbar/commits/main">commits</a> say what each change does and why. If the desktop misbehaves after you turn Tare Topbar on, turn it off from a terminal:
 
 ```bash
 gnome-extensions disable tare-topbar@tare-os
@@ -119,7 +119,7 @@ journalctl -f -o cat /usr/bin/gnome-shell
 
 ## Reporting problems
 
-Please report problems with Tare Topbar, and ask about it, in its <a href="https://github.com/mordilloSan/tare-topbar/issues">issue tracker</a>. Please don't take them to the projects under <a href="#credits">Credits</a>: their authors have nothing to do with Tare Topbar.
+Please report problems with Tare Topbar, and ask about it, in its <a href="https://github.com/tare-OS/tare-topbar/issues">issue tracker</a>. Please don't take them to the projects under <a href="#credits">Credits</a>: their authors have nothing to do with Tare Topbar.
 
 Say which GNOME Shell you have (`gnome-shell --version`), which part the problem is in and which other extensions are on. The shell's log helps. Run this after the problem happened:
 
@@ -129,7 +129,7 @@ journalctl -b -o cat /usr/bin/gnome-shell
 
 ### Security problems
 
-Please don't report a security problem in a public issue. Use GitHub's <a href="https://github.com/mordilloSan/tare-topbar/security/advisories/new">private vulnerability reporting</a>, so that only the maintainer sees the report until a fixed release is out. <a href="SECURITY.md">SECURITY.md</a> says what to put in it.
+Please don't report a security problem in a public issue. Use GitHub's <a href="https://github.com/tare-OS/tare-topbar/security/advisories/new">private vulnerability reporting</a>, so that only the maintainer sees the report until a fixed release is out. <a href="SECURITY.md">SECURITY.md</a> says what to put in it.
 
 ## Memory
 
