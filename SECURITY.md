@@ -11,7 +11,7 @@ issue that may already be resolved.
 Please do not disclose suspected vulnerabilities in a public issue, pull
 request, or discussion.
 
-Use GitHub's [private vulnerability reporting](https://github.com/mordilloSan/tare-topbar/security/advisories/new)
+Use GitHub's [private vulnerability reporting](https://github.com/tare-OS/tare-topbar/security/advisories/new)
 to submit a report. Include, where possible:
 
 - A description of the vulnerability and its potential impact.
