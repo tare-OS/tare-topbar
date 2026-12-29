@@ -1139,6 +1139,10 @@ msgstr "Symbolgröße"
 msgid "Desaturation"
 msgstr "Entsättigung"
 
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Lädt"
+
 #~ msgid "Spacing between icons (min: 0, max: 20)"
 #~ msgstr "Symbolabstand (min: 0, max: 20)"
 

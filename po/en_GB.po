@@ -1021,3 +1021,7 @@ msgstr "Contrast"
 # Machine translation, not reviewed.
 msgid "Custom Icons"
 msgstr "Custom Icons"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Charging"

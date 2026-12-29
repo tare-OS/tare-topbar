@@ -3,6 +3,7 @@ import Clutter from 'gi://Clutter';
 import GObject from 'gi://GObject';
 import St from 'gi://St';
 import * as Config from 'resource:///org/gnome/shell/misc/config.js';
+import {gettext as _} from 'resource:///org/gnome/shell/extensions/extension.js';
 
 import {CircleBatteryIcon} from './circleBatteryIconWidget.js';
 
@@ -40,6 +41,7 @@ export const BatterySetWidget = GObject.registerClass({
 
             this._battery1BatteryBox.add_child(this._battery1BatteryIcon);
             this._battery1BatteryBox.add_child(this._battery1PercentageLabel);
+            this._battery1StatusLabel = this._addStatusLabel(this._battery1BatteryBox);
             this._battery1BatteryIcon.updateValues(0, false);
             this.add_child(this._battery1BatteryBox);
         }
@@ -58,6 +60,7 @@ export const BatterySetWidget = GObject.registerClass({
             this._battery2PercentageLabel.add_style_class_name(labelStyleClass);
             this._battery2BatteryBox.add_child(this._battery2BatteryIcon);
             this._battery2BatteryBox.add_child(this._battery2PercentageLabel);
+            this._battery2StatusLabel = this._addStatusLabel(this._battery2BatteryBox);
             this._battery2BatteryIcon.updateValues(0, false);
             this.add_child(this._battery2BatteryBox);
         }
@@ -76,6 +79,7 @@ export const BatterySetWidget = GObject.registerClass({
             this._battery3PercentageLabel.add_style_class_name(labelStyleClass);
             this._battery3BatteryBox.add_child(this._battery3BatteryIcon);
             this._battery3BatteryBox.add_child(this._battery3PercentageLabel);
+            this._battery3StatusLabel = this._addStatusLabel(this._battery3BatteryBox);
             this._battery3BatteryIcon.updateValues(0, false);
             this.add_child(this._battery3BatteryBox);
         }
@@ -92,6 +96,18 @@ export const BatterySetWidget = GObject.registerClass({
         );
     }
 
+    // Tare Topbar: says in words, under the level, that a battery charges.
+    _addStatusLabel(box) {
+        const label = new St.Label({
+            text: _('Charging'),
+            style_class: 'bbm-battery-status-label',
+            x_align: Clutter.ActorAlign.CENTER,
+            visible: false,
+        });
+        box.add_child(label);
+        return label;
+    }
+
     _updateProps(props) {
         if (this._config.battery1Icon) {
             if (this._config.battery1ShowOnDisconnect ||
@@ -100,6 +116,7 @@ export const BatterySetWidget = GObject.registerClass({
                 this._battery1PercentageLabel.text =
                     props.battery1Level === 0 && this._config.battery1ShowOnDisconnect
                         ? '' : `${props.battery1Level}%`;
+                this._battery1StatusLabel.visible = props.battery1Status === 'charging';
                 this._battery1BatteryBox.visible = true;
             } else {
                 this._battery1BatteryBox.visible = false;
@@ -113,6 +130,7 @@ export const BatterySetWidget = GObject.registerClass({
                 this._battery2PercentageLabel.text =
                     props.battery2Level === 0 && this._config.battery2ShowOnDisconnect
                         ? '' : `${props.battery2Level}%`;
+                this._battery2StatusLabel.visible = props.battery2Status === 'charging';
                 this._battery2BatteryBox.visible = true;
             } else {
                 this._battery2BatteryBox.visible = false;
@@ -126,6 +144,7 @@ export const BatterySetWidget = GObject.registerClass({
                 this._battery3PercentageLabel.text =
                     props.battery3Level === 0 && this._config.battery3ShowOnDisconnect
                         ? '' : `${props.battery3Level}%`;
+                this._battery3StatusLabel.visible = props.battery3Status === 'charging';
                 this._battery3BatteryBox.visible = true;
             } else {
                 this._battery3BatteryBox.visible = false;

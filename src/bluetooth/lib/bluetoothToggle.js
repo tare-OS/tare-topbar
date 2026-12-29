@@ -14,6 +14,7 @@ import {PanelButtonSingleDevice} from './panelButtonSingleDevice.js';
 import {PanelButtonMultiDevice} from './panelButtonMultiDevice.js';
 import {HideBackgroundApps} from './hideBackgroundApps.js';
 import {UpowerClient} from './upower/upowerDevice.js';
+import {ChargingMonitor} from './charging.js';
 import {supportedIcons} from './widgets/iconGroups.js';
 import {
     isDarkMode, adjustColorLuminanceToRgba, getAccentColor, hexToColor
@@ -54,6 +55,8 @@ export const BluetoothBatteryMeter = GObject.registerClass({
         this.connectedColor = '#8fbbf0';
         this._indicatorBox = null;
         this.isBudsLinkInstalled = false;
+        // Tare Topbar: tells the items below which devices charge.
+        this.chargingMonitor = new ChargingMonitor();
         this._pullDevicesFromGsetting();
         this.gIcon = iconName => Gio.icon_new_for_string(
             `${this.extPath}/icons/hicolor/scalable/actions/${iconName}`);
@@ -724,6 +727,8 @@ export const BluetoothBatteryMeter = GObject.registerClass({
             this._deviceItems.forEach(item => item.destroy());
             this._deviceItems.clear();
         }
+        this.chargingMonitor?.destroy();
+        this.chargingMonitor = null;
         this.enhancedDeviceManager?.destroy();
         this.enhancedDeviceManager = null;
         this._unmonitorBudsLinkInstallation();

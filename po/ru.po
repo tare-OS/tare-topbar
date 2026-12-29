@@ -1096,3 +1096,7 @@ msgstr "Компактный режим"
 # Machine translation, not reviewed.
 msgid "Puts tray indicators closer together"
 msgstr "Располагает значки в трее ближе друг к другу"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Зарядка"

@@ -5,6 +5,7 @@ import System from 'system';
 
 import { runAll } from './lib/assert.js';
 
+import './Charging.test.js';
 import './Modules.test.js';
 import './Pacer.test.js';
 import './PanelStyle.test.js';

@@ -1010,3 +1010,7 @@ msgstr "سایه‌روشن"
 # Machine translation, not reviewed.
 msgid "Custom Icons"
 msgstr "نقشک‌های سفارشی"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "در حال شارژ شدن"

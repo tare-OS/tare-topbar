@@ -44,3 +44,10 @@ starts with "Tare Topbar:".
   devices. `destroy()` syncs the toggle for each device it destroys, and the sync gave a
   device that was still connected a new GATT device or a new BudsLink client, which nothing
   destroyed: one more each time a setting of those devices changed.
+- `lib/charging.js` (new), `lib/bluetoothToggle.js`, the three widget managers,
+  `lib/upower/upowerDevice.js`, `lib/widgets` and `stylesheet.css`: a device that charges has a
+  bolt on its icon in the top bar, on its circle in the hover menu, with the word under the
+  level, and on its battery in Quick Settings. BlueZ gives only the level, so the state comes
+  from UPower, which has the Bluetooth address of the device as its serial number. Upstream read
+  no state for Bluetooth devices, did not pass on the one of UPower devices, could not draw it
+  in the top bar, and never called the code that draws it in the circle.

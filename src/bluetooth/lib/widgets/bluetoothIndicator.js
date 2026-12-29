@@ -98,14 +98,16 @@ export const BluetoothIndicator = GObject.registerClass({
                 (bind, source) => [true, !(source <= 0)], null);
         }
 
+        const updateValues = () => {
+            this._levelWidget?.updateValues(this._manager.batteryPercentage, this._manager.charging);
+        };
         this._manager.connectObject(
-            'notify::batteryPercentage', () => {
-                this._levelWidget?.updateValues(this._manager.batteryPercentage);
-            },
+            'notify::batteryPercentage', updateValues,
+            'notify::charging', updateValues,
             this
         );
 
-        this._levelWidget.updateValues(this._manager.batteryPercentage);
+        updateValues();
 
         if (this._indicatorWithText && this._indicatorMode === 2)
             this._addTextToIndicator();

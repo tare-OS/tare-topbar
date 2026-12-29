@@ -1098,6 +1098,10 @@ msgstr "Simge Boyutu"
 msgid "Desaturation"
 msgstr "Doygunluğu Azaltma"
 
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Şarj oluyor"
+
 #~ msgid "Spacing between icons (min: 0, max: 20)"
 #~ msgstr "Simgeler arasında boşluk (az: 0, çok: 20)"
 

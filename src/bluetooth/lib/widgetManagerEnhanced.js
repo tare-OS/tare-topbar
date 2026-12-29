@@ -8,12 +8,16 @@ import {BluetoothPopupMenuItem} from './widgets/bluetoothPopupMenu.js';
 import {BluetoothPopupSubMenuItem} from './widgets/bluetoothPopupSubMenu.js';
 import {OnHoverMenu} from './widgets/onHoverMenu.js';
 import {MultimodeIndicator} from './widgets/multimodeIndicator.js';
+import {isLevelCharging} from './charging.js';
 
 export const WidgetManagerEnhanced = GObject.registerClass({
     GTypeName: 'TareTopbarBluetooth_WidgetManagerEnhanced',
     Properties: {
         'batteryPercentage': GObject.ParamSpec.int('batteryPercentage', '', 'Battery Percentage',
             GObject.ParamFlags.READWRITE, 0, 100, 0),
+        // Tare Topbar: the indicator draws a bolt while this is true.
+        'charging': GObject.ParamSpec.boolean('charging', '', 'Charging',
+            GObject.ParamFlags.READWRITE, false),
     },
 }, class WidgetManagerEnhanced extends GObject.Object {
     _init(toggle, device, qsLevelEnabled, indicatorMode, deviceIcon, enhancedDeviceProps) {
@@ -131,12 +135,14 @@ export const WidgetManagerEnhanced = GObject.registerClass({
                 'properties-changed', () => {
                     const battProps = this._dataHandler.getProps();
                     this.batteryPercentage  = battProps.computedBatteryLevel;
+                    this.charging = isLevelCharging(battProps);
                 },
                 this
             );
 
             const battProps = this._dataHandler.getProps();
             this.batteryPercentage  = battProps.computedBatteryLevel;
+            this.charging = isLevelCharging(battProps);
 
             if (this.toggle.panelButton && !this.isUnlockSession) {
                 this._popupMenuWidgetItem =

@@ -1041,3 +1041,7 @@ msgstr "الوضع المدمج"
 # Machine translation, not reviewed.
 msgid "Puts tray indicators closer together"
 msgstr "يقرّب أيقونات الحافة بعضها من بعض"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "يشحن"

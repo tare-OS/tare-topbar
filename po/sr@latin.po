@@ -546,6 +546,10 @@ msgstr "Veličina ikonica"
 msgid "Desaturation"
 msgstr "Smanjenje zasićenosti"
 
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Puni se"
+
 #~ msgid "Spacing between icons (min: 0, max: 20)"
 #~ msgstr "Razmak između ikona (min: 0, maks: 20)"
 

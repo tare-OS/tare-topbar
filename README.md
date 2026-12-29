@@ -48,6 +48,8 @@ Settings are not carried over from those extensions. Tare Topbar keeps its own, 
 
 Tare Dock in Panel mode takes the top bar's contents into the dock, tray icons included. Tare Topbar's tray is what puts them there, so it replaces AppIndicator for the dock too.
 
+The bar itself is off the screen then, so hiding and the see-through look wait. They start again when you turn Panel mode off. Their switches stay as you set them.
+
 ## How it differs from the extensions it joins
 
 The see-through bar is new code. The other three parts are the code of their projects, copied into `src/hide`, `src/tray` and `src/bluetooth` as their authors wrote it. The `UPSTREAM.md` in each of those folders names the commit the code was copied from.

@@ -1239,3 +1239,7 @@ msgstr "Rozmiar ikon"
 # Machine translation, not reviewed.
 msgid "Desaturation"
 msgstr "Zmniejszenie nasycenia"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Ładowanie"

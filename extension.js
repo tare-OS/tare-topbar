@@ -1,11 +1,12 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
 
+import GLib from 'gi://GLib';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import { Extension } from 'resource:///org/gnome/shell/extensions/extension.js';
 import { ExtensionState } from 'resource:///org/gnome/shell/misc/extensionUtils.js';
 
-import { HOLDING_STATES, MODULES, modulesToRun } from './src/core/Modules.js';
+import { DOCK_UUID, HOLDING_STATES, MODULES, modulesToRun } from './src/core/Modules.js';
 import { TransparencyModule } from './src/modules/TransparencyModule.js';
 import { HideModule } from './src/modules/HideModule.js';
 import { TrayModule } from './src/modules/TrayModule.js';
@@ -26,6 +27,7 @@ export default class TareTopbarExtension extends Extension {
         this._modules = new Map();
         this._running = new Set();
         this._settings = null;
+        this._barReturnedId = 0;
     }
 
     enable() {
@@ -38,6 +40,9 @@ export default class TareTopbarExtension extends Extension {
         // A part stays off while the extension it replaces is on.
         Main.extensionManager.connectObject('extension-state-changed', sync, this);
 
+        // Tare Dock in Panel mode takes the bar off the screen.
+        Main.layoutManager.panelBox.connectObject('notify::translation-y', () => this._onBarMoved(), this);
+
         this._sync();
     }
 
@@ -49,6 +54,8 @@ export default class TareTopbarExtension extends Extension {
         this._settings.disconnectObject(this);
         Main.sessionMode.disconnectObject(this);
         Main.extensionManager.disconnectObject(this);
+        Main.layoutManager.panelBox.disconnectObject(this);
+        this._forgetBarReturned();
 
         for (const id of [...this._running].reverse()) this._stop(id);
         this._settings = null;
@@ -61,11 +68,40 @@ export default class TareTopbarExtension extends Extension {
             uuid !== this.uuid && holding.includes(manager.lookup(uuid)?.state));
     }
 
+    // The dock moves the bar away before it takes the bar's height, and gives the height back
+    // before it moves the bar back. So where the bar is, and not the dock's setting, says when
+    // the dock has it.
+    _isBarInDock() {
+        return Main.layoutManager.panelBox.translation_y !== 0 && this._activeExtensions().includes(DOCK_UUID);
+    }
+
+    // The parts that work on the bar stop at once, while it still has its height: they put it
+    // back in place, and size the hot corner by it. They start later, because the dock gives
+    // the bar back for a moment each time it is made again, when it changes sides for one.
+    _onBarMoved() {
+        this._forgetBarReturned();
+        if (this._isBarInDock()) {
+            this._sync();
+            return;
+        }
+        this._barReturnedId = GLib.idle_add(GLib.PRIORITY_DEFAULT_IDLE, () => {
+            this._barReturnedId = 0;
+            this._sync();
+            return GLib.SOURCE_REMOVE;
+        });
+    }
+
+    _forgetBarReturned() {
+        if (this._barReturnedId) GLib.source_remove(this._barReturnedId);
+        this._barReturnedId = 0;
+    }
+
     _sync() {
         if (!this._settings) return;
         const wanted = modulesToRun({
             isOn: key => this._settings.get_boolean(key),
             isLocked: Main.sessionMode.isLocked,
+            isBarInDock: this._isBarInDock(),
             activeExtensions: this._activeExtensions(),
         });
 

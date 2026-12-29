@@ -1088,6 +1088,10 @@ msgstr "Kompaktní režim"
 msgid "Puts tray indicators closer together"
 msgstr "Umístí ikony v oznamovací oblasti blíže k sobě"
 
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Nabíjí se"
+
 #~ msgid "Opacity (min: 0, max: 255)"
 #~ msgstr "Neprůhlednost (min: 0, max: 255)"
 

@@ -1081,3 +1081,7 @@ msgstr "Talha de las icònas"
 # Machine translation, not reviewed.
 msgid "Desaturation"
 msgstr "Dessaturacion"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "En carga"

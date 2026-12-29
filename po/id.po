@@ -1060,6 +1060,10 @@ msgstr "Kontras"
 msgid "Custom Icons"
 msgstr "Ikon Khusus"
 
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Mengisi"
+
 #~ msgid "Reported from enhanced device service"
 #~ msgstr "Dilaporkan dari layanan perangkat yang ditingkatkan"
 

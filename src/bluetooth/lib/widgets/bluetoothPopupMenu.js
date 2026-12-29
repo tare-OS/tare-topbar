@@ -177,13 +177,25 @@ export const BluetoothPopupMenuItem = GObject.registerClass({
                 GObject.BindingFlags.SYNC_CREATE,
                 (bind, source) => [true, this._qsLevelEnabled && source > 0], null);
 
-            this._manager.bind_property_full('batteryPercentage',
-                this._batteryIcon, 'icon-name',
-                GObject.BindingFlags.SYNC_CREATE,
-                (bind, source) => [true, source <= 0 ? ''
-                    : `battery-level-${10 * Math.floor(source / 10)}-symbolic`],
-                null);
+            // Tare Topbar: the icon also says whether the device charges.
+            this._manager.connectObject(
+                'notify::batteryPercentage', () => this._updateBatteryIcon(),
+                'notify::charging', () => this._updateBatteryIcon(),
+                this
+            );
+            this._updateBatteryIcon();
         }
+    }
+
+    _updateBatteryIcon() {
+        const {batteryPercentage, charging} = this._manager;
+        const level = 10 * Math.floor(batteryPercentage / 10);
+        // Tare Topbar: icon themes call the one for 100% "charged" and have no "charging" one.
+        let state = '';
+        if (charging)
+            state = level === 100 ? '-charged' : '-charging';
+        this._batteryIcon.icon_name = batteryPercentage <= 0 ? ''
+            : `battery-level-${level}${state}-symbolic`;
     }
 
     async _toggleConnected() {

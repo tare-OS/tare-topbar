@@ -539,3 +539,7 @@ msgstr "சின்ன அளவு"
 # Machine translation, not reviewed.
 msgid "Desaturation"
 msgstr "நிறச்செறிவு குறைப்பு"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "சார்ஜ் ஆகிறது"

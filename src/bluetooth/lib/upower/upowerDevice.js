@@ -69,6 +69,8 @@ const UpowerDevice = GObject.registerClass({
         const percentage = this._proxy.get_cached_property('Percentage').unpack();
         const state = this._proxy.get_cached_property('State').unpack();
         const isValidBatteryState = state !== UPower.DeviceState.UNKNOWN;
+        // Tare Topbar: upstream read the state and did not pass it on.
+        const charging = state === UPower.DeviceState.CHARGING;
 
         let alias, icon;
         let deviceProp = {};
@@ -111,11 +113,11 @@ const UpowerDevice = GObject.registerClass({
 
         if (showDevice && !device) {
             device = new WidgetManagerUPower(this._toggle, this._path, alias,
-                icon, percentage);
+                icon, percentage, charging);
 
             this._upowerClientObj._deviceWidgets.set(this._path, device);
         } else if (showDevice && device) {
-            device.updatePercentage(percentage);
+            device.update(percentage, charging);
         } else if (!showDevice && device) {
             device?.destroy();
             device = null;

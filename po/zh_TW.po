@@ -1058,3 +1058,7 @@ msgstr "圖示大小"
 # Machine translation, not reviewed.
 msgid "Desaturation"
 msgstr "降低飽和度"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "正在充電"

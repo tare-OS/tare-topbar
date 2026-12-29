@@ -1,0 +1,673 @@
+- `lib/charging.js` (new), `lib/bluetoothToggle.js`, the three widget managers,
+  `lib/upower/upowerDevice.js`, `lib/widgets` and `stylesheet.css`: a device that charges has a
+  bolt on its icon in the top bar, on its circle in the hover menu, with the word under the
+  level, and on its battery in Quick Settings. BlueZ gives only the level, so the state comes
+  from UPower, which has the Bluetooth address of the device as its serial number. Upstream read
+  no state for Bluetooth devices, did not pass on the one of UPower devices, could not draw it
+  in the top bar, and never called the code that draws it in the circle.
+
+diff --git a/src/bluetooth/lib/bluetoothToggle.js b/src/bluetooth/lib/bluetoothToggle.js
+index dbcbcc2..42d2656 100644
+--- a/src/bluetooth/lib/bluetoothToggle.js
++++ b/src/bluetooth/lib/bluetoothToggle.js
+@@ -14,6 +14,7 @@ import {PanelButtonSingleDevice} from './panelButtonSingleDevice.js';
+ import {PanelButtonMultiDevice} from './panelButtonMultiDevice.js';
+ import {HideBackgroundApps} from './hideBackgroundApps.js';
+ import {UpowerClient} from './upower/upowerDevice.js';
++import {ChargingMonitor} from './charging.js';
+ import {supportedIcons} from './widgets/iconGroups.js';
+ import {
+     isDarkMode, adjustColorLuminanceToRgba, getAccentColor, hexToColor
+@@ -54,6 +55,8 @@ export const BluetoothBatteryMeter = GObject.registerClass({
+         this.connectedColor = '#8fbbf0';
+         this._indicatorBox = null;
+         this.isBudsLinkInstalled = false;
++        // Tare Topbar: tells the items below which devices charge.
++        this.chargingMonitor = new ChargingMonitor();
+         this._pullDevicesFromGsetting();
+         this.gIcon = iconName => Gio.icon_new_for_string(
+             `${this.extPath}/icons/hicolor/scalable/actions/${iconName}`);
+@@ -724,6 +727,8 @@ export const BluetoothBatteryMeter = GObject.registerClass({
+             this._deviceItems.forEach(item => item.destroy());
+             this._deviceItems.clear();
+         }
++        this.chargingMonitor?.destroy();
++        this.chargingMonitor = null;
+         this.enhancedDeviceManager?.destroy();
+         this.enhancedDeviceManager = null;
+         this._unmonitorBudsLinkInstallation();
+diff --git a/src/bluetooth/lib/charging.js b/src/bluetooth/lib/charging.js
+new file mode 100644
+index 0000000..14bfe0e
+--- /dev/null
++++ b/src/bluetooth/lib/charging.js
+@@ -0,0 +1,108 @@
++'use strict';
++// Tare Topbar: this file is not upstream's. BlueZ knows the battery level of a device but not
++// whether it charges. UPower knows, for the devices whose driver tells the kernel, and gives
++// the Bluetooth address of such a device as its serial number.
++import Gio from 'gi://Gio';
++import GLib from 'gi://GLib';
++import GObject from 'gi://GObject';
++
++const BUS = 'org.freedesktop.UPower';
++const U_PATH = '/org/freedesktop/UPower';
++const U_IFACE = 'org.freedesktop.UPower';
++const UD_IFACE = 'org.freedesktop.UPower.Device';
++const PROPS_IFACE = 'org.freedesktop.DBus.Properties';
++// UPower.DeviceState.CHARGING
++const STATE_CHARGING = 1;
++
++// Whether the battery that computedBatteryLevel was taken from charges. The case (battery 3)
++// only counts when the level is not that of an earbud.
++export function isLevelCharging(props) {
++    const level = props.computedBatteryLevel;
++    if (!level)
++        return false;
++    const shown = [1, 2].filter(n => props[`battery${n}Level`] === level);
++    if (shown.length === 0 && props.battery3Level === level)
++        shown.push(3);
++    return shown.some(n => props[`battery${n}Status`] === 'charging');
++}
++
++// 'changed': what isCharging() answers may have changed.
++export const ChargingMonitor = GObject.registerClass({
++    GTypeName: 'TareTopbarBluetooth_ChargingMonitor',
++    Signals: {'changed': {}},
++}, class ChargingMonitor extends GObject.Object {
++    _init(connection = Gio.DBus.system) {
++        super._init();
++        this._connection = connection;
++        this._cancellable = new Gio.Cancellable();
++        this._devices = new Map();
++        this._signalIds = [
++            connection.signal_subscribe(BUS, PROPS_IFACE, 'PropertiesChanged', null, UD_IFACE,
++                Gio.DBusSignalFlags.NONE, (_, sender, path, iface, signal, params) => {
++                    const state = params.deep_unpack()[1]['State']?.unpack();
++                    const device = this._devices.get(path);
++                    if (device && state !== undefined && device.state !== state) {
++                        device.state = state;
++                        this.emit('changed');
++                    }
++                }),
++            connection.signal_subscribe(BUS, U_IFACE, null, U_PATH, null,
++                Gio.DBusSignalFlags.NONE, (_, sender, path, iface, signal, params) => {
++                    if (signal === 'DeviceAdded')
++                        this._addDevice(params.deep_unpack()[0]);
++                    else if (signal === 'DeviceRemoved' && this._devices.delete(params.deep_unpack()[0]))
++                        this.emit('changed');
++                }),
++        ];
++        this._watchId = Gio.bus_watch_name_on_connection(connection, BUS,
++            Gio.BusNameWatcherFlags.NONE,
++            () => this._call(U_PATH, U_IFACE, 'EnumerateDevices', null,
++                ([paths]) => paths.forEach(path => this._addDevice(path))),
++            () => {
++                this._devices.clear();
++                this.emit('changed');
++            });
++    }
++
++    // With callbacks and not with await: a change signalled right after an answer would be
++    // handled before the code that waits for the answer, and get lost.
++    _call(path, iface, method, args, onAnswer) {
++        this._connection.call(BUS, path, iface, method, args, null, Gio.DBusCallFlags.NONE, -1,
++            this._cancellable, (connection, result) => {
++                let answer;
++                try {
++                    answer = connection.call_finish(result).deep_unpack();
++                } catch {
++                    // UPower or the device went away meanwhile, or destroy() ran.
++                    return;
++                }
++                onAnswer(answer);
++            });
++    }
++
++    _addDevice(path) {
++        this._call(path, PROPS_IFACE, 'GetAll', new GLib.Variant('(s)', [UD_IFACE]), ([props]) => {
++            const address = props['Serial']?.unpack().toLowerCase();
++            if (!address)
++                return;
++            this._devices.set(path, {address, state: props['State']?.unpack()});
++            this.emit('changed');
++        });
++    }
++
++    isCharging(address) {
++        const wanted = address?.toLowerCase();
++        return [...this._devices.values()].some(
++            device => device.address === wanted && device.state === STATE_CHARGING);
++    }
++
++    destroy() {
++        this._cancellable.cancel();
++        this._signalIds.forEach(id => this._connection.signal_unsubscribe(id));
++        this._signalIds = [];
++        if (this._watchId)
++            Gio.bus_unwatch_name(this._watchId);
++        this._watchId = 0;
++        this._devices.clear();
++    }
++});
+diff --git a/src/bluetooth/lib/upower/upowerDevice.js b/src/bluetooth/lib/upower/upowerDevice.js
+index e9d05d2..5ed0374 100644
+--- a/src/bluetooth/lib/upower/upowerDevice.js
++++ b/src/bluetooth/lib/upower/upowerDevice.js
+@@ -69,6 +69,8 @@ const UpowerDevice = GObject.registerClass({
+         const percentage = this._proxy.get_cached_property('Percentage').unpack();
+         const state = this._proxy.get_cached_property('State').unpack();
+         const isValidBatteryState = state !== UPower.DeviceState.UNKNOWN;
++        // Tare Topbar: upstream read the state and did not pass it on.
++        const charging = state === UPower.DeviceState.CHARGING;
+ 
+         let alias, icon;
+         let deviceProp = {};
+@@ -111,11 +113,11 @@ const UpowerDevice = GObject.registerClass({
+ 
+         if (showDevice && !device) {
+             device = new WidgetManagerUPower(this._toggle, this._path, alias,
+-                icon, percentage);
++                icon, percentage, charging);
+ 
+             this._upowerClientObj._deviceWidgets.set(this._path, device);
+         } else if (showDevice && device) {
+-            device.updatePercentage(percentage);
++            device.update(percentage, charging);
+         } else if (!showDevice && device) {
+             device?.destroy();
+             device = null;
+diff --git a/src/bluetooth/lib/upower/widgetManagerUPower.js b/src/bluetooth/lib/upower/widgetManagerUPower.js
+index 377ef46..a4d329e 100644
+--- a/src/bluetooth/lib/upower/widgetManagerUPower.js
++++ b/src/bluetooth/lib/upower/widgetManagerUPower.js
+@@ -10,9 +10,12 @@ export const WidgetManagerUPower = GObject.registerClass({
+     Properties: {
+         'batteryPercentage': GObject.ParamSpec.int('batteryPercentage', '', 'Battery Percentage',
+             GObject.ParamFlags.READWRITE, 0, 100, 0),
++        // Tare Topbar: the indicator draws a bolt while this is true.
++        'charging': GObject.ParamSpec.boolean('charging', '', 'Charging',
++            GObject.ParamFlags.READWRITE, false),
+     },
+ }, class WidgetManagerUPower extends GObject.Object {
+-    _init(toggle, path, alias, deviceIcon, percentage) {
++    _init(toggle, path, alias, deviceIcon, percentage, charging) {
+         super._init();
+         this.toggle = toggle;
+         this.settings = toggle.settings;
+@@ -24,6 +27,7 @@ export const WidgetManagerUPower = GObject.registerClass({
+         this.isUnlockSession = this.widgetInfo.isUnlockSession;
+         this.hoverModeEnabled = toggle.hoverModeEnabled;
+         this.batteryPercentage = percentage;
++        this.charging = charging;
+         this.indicatorMode = 2;
+         this._dconfig = createConfig();
+         this._dprops = createProperties();
+@@ -32,14 +36,17 @@ export const WidgetManagerUPower = GObject.registerClass({
+         this._dconfig.albumArtIcon = this.deviceIcon;
+         this._dprops.computedBatteryLevel = this.batteryPercentage;
+         this._dprops.battery1Level = this.batteryPercentage;
++        this._dprops.battery1Status = charging ? 'charging' : 'not-reported';
+         this._dataHandler = new DataHandler(this._dconfig, this._dprops);
+         this._updateUI();
+     }
+ 
+-    updatePercentage(percentage) {
+-        if (this.batteryPercentage === percentage)
++    update(percentage, charging) {
++        if (this.batteryPercentage === percentage && this.charging === charging)
+             return;
+         this.batteryPercentage = percentage;
++        this.charging = charging;
++        this._dprops.battery1Status = charging ? 'charging' : 'not-reported';
+         this._dprops.computedBatteryLevel = percentage;
+         this._dprops.battery1Level = percentage;
+         this._dataHandler?.setProps(this._dprops);
+diff --git a/src/bluetooth/lib/widgetManagerBluez.js b/src/bluetooth/lib/widgetManagerBluez.js
+index 5cb62fe..710bff7 100644
+--- a/src/bluetooth/lib/widgetManagerBluez.js
++++ b/src/bluetooth/lib/widgetManagerBluez.js
+@@ -14,6 +14,9 @@ export const WidgetManagerBluez = GObject.registerClass({
+     Properties: {
+         'batteryPercentage': GObject.ParamSpec.int('batteryPercentage', '', 'Battery Percentage',
+             GObject.ParamFlags.READWRITE, 0, 100, 0),
++        // Tare Topbar: the indicator draws a bolt while this is true.
++        'charging': GObject.ParamSpec.boolean('charging', '', 'Charging',
++            GObject.ParamFlags.READWRITE, false),
+     },
+ }, class WidgetManagerBluez extends GObject.Object {
+     _init(toggle, device, batteryReported, qsLevelEnabled, indicatorMode, deviceIcon) {
+@@ -35,6 +38,11 @@ export const WidgetManagerBluez = GObject.registerClass({
+         this._config = createConfig();
+         this._props = createProperties();
+ 
++        // Tare Topbar: BlueZ gives the level only; whether the device charges comes from UPower.
++        this._chargingMonitor = toggle.chargingMonitor;
++        this._chargingMonitor.connectObject('changed', () => this._updateCharging(), this);
++        this._updateCharging();
++
+         this._checkLateBluezBatteryReporting();
+ 
+         if (!this.toggle.modifyQuickSettings)
+@@ -82,6 +90,15 @@ export const WidgetManagerBluez = GObject.registerClass({
+         this._updateDataHandler();
+     }
+ 
++    _updateCharging() {
++        const charging = this._chargingMonitor.isCharging(this.device.address);
++        if (this.charging === charging)
++            return;
++        this.charging = charging;
++        this._props.battery1Status = charging ? 'charging' : 'not-reported';
++        this._dataHandler?.setProps(this._props);
++    }
++
+     _updateDataHandler() {
+         if (!this._dataHandler && this.device.battery_percentage > 0) {
+             this._config.battery1Icon = this.deviceIcon;
+@@ -244,6 +261,8 @@ export const WidgetManagerBluez = GObject.registerClass({
+         this._stateSignalId = null;
+         this.settings?.disconnectObject(this);
+         this.device?.disconnectObject(this);
++        this._chargingMonitor?.disconnectObject(this);
++        this._chargingMonitor = null;
+         this.disconnectObject(this);
+         this._destroyOnDisconnect();
+         this.popupMenuItem?.destroy();
+diff --git a/src/bluetooth/lib/widgetManagerEnhanced.js b/src/bluetooth/lib/widgetManagerEnhanced.js
+index a578b5c..97c4531 100644
+--- a/src/bluetooth/lib/widgetManagerEnhanced.js
++++ b/src/bluetooth/lib/widgetManagerEnhanced.js
+@@ -8,12 +8,16 @@ import {BluetoothPopupMenuItem} from './widgets/bluetoothPopupMenu.js';
+ import {BluetoothPopupSubMenuItem} from './widgets/bluetoothPopupSubMenu.js';
+ import {OnHoverMenu} from './widgets/onHoverMenu.js';
+ import {MultimodeIndicator} from './widgets/multimodeIndicator.js';
++import {isLevelCharging} from './charging.js';
+ 
+ export const WidgetManagerEnhanced = GObject.registerClass({
+     GTypeName: 'TareTopbarBluetooth_WidgetManagerEnhanced',
+     Properties: {
+         'batteryPercentage': GObject.ParamSpec.int('batteryPercentage', '', 'Battery Percentage',
+             GObject.ParamFlags.READWRITE, 0, 100, 0),
++        // Tare Topbar: the indicator draws a bolt while this is true.
++        'charging': GObject.ParamSpec.boolean('charging', '', 'Charging',
++            GObject.ParamFlags.READWRITE, false),
+     },
+ }, class WidgetManagerEnhanced extends GObject.Object {
+     _init(toggle, device, qsLevelEnabled, indicatorMode, deviceIcon, enhancedDeviceProps) {
+@@ -131,12 +135,14 @@ export const WidgetManagerEnhanced = GObject.registerClass({
+                 'properties-changed', () => {
+                     const battProps = this._dataHandler.getProps();
+                     this.batteryPercentage  = battProps.computedBatteryLevel;
++                    this.charging = isLevelCharging(battProps);
+                 },
+                 this
+             );
+ 
+             const battProps = this._dataHandler.getProps();
+             this.batteryPercentage  = battProps.computedBatteryLevel;
++            this.charging = isLevelCharging(battProps);
+ 
+             if (this.toggle.panelButton && !this.isUnlockSession) {
+                 this._popupMenuWidgetItem =
+diff --git a/src/bluetooth/lib/widgets/batterySetWidget.js b/src/bluetooth/lib/widgets/batterySetWidget.js
+index e273ccf..332dec4 100644
+--- a/src/bluetooth/lib/widgets/batterySetWidget.js
++++ b/src/bluetooth/lib/widgets/batterySetWidget.js
+@@ -3,6 +3,7 @@ import Clutter from 'gi://Clutter';
+ import GObject from 'gi://GObject';
+ import St from 'gi://St';
+ import * as Config from 'resource:///org/gnome/shell/misc/config.js';
++import {gettext as _} from 'resource:///org/gnome/shell/extensions/extension.js';
+ 
+ import {CircleBatteryIcon} from './circleBatteryIconWidget.js';
+ 
+@@ -40,6 +41,7 @@ export const BatterySetWidget = GObject.registerClass({
+ 
+             this._battery1BatteryBox.add_child(this._battery1BatteryIcon);
+             this._battery1BatteryBox.add_child(this._battery1PercentageLabel);
++            this._battery1StatusLabel = this._addStatusLabel(this._battery1BatteryBox);
+             this._battery1BatteryIcon.updateValues(0, false);
+             this.add_child(this._battery1BatteryBox);
+         }
+@@ -58,6 +60,7 @@ export const BatterySetWidget = GObject.registerClass({
+             this._battery2PercentageLabel.add_style_class_name(labelStyleClass);
+             this._battery2BatteryBox.add_child(this._battery2BatteryIcon);
+             this._battery2BatteryBox.add_child(this._battery2PercentageLabel);
++            this._battery2StatusLabel = this._addStatusLabel(this._battery2BatteryBox);
+             this._battery2BatteryIcon.updateValues(0, false);
+             this.add_child(this._battery2BatteryBox);
+         }
+@@ -76,6 +79,7 @@ export const BatterySetWidget = GObject.registerClass({
+             this._battery3PercentageLabel.add_style_class_name(labelStyleClass);
+             this._battery3BatteryBox.add_child(this._battery3BatteryIcon);
+             this._battery3BatteryBox.add_child(this._battery3PercentageLabel);
++            this._battery3StatusLabel = this._addStatusLabel(this._battery3BatteryBox);
+             this._battery3BatteryIcon.updateValues(0, false);
+             this.add_child(this._battery3BatteryBox);
+         }
+@@ -92,6 +96,18 @@ export const BatterySetWidget = GObject.registerClass({
+         );
+     }
+ 
++    // Tare Topbar: says in words, under the level, that a battery charges.
++    _addStatusLabel(box) {
++        const label = new St.Label({
++            text: _('Charging'),
++            style_class: 'bbm-battery-status-label',
++            x_align: Clutter.ActorAlign.CENTER,
++            visible: false,
++        });
++        box.add_child(label);
++        return label;
++    }
++
+     _updateProps(props) {
+         if (this._config.battery1Icon) {
+             if (this._config.battery1ShowOnDisconnect ||
+@@ -100,6 +116,7 @@ export const BatterySetWidget = GObject.registerClass({
+                 this._battery1PercentageLabel.text =
+                     props.battery1Level === 0 && this._config.battery1ShowOnDisconnect
+                         ? '' : `${props.battery1Level}%`;
++                this._battery1StatusLabel.visible = props.battery1Status === 'charging';
+                 this._battery1BatteryBox.visible = true;
+             } else {
+                 this._battery1BatteryBox.visible = false;
+@@ -113,6 +130,7 @@ export const BatterySetWidget = GObject.registerClass({
+                 this._battery2PercentageLabel.text =
+                     props.battery2Level === 0 && this._config.battery2ShowOnDisconnect
+                         ? '' : `${props.battery2Level}%`;
++                this._battery2StatusLabel.visible = props.battery2Status === 'charging';
+                 this._battery2BatteryBox.visible = true;
+             } else {
+                 this._battery2BatteryBox.visible = false;
+@@ -126,6 +144,7 @@ export const BatterySetWidget = GObject.registerClass({
+                 this._battery3PercentageLabel.text =
+                     props.battery3Level === 0 && this._config.battery3ShowOnDisconnect
+                         ? '' : `${props.battery3Level}%`;
++                this._battery3StatusLabel.visible = props.battery3Status === 'charging';
+                 this._battery3BatteryBox.visible = true;
+             } else {
+                 this._battery3BatteryBox.visible = false;
+diff --git a/src/bluetooth/lib/widgets/bluetoothIndicator.js b/src/bluetooth/lib/widgets/bluetoothIndicator.js
+index b2bb7fc..3d53674 100644
+--- a/src/bluetooth/lib/widgets/bluetoothIndicator.js
++++ b/src/bluetooth/lib/widgets/bluetoothIndicator.js
+@@ -98,14 +98,16 @@ export const BluetoothIndicator = GObject.registerClass({
+                 (bind, source) => [true, !(source <= 0)], null);
+         }
+ 
++        const updateValues = () => {
++            this._levelWidget?.updateValues(this._manager.batteryPercentage, this._manager.charging);
++        };
+         this._manager.connectObject(
+-            'notify::batteryPercentage', () => {
+-                this._levelWidget?.updateValues(this._manager.batteryPercentage);
+-            },
++            'notify::batteryPercentage', updateValues,
++            'notify::charging', updateValues,
+             this
+         );
+ 
+-        this._levelWidget.updateValues(this._manager.batteryPercentage);
++        updateValues();
+ 
+         if (this._indicatorWithText && this._indicatorMode === 2)
+             this._addTextToIndicator();
+diff --git a/src/bluetooth/lib/widgets/bluetoothPopupMenu.js b/src/bluetooth/lib/widgets/bluetoothPopupMenu.js
+index d1bbf6d..b729bd1 100644
+--- a/src/bluetooth/lib/widgets/bluetoothPopupMenu.js
++++ b/src/bluetooth/lib/widgets/bluetoothPopupMenu.js
+@@ -177,15 +177,27 @@ export const BluetoothPopupMenuItem = GObject.registerClass({
+                 GObject.BindingFlags.SYNC_CREATE,
+                 (bind, source) => [true, this._qsLevelEnabled && source > 0], null);
+ 
+-            this._manager.bind_property_full('batteryPercentage',
+-                this._batteryIcon, 'icon-name',
+-                GObject.BindingFlags.SYNC_CREATE,
+-                (bind, source) => [true, source <= 0 ? ''
+-                    : `battery-level-${10 * Math.floor(source / 10)}-symbolic`],
+-                null);
++            // Tare Topbar: the icon also says whether the device charges.
++            this._manager.connectObject(
++                'notify::batteryPercentage', () => this._updateBatteryIcon(),
++                'notify::charging', () => this._updateBatteryIcon(),
++                this
++            );
++            this._updateBatteryIcon();
+         }
+     }
+ 
++    _updateBatteryIcon() {
++        const {batteryPercentage, charging} = this._manager;
++        const level = 10 * Math.floor(batteryPercentage / 10);
++        // Tare Topbar: icon themes call the one for 100% "charged" and have no "charging" one.
++        let state = '';
++        if (charging)
++            state = level === 100 ? '-charged' : '-charging';
++        this._batteryIcon.icon_name = batteryPercentage <= 0 ? ''
++            : `battery-level-${level}${state}-symbolic`;
++    }
++
+     async _toggleConnected() {
+         this._assignPairingIcon(true);
+         await this._client.toggleDevice(this._device);
+diff --git a/src/bluetooth/lib/widgets/circleBatteryIconWidget.js b/src/bluetooth/lib/widgets/circleBatteryIconWidget.js
+index 62bfac4..cf034af 100644
+--- a/src/bluetooth/lib/widgets/circleBatteryIconWidget.js
++++ b/src/bluetooth/lib/widgets/circleBatteryIconWidget.js
+@@ -65,11 +65,10 @@ export const CircleBatteryIcon = GObject.registerClass({
+         baseLevelColor.alpha *= 0.5;
+ 
+         let fillLevelColor;
+-        let chargingIconColor = foregroundColor;
++        const chargingIconColor = foregroundColor;
+         const disconnectedIconColor = errorColor;
+         if (this._widgetInfo.circleWidgetColor === 0) {
+             fillLevelColor = this._percentage > 20 ? foregroundColor : warningColor;
+-            chargingIconColor = successColor;
+         } else if (this._widgetInfo.circleWidgetColor === 1) {
+             fillLevelColor = this._percentage > 20 ? successColor : warningColor;
+         } else {
+@@ -160,16 +159,19 @@ export const CircleBatteryIcon = GObject.registerClass({
+ 
+         cr.scale(this._transform.chargingStatusScale, this._transform.chargingStatusScale);
+ 
+-        const modelPath = VectorImages[this._deviceIcon];
+         const chargingPath = VectorImages['charging-bolt'];
+         const disconnectedPath = VectorImages['disconnected'];
+ 
+-        addVectorImage(cr, modelPath, this._colors.foregroundColor);
+-
+         if (this._status === 'disconnected') {
+             cr.fill();
+             addVectorImage(cr, disconnectedPath, this._colors.disconnectedIconColor);
+         } else if (this._status === 'charging') {
++            // Tare Topbar: the bolt has the colour of the circle, and a gap around it that tells
++            // the two apart.
++            cr.setOperator(Cairo.Operator.CLEAR);
++            cr.setLineWidth(4);
++            addVectorImage(cr, chargingPath, this._colors.chargingIconColor, true);
++            cr.setOperator(Cairo.Operator.OVER);
+             addVectorImage(cr, chargingPath, this._colors.chargingIconColor);
+         }
+         cr.fill();
+@@ -191,6 +193,10 @@ export const CircleBatteryIcon = GObject.registerClass({
+         const cr = this.get_context();
+         this._drawIcon(cr);
+         this._drawCircle(cr);
++        // Tare Topbar: upstream never called this. It drew the device a second time as well, from
++        // a picture that is no longer there.
++        if (this._status === 'charging')
++            this._drawChargingStatusVectors(cr);
+         cr.$dispose();
+     }
+ }
+diff --git a/src/bluetooth/lib/widgets/circularBatteryVectorImages.js b/src/bluetooth/lib/widgets/circularBatteryVectorImages.js
+index f0cf945..dfd0433 100644
+--- a/src/bluetooth/lib/widgets/circularBatteryVectorImages.js
++++ b/src/bluetooth/lib/widgets/circularBatteryVectorImages.js
+@@ -6,7 +6,8 @@ export const VectorImages = {};
+ // 32x32px canvas
+ 
+ // charging-status
+-VectorImages['charging-bolt'] = 'M 30.36421 11.986995 L 23.87228 22.98943 L 26.58152 22.32545 L 25.50804 32 L 32 20.99756 L 29.29076 21.6615 Z';
++// Tare Topbar: the same bolt as in the top bar.
++VectorImages['charging-bolt'] = 'M 29.3 14.4 L 22.1 24.3 L 26.4 24.3 L 24.5 31.4 L 31.7 21.5 L 27.4 21.5 Z';
+ 
+ VectorImages['disconnected'] = 'M 20.118952 22.187372 C 20.088342 22.217982 20.088342 22.267282 20.118952 22.297892 L 23.869062 26.047992 L 20.118952 29.798102 C 20.088342 29.828712 20.088342 29.878012 20.118952 29.908622 L 22.187372 31.977042 C 22.217982 32.007652 22.267282 32.007652 22.297892 31.977042 L 26.047992 28.226932 L 29.798102 31.977042 C 29.828712 32.007652 29.878012 32.007652 29.908622 31.977042 L 31.977042 29.908622 C 32.007652 29.878012 32.007652 29.828712 31.977042 29.798102 L 28.226932 26.047992 L 31.977042 22.297892 C 32.007652 22.267282 32.007652 22.217982 31.977042 22.187372 L 29.908622 20.118952 C 29.878012 20.088342 29.828712 20.088342 29.798102 20.118952 L 26.047992 23.869062 L 22.297892 20.118952 C 22.267282 20.088342 22.217982 20.088342 22.187372 20.118952 Z';
+ 
+diff --git a/src/bluetooth/lib/widgets/colorHelpers.js b/src/bluetooth/lib/widgets/colorHelpers.js
+index 9a2ce68..a029733 100644
+--- a/src/bluetooth/lib/widgets/colorHelpers.js
++++ b/src/bluetooth/lib/widgets/colorHelpers.js
+@@ -192,7 +192,8 @@ export function loadFileToCairoSurface(filePath, textureScale) {
+     }
+ }
+ 
+-export function addVectorImage(cr, path, color)  {
++// Tare Topbar: with outline, the path is stroked as well as filled.
++export function addVectorImage(cr, path, color, outline = false)  {
+     setSourceColor(cr, color);
+     cr.translate(0, 0);
+     let currentX = 0;
+@@ -232,5 +233,7 @@ export function addVectorImage(cr, path, color)  {
+             cr.closePath();
+         }
+     }
++    if (outline)
++        cr.strokePreserve();
+     cr.fill();
+ }
+diff --git a/src/bluetooth/lib/widgets/indicatorIconWidget.js b/src/bluetooth/lib/widgets/indicatorIconWidget.js
+index 48db306..fdf4b64 100644
+--- a/src/bluetooth/lib/widgets/indicatorIconWidget.js
++++ b/src/bluetooth/lib/widgets/indicatorIconWidget.js
+@@ -1,4 +1,5 @@
+ 'use strict';
++import Cairo from 'cairo';
+ import Clutter from 'gi://Clutter';
+ import GObject from 'gi://GObject';
+ import St from 'gi://St';
+@@ -104,6 +105,7 @@ export const IndicatorIconWidget = GObject.registerClass({
+         const batteryHeight = 2.6;
+         const batteryX = (svgSize - batteryWidth) / 2;
+         const batteryY = svgSize - batteryHeight;
++        this._boltCentre = {x: 12.5, y: 7.4};
+ 
+         if (this._widgetInfo.levelIndicatorType === 0)
+             this._precomputeBarLayouts(batteryX, batteryY, batteryWidth, batteryHeight, false);
+@@ -144,6 +146,7 @@ export const IndicatorIconWidget = GObject.registerClass({
+ 
+         const batteryX = icon2Right ? 0 : inkRect.width + spacer;
+         const batteryY = (svgHeight - batteryHeight) / 2;
++        this._boltCentre = {x: icon2Right ? initialOffset + 0.5 : inkRect.width - 0.5, y: 10};
+ 
+         this._precomputeBarLayouts(batteryX, batteryY, batBoxWidth, batteryHeight, true);
+ 
+@@ -307,6 +310,20 @@ export const IndicatorIconWidget = GObject.registerClass({
+         }
+     }
+ 
++    // Tare Topbar: a bolt on the corner of the icon of a device that charges, next to the level
++    // and not on it. The gap around the bolt tells it apart from the icon; the level is drawn
++    // afterwards, so that the gap takes nothing from it.
++    _drawBolt(cr) {
++        cr.save();
++        cr.translate(this._boltCentre.x, this._boltCentre.y);
++        cr.setOperator(Cairo.Operator.CLEAR);
++        cr.setLineWidth(2);
++        addVectorImage(cr, VectorImages['charging-bolt'], this._colors.foregroundColor, true);
++        cr.setOperator(Cairo.Operator.OVER);
++        addVectorImage(cr, VectorImages['charging-bolt'], this._colors.foregroundColor);
++        cr.restore();
++    }
++
+     _drawWidget(cr) {
+         cr.save();
+         cr.scale(this._transform.scale, this._transform.scale);
+@@ -317,6 +334,8 @@ export const IndicatorIconWidget = GObject.registerClass({
+         cr.scale(this._transform.batteryScale, this._transform.batteryScale);
+ 
+         if (this._indicatorMode === 2) {
++            if (this._charging)
++                this._drawBolt(cr);
+             if (this._widgetInfo.levelIndicatorType === 0)
+                 this._drawBatteryBarLevel(cr);
+             else
+@@ -350,8 +369,9 @@ export const IndicatorIconWidget = GObject.registerClass({
+         cr.$dispose();
+     }
+ 
+-    updateValues(percentage) {
++    updateValues(percentage, charging) {
+         this._percentage = percentage;
++        this._charging = charging;
+         if (this.has_allocation())
+             this.queue_repaint();
+     }
+diff --git a/src/bluetooth/lib/widgets/indicatorVectorImages.js b/src/bluetooth/lib/widgets/indicatorVectorImages.js
+index 7ec99e9..df58968 100644
+--- a/src/bluetooth/lib/widgets/indicatorVectorImages.js
++++ b/src/bluetooth/lib/widgets/indicatorVectorImages.js
+@@ -9,4 +9,7 @@ VectorImages['h-non-battery'] = 'M 3.25 12.5 L 0.5 15.25 H 6 Z M 12.75 12.5 L 10
+ VectorImages['v-non-battery'] = 'M 2.5326976 1.5 V 5.6842895 L 1.324402 4.485431 L 0 5.8014418 L 2.2158644 8 L 0 10.198558 L 1.324402 11.514569 L 2.5326976 10.31571 V 14.5 L 6.5 10.932713 L 4.4573115 9.0973265 V 6.9065785 L 6.5 5.0672873 Z';
+ 
+ 
++// Tare Topbar: the bolt of a device that charges, around 0,0.
++VectorImages['charging-bolt'] = 'M 1.4 -5 L -2.8 0.8 L -0.3 0.8 L -1.4 5 L 2.8 -0.8 L 0.3 -0.8 Z';
++
+ /* eslint-enable max-len */
+diff --git a/src/bluetooth/lib/widgets/multimodeIndicator.js b/src/bluetooth/lib/widgets/multimodeIndicator.js
+index ef16c29..e442a09 100644
+--- a/src/bluetooth/lib/widgets/multimodeIndicator.js
++++ b/src/bluetooth/lib/widgets/multimodeIndicator.js
+@@ -12,6 +12,9 @@ const BatteryLevelProxy = GObject.registerClass({
+             'batteryPercentage', '', 'Battery Percentage',
+             GObject.ParamFlags.READWRITE, 0, 100, 0
+         ),
++        // Tare Topbar: the indicator draws a bolt while this is true.
++        'charging': GObject.ParamSpec.boolean('charging', '', 'Charging',
++            GObject.ParamFlags.READWRITE, false),
+     },
+ }, class BatteryLevelProxy extends GObject.Object {});
+ 
+@@ -99,6 +102,7 @@ export const MultimodeIndicator = GObject.registerClass({
+             } else {
+                 this._bat1Proxy.batteryPercentage = this._props.battery1Level;
+             }
++            this._bat1Proxy.charging = this._props.battery1Status === 'charging';
+         } else {
+             this._bat1Indicator?.destroy();
+             this._bat1Indicator = null;
+@@ -121,6 +125,7 @@ export const MultimodeIndicator = GObject.registerClass({
+             } else {
+                 this._bat2Proxy.batteryPercentage = this._props.battery2Level;
+             }
++            this._bat2Proxy.charging = this._props.battery2Status === 'charging';
+         } else {
+             this._bat2Indicator?.destroy();
+             this._bat2Indicator = null;
+@@ -143,6 +148,7 @@ export const MultimodeIndicator = GObject.registerClass({
+             } else {
+                 this._bat3Proxy.batteryPercentage = this._props.battery3Level;
+             }
++            this._bat3Proxy.charging = this._props.battery3Status === 'charging';
+         } else {
+             this._bat3Indicator?.destroy();
+             this._bat3Indicator = null;
+diff --git a/src/bluetooth/stylesheet.css b/src/bluetooth/stylesheet.css
+index c692945..b9a9342 100644
+--- a/src/bluetooth/stylesheet.css
++++ b/src/bluetooth/stylesheet.css
+@@ -98,6 +98,10 @@
+   font-size: 0.75em;
+   text-align: center;
+ }
++.bbm-battery-status-label {
++  font-size: 0.75em;
++  text-align: center;
++}
+ .bbm-battery-vertical-widget-box {
+   min-width: 5em;
+ }

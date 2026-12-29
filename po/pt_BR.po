@@ -1115,3 +1115,7 @@ msgstr "100% deixa todos os ícones cinza"
 # Machine translation, not reviewed.
 msgid "Give the tray icon of an app another icon"
 msgstr "Dar outro ícone a um aplicativo da bandeja"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Carregando"

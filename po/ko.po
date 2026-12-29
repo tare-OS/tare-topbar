@@ -1078,3 +1078,7 @@ msgstr "아이콘 크기"
 # Machine translation, not reviewed.
 msgid "Desaturation"
 msgstr "채도 감소"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "충전 중"

@@ -1065,6 +1065,10 @@ msgstr "アイコンの大きさ"
 msgid "Desaturation"
 msgstr "彩度を下げる"
 
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "充電中"
+
 #~ msgid "Spacing between icons (min: 0, max: 20)"
 #~ msgstr "アイコン間のスペース(min: 0, max: 20)"
 

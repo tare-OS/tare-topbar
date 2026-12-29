@@ -528,3 +528,7 @@ msgstr "კომპაქტური რეჟიმი"
 # Machine translation, not reviewed.
 msgid "Puts tray indicators closer together"
 msgstr "სისტემური კუთხის ხატულებს ერთმანეთთან უფრო ახლოს ათავსებს"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "იტენება"
