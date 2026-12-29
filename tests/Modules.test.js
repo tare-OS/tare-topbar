@@ -7,7 +7,7 @@ import {
 import { test, assertEqual, assertDeepEqual, assertTrue } from './lib/assert.js';
 
 const ALL_ON = () => true;
-const run = options => modulesToRun({ isOn: ALL_ON, isLocked: false, activeExtensions: [], ...options });
+const run = options => modulesToRun({ isOn: ALL_ON, isLocked: false, isBarInDock: false, activeExtensions: [], ...options });
 
 test('modulesToRun: every part runs when all are on and nothing is in the way', () => {
     assertDeepEqual(run({}), ['transparency', 'hide', 'tray', 'bluetooth']);
@@ -35,6 +35,13 @@ test('modulesToRun: a part waits while the extension it replaces is on', () => {
 test('modulesToRun: an unrelated extension changes nothing', () => {
     assertDeepEqual(run({ activeExtensions: ['tare-dock@tare-os'] }),
         ['transparency', 'hide', 'tray', 'bluetooth']);
+});
+
+// Tare Dock in Panel mode hides the bar for good and shows its items in the dock: the tray icons
+// it shows are the ones this extension makes.
+test('modulesToRun: while the dock has the bar, only the parts with items in it run', () => {
+    assertDeepEqual(run({ isBarInDock: true }), ['tray', 'bluetooth']);
+    assertDeepEqual(run({ isBarInDock: true, isLocked: true }), ['bluetooth']);
 });
 
 test('conflictOf: names the extension in the way, or null', () => {

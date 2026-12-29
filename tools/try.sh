@@ -20,7 +20,8 @@
 #
 # Extra settings for one run: TRY_SETTINGS="key=value hide:key=value" (a prefix picks the
 # .hide, .tray or .bluetooth schema), TRY_EXTENSIONS="uuid uuid" to turn on other installed
-# extensions too, TRY_MONITOR=1920x1080 for another screen size or TRY_MONITOR="1280x720
+# extensions too, TRY_INSTALL="folder folder" to copy extensions in that are not installed for
+# all users (yours are not seen here), TRY_MONITOR=1920x1080 for another screen size or TRY_MONITOR="1280x720
 # 1280x720" for two screens, TRY_KEEP=1 to keep the temporary folder.
 #
 # Needs: gnome-shell, dbus-run-session, gsettings, gdbus, glib-compile-schemas, make
@@ -196,6 +197,7 @@ mkdir -p "$TRY_OUT"
 make -C "$REPO" --no-print-directory build >/dev/null
 cp -R "$REPO/build/$UUID" "$work/data/gnome-shell/extensions/$UUID"
 glib-compile-schemas "$work/data/gnome-shell/extensions/$UUID/schemas"
+for folder in ${TRY_INSTALL:-}; do cp -R "$folder" "$work/data/gnome-shell/extensions/"; done
 
 if ! env -u WAYLAND_DISPLAY -u DISPLAY \
 	HOME="$work/home" \

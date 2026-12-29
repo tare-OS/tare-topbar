@@ -14,6 +14,9 @@ export const SCHEMA = 'org.gnome.shell.extensions.tare-topbar';
 // onLockScreen: the lock screen has the top bar and Quick Settings, but no tray, and the bar
 //           must not hide or change colour there. Bluetooth stays, as upstream does, so that
 //           devices are not reconnected on every lock.
+// needsBar: the part works on the bar itself, and has nothing to do while Tare Dock has taken
+//           the bar off the screen (its Panel mode). The items of the tray and of Bluetooth
+//           are in the dock then, so those two go on.
 export const MODULES = [
     {
         id: 'transparency',
@@ -25,6 +28,7 @@ export const MODULES = [
             'transparent-top-bar@ftpix.com',
         ],
         onLockScreen: false,
+        needsBar: true,
     },
     {
         id: 'hide',
@@ -32,6 +36,7 @@ export const MODULES = [
         schema: `${SCHEMA}.hide`,
         replaces: ['hidetopbar@mathieu.bidon.ca'],
         onLockScreen: false,
+        needsBar: true,
     },
     {
         id: 'tray',
@@ -39,6 +44,7 @@ export const MODULES = [
         schema: `${SCHEMA}.tray`,
         replaces: ['appindicatorsupport@rgcjonas.gmail.com', 'ubuntu-appindicators@ubuntu.com'],
         onLockScreen: false,
+        needsBar: false,
     },
     {
         id: 'bluetooth',
@@ -46,8 +52,11 @@ export const MODULES = [
         schema: `${SCHEMA}.bluetooth`,
         replaces: ['Bluetooth-Battery-Meter@maniacx.github.com'],
         onLockScreen: true,
+        needsBar: false,
     },
 ];
+
+export const DOCK_UUID = 'tare-dock@tare-os';
 
 // The states of an extension (ExtensionState in the shell, by name) in which it holds what it
 // uses: from when it starts to turn on until it has finished turning off. An extension that
@@ -75,10 +84,11 @@ export function conflictOf(module, activeExtensions) {
 }
 
 // The ids of the parts that should be running now, in the order they start.
-export function modulesToRun({ isOn, isLocked, activeExtensions }) {
+export function modulesToRun({ isOn, isLocked, isBarInDock, activeExtensions }) {
     return MODULES
         .filter(module => isOn(module.key))
         .filter(module => !isLocked || module.onLockScreen)
+        .filter(module => !isBarInDock || !module.needsBar)
         .filter(module => conflictOf(module, activeExtensions) === null)
         .map(module => module.id);
 }

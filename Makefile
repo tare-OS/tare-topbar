@@ -84,6 +84,7 @@ try: need-gnome-shell need-gjs ## Run the extension and the scenarios of tools/t
 	$(call try_step,hide,tools/try.sh tools/try/hide.sh)
 	$(call try_step,tray,tools/try.sh tools/try/tray.sh)
 	$(call try_step,bluetooth,tools/try.sh tools/try/bluetooth.sh)
+	$(call try_step,dock,TRY_INSTALL="$(wildcard $(HOME)/.local/share/gnome-shell/extensions/tare-dock@tare-os)" tools/try.sh tools/try/dock.sh)
 	$(call try_step,charging,tools/try.sh tools/try/charging.sh)
 
 install: need-glib-compile-schemas need-msgfmt build ## Install your local copy into GNOME Shell
