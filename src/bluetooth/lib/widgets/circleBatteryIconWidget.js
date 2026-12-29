@@ -65,11 +65,10 @@ export const CircleBatteryIcon = GObject.registerClass({
         baseLevelColor.alpha *= 0.5;
 
         let fillLevelColor;
-        let chargingIconColor = foregroundColor;
+        const chargingIconColor = foregroundColor;
         const disconnectedIconColor = errorColor;
         if (this._widgetInfo.circleWidgetColor === 0) {
             fillLevelColor = this._percentage > 20 ? foregroundColor : warningColor;
-            chargingIconColor = successColor;
         } else if (this._widgetInfo.circleWidgetColor === 1) {
             fillLevelColor = this._percentage > 20 ? successColor : warningColor;
         } else {
@@ -160,16 +159,19 @@ export const CircleBatteryIcon = GObject.registerClass({
 
         cr.scale(this._transform.chargingStatusScale, this._transform.chargingStatusScale);
 
-        const modelPath = VectorImages[this._deviceIcon];
         const chargingPath = VectorImages['charging-bolt'];
         const disconnectedPath = VectorImages['disconnected'];
-
-        addVectorImage(cr, modelPath, this._colors.foregroundColor);
 
         if (this._status === 'disconnected') {
             cr.fill();
             addVectorImage(cr, disconnectedPath, this._colors.disconnectedIconColor);
         } else if (this._status === 'charging') {
+            // Tare Topbar: the bolt has the colour of the circle, and a gap around it that tells
+            // the two apart.
+            cr.setOperator(Cairo.Operator.CLEAR);
+            cr.setLineWidth(4);
+            addVectorImage(cr, chargingPath, this._colors.chargingIconColor, true);
+            cr.setOperator(Cairo.Operator.OVER);
             addVectorImage(cr, chargingPath, this._colors.chargingIconColor);
         }
         cr.fill();
@@ -191,6 +193,10 @@ export const CircleBatteryIcon = GObject.registerClass({
         const cr = this.get_context();
         this._drawIcon(cr);
         this._drawCircle(cr);
+        // Tare Topbar: upstream never called this. It drew the device a second time as well, from
+        // a picture that is no longer there.
+        if (this._status === 'charging')
+            this._drawChargingStatusVectors(cr);
         cr.$dispose();
     }
 }

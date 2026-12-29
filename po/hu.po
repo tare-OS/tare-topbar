@@ -1082,3 +1082,7 @@ msgstr "Ikonméret"
 # Machine translation, not reviewed.
 msgid "Desaturation"
 msgstr "Telítettség csökkentése"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Töltés"

@@ -98,6 +98,10 @@
   font-size: 0.75em;
   text-align: center;
 }
+.bbm-battery-status-label {
+  font-size: 0.75em;
+  text-align: center;
+}
 .bbm-battery-vertical-widget-box {
   min-width: 5em;
 }

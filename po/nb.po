@@ -1012,3 +1012,7 @@ msgstr "Kontrast"
 # Machine translation, not reviewed.
 msgid "Custom Icons"
 msgstr "Egendefinerte ikoner"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Lader"

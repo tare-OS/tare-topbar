@@ -10,9 +10,12 @@ export const WidgetManagerUPower = GObject.registerClass({
     Properties: {
         'batteryPercentage': GObject.ParamSpec.int('batteryPercentage', '', 'Battery Percentage',
             GObject.ParamFlags.READWRITE, 0, 100, 0),
+        // Tare Topbar: the indicator draws a bolt while this is true.
+        'charging': GObject.ParamSpec.boolean('charging', '', 'Charging',
+            GObject.ParamFlags.READWRITE, false),
     },
 }, class WidgetManagerUPower extends GObject.Object {
-    _init(toggle, path, alias, deviceIcon, percentage) {
+    _init(toggle, path, alias, deviceIcon, percentage, charging) {
         super._init();
         this.toggle = toggle;
         this.settings = toggle.settings;
@@ -24,6 +27,7 @@ export const WidgetManagerUPower = GObject.registerClass({
         this.isUnlockSession = this.widgetInfo.isUnlockSession;
         this.hoverModeEnabled = toggle.hoverModeEnabled;
         this.batteryPercentage = percentage;
+        this.charging = charging;
         this.indicatorMode = 2;
         this._dconfig = createConfig();
         this._dprops = createProperties();
@@ -32,14 +36,17 @@ export const WidgetManagerUPower = GObject.registerClass({
         this._dconfig.albumArtIcon = this.deviceIcon;
         this._dprops.computedBatteryLevel = this.batteryPercentage;
         this._dprops.battery1Level = this.batteryPercentage;
+        this._dprops.battery1Status = charging ? 'charging' : 'not-reported';
         this._dataHandler = new DataHandler(this._dconfig, this._dprops);
         this._updateUI();
     }
 
-    updatePercentage(percentage) {
-        if (this.batteryPercentage === percentage)
+    update(percentage, charging) {
+        if (this.batteryPercentage === percentage && this.charging === charging)
             return;
         this.batteryPercentage = percentage;
+        this.charging = charging;
+        this._dprops.battery1Status = charging ? 'charging' : 'not-reported';
         this._dprops.computedBatteryLevel = percentage;
         this._dprops.battery1Level = percentage;
         this._dataHandler?.setProps(this._dprops);

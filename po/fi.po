@@ -1036,3 +1036,7 @@ msgstr "Kontrasti"
 # Machine translation, not reviewed.
 msgid "Custom Icons"
 msgstr "Mukautetut kuvakkeet"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Latautuu"

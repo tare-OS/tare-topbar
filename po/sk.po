@@ -1114,3 +1114,7 @@ msgstr "Veľkosť ikon"
 # Machine translation, not reviewed.
 msgid "Desaturation"
 msgstr "Zníženie sýtosti"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Nabíja sa"

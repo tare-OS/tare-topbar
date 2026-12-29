@@ -544,3 +544,7 @@ msgstr "Размер на иконите"
 # Machine translation, not reviewed.
 msgid "Desaturation"
 msgstr "Намаляване на наситеността"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Зареждане"

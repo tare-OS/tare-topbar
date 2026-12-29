@@ -1082,3 +1082,7 @@ msgstr "Modalità compatta"
 # Machine translation, not reviewed.
 msgid "Puts tray indicators closer together"
 msgstr "Avvicina tra loro gli indicatori dell'area di notifica"
+
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "In carica"

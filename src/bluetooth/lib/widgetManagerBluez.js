@@ -14,6 +14,9 @@ export const WidgetManagerBluez = GObject.registerClass({
     Properties: {
         'batteryPercentage': GObject.ParamSpec.int('batteryPercentage', '', 'Battery Percentage',
             GObject.ParamFlags.READWRITE, 0, 100, 0),
+        // Tare Topbar: the indicator draws a bolt while this is true.
+        'charging': GObject.ParamSpec.boolean('charging', '', 'Charging',
+            GObject.ParamFlags.READWRITE, false),
     },
 }, class WidgetManagerBluez extends GObject.Object {
     _init(toggle, device, batteryReported, qsLevelEnabled, indicatorMode, deviceIcon) {
@@ -34,6 +37,11 @@ export const WidgetManagerBluez = GObject.registerClass({
         this._client = toggle._bluetoothToggle._client;
         this._config = createConfig();
         this._props = createProperties();
+
+        // Tare Topbar: BlueZ gives the level only; whether the device charges comes from UPower.
+        this._chargingMonitor = toggle.chargingMonitor;
+        this._chargingMonitor.connectObject('changed', () => this._updateCharging(), this);
+        this._updateCharging();
 
         this._checkLateBluezBatteryReporting();
 
@@ -80,6 +88,15 @@ export const WidgetManagerBluez = GObject.registerClass({
             this
         );
         this._updateDataHandler();
+    }
+
+    _updateCharging() {
+        const charging = this._chargingMonitor.isCharging(this.device.address);
+        if (this.charging === charging)
+            return;
+        this.charging = charging;
+        this._props.battery1Status = charging ? 'charging' : 'not-reported';
+        this._dataHandler?.setProps(this._props);
     }
 
     _updateDataHandler() {
@@ -244,6 +261,8 @@ export const WidgetManagerBluez = GObject.registerClass({
         this._stateSignalId = null;
         this.settings?.disconnectObject(this);
         this.device?.disconnectObject(this);
+        this._chargingMonitor?.disconnectObject(this);
+        this._chargingMonitor = null;
         this.disconnectObject(this);
         this._destroyOnDisconnect();
         this.popupMenuItem?.destroy();

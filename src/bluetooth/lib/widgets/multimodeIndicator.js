@@ -12,6 +12,9 @@ const BatteryLevelProxy = GObject.registerClass({
             'batteryPercentage', '', 'Battery Percentage',
             GObject.ParamFlags.READWRITE, 0, 100, 0
         ),
+        // Tare Topbar: the indicator draws a bolt while this is true.
+        'charging': GObject.ParamSpec.boolean('charging', '', 'Charging',
+            GObject.ParamFlags.READWRITE, false),
     },
 }, class BatteryLevelProxy extends GObject.Object {});
 
@@ -99,6 +102,7 @@ export const MultimodeIndicator = GObject.registerClass({
             } else {
                 this._bat1Proxy.batteryPercentage = this._props.battery1Level;
             }
+            this._bat1Proxy.charging = this._props.battery1Status === 'charging';
         } else {
             this._bat1Indicator?.destroy();
             this._bat1Indicator = null;
@@ -121,6 +125,7 @@ export const MultimodeIndicator = GObject.registerClass({
             } else {
                 this._bat2Proxy.batteryPercentage = this._props.battery2Level;
             }
+            this._bat2Proxy.charging = this._props.battery2Status === 'charging';
         } else {
             this._bat2Indicator?.destroy();
             this._bat2Indicator = null;
@@ -143,6 +148,7 @@ export const MultimodeIndicator = GObject.registerClass({
             } else {
                 this._bat3Proxy.batteryPercentage = this._props.battery3Level;
             }
+            this._bat3Proxy.charging = this._props.battery3Status === 'charging';
         } else {
             this._bat3Indicator?.destroy();
             this._bat3Indicator = null;

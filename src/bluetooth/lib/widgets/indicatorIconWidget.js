@@ -1,4 +1,5 @@
 'use strict';
+import Cairo from 'cairo';
 import Clutter from 'gi://Clutter';
 import GObject from 'gi://GObject';
 import St from 'gi://St';
@@ -104,6 +105,7 @@ export const IndicatorIconWidget = GObject.registerClass({
         const batteryHeight = 2.6;
         const batteryX = (svgSize - batteryWidth) / 2;
         const batteryY = svgSize - batteryHeight;
+        this._boltCentre = {x: 12.5, y: 7.4};
 
         if (this._widgetInfo.levelIndicatorType === 0)
             this._precomputeBarLayouts(batteryX, batteryY, batteryWidth, batteryHeight, false);
@@ -144,6 +146,7 @@ export const IndicatorIconWidget = GObject.registerClass({
 
         const batteryX = icon2Right ? 0 : inkRect.width + spacer;
         const batteryY = (svgHeight - batteryHeight) / 2;
+        this._boltCentre = {x: icon2Right ? initialOffset + 0.5 : inkRect.width - 0.5, y: 10};
 
         this._precomputeBarLayouts(batteryX, batteryY, batBoxWidth, batteryHeight, true);
 
@@ -307,6 +310,20 @@ export const IndicatorIconWidget = GObject.registerClass({
         }
     }
 
+    // Tare Topbar: a bolt on the corner of the icon of a device that charges, next to the level
+    // and not on it. The gap around the bolt tells it apart from the icon; the level is drawn
+    // afterwards, so that the gap takes nothing from it.
+    _drawBolt(cr) {
+        cr.save();
+        cr.translate(this._boltCentre.x, this._boltCentre.y);
+        cr.setOperator(Cairo.Operator.CLEAR);
+        cr.setLineWidth(2);
+        addVectorImage(cr, VectorImages['charging-bolt'], this._colors.foregroundColor, true);
+        cr.setOperator(Cairo.Operator.OVER);
+        addVectorImage(cr, VectorImages['charging-bolt'], this._colors.foregroundColor);
+        cr.restore();
+    }
+
     _drawWidget(cr) {
         cr.save();
         cr.scale(this._transform.scale, this._transform.scale);
@@ -317,6 +334,8 @@ export const IndicatorIconWidget = GObject.registerClass({
         cr.scale(this._transform.batteryScale, this._transform.batteryScale);
 
         if (this._indicatorMode === 2) {
+            if (this._charging)
+                this._drawBolt(cr);
             if (this._widgetInfo.levelIndicatorType === 0)
                 this._drawBatteryBarLevel(cr);
             else
@@ -350,8 +369,9 @@ export const IndicatorIconWidget = GObject.registerClass({
         cr.$dispose();
     }
 
-    updateValues(percentage) {
+    updateValues(percentage, charging) {
         this._percentage = percentage;
+        this._charging = charging;
         if (this.has_allocation())
             this.queue_repaint();
     }

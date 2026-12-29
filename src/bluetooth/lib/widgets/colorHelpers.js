@@ -192,7 +192,8 @@ export function loadFileToCairoSurface(filePath, textureScale) {
     }
 }
 
-export function addVectorImage(cr, path, color)  {
+// Tare Topbar: with outline, the path is stroked as well as filled.
+export function addVectorImage(cr, path, color, outline = false)  {
     setSourceColor(cr, color);
     cr.translate(0, 0);
     let currentX = 0;
@@ -232,5 +233,7 @@ export function addVectorImage(cr, path, color)  {
             cr.closePath();
         }
     }
+    if (outline)
+        cr.strokePreserve();
     cr.fill();
 }

@@ -1102,6 +1102,10 @@ msgstr "Pictogramgrootte"
 msgid "Desaturation"
 msgstr "Ontkleuring"
 
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "Laadt op"
+
 #~ msgid "Spacing between icons (min: 0, max: 20)"
 #~ msgstr "Afstand tussen pictogrammen (min: 0, max: 20)"
 

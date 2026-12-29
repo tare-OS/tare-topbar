@@ -1086,6 +1086,10 @@ msgstr "图标大小"
 msgid "Desaturation"
 msgstr "降低饱和度"
 
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "正在充电"
+
 #~ msgid "Spacing between icons (min: 0, max: 20)"
 #~ msgstr "图标间隔（最小：0，最大：20）"
 

@@ -1160,6 +1160,10 @@ msgstr "Taille des icônes"
 msgid "Desaturation"
 msgstr "Désaturation"
 
+# Machine translation, not reviewed.
+msgid "Charging"
+msgstr "En charge"
+
 #~ msgid "Spacing between icons (min: 0, max: 20)"
 #~ msgstr "Espacement entre les icônes (min : 0 ; max : 20)"
 
