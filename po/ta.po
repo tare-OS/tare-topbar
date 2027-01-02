@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tare-topbar\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2021-09-27 20:43+0200\n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
 "PO-Revision-Date: 2022-12-23 09:46+0530\n"
 "Last-Translator: K.B.Dharun Krishna <kbdharunkrishna@gmail.com>\n"
 "Language-Team: \n"
@@ -18,131 +18,957 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.2.2\n"
 
-msgid "Opacity (min: 0, max: 255)"
-msgstr "ஒளிபுகாநிலை (குறைந்தது: 0, அதிகபட்சம்: 255)"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
+msgid "Bluetooth Battery Meter"
+msgstr "புளூடூத் மின்கல மானி"
 
-msgid "Desaturation (min: 0.0, max: 1.0)"
-msgstr "தேய்மானம் (குறைந்தபட்சம்: 0.0, அதிகபட்சம்: 1.0)"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "சார்ஜ் ஆகிறது"
 
-msgid "Brightness (min: -1.0, max: 1.0)"
-msgstr "பிரகாசம் (குறைந்தபட்சம்: -1.0, அதிகபட்சம்: 1.0)"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
+msgid "Disconnect"
+msgstr "துண்டி"
 
-msgid "Contrast (min: -1.0, max: 1.0)"
-msgstr "மாறுபாடு (குறைந்தபட்சம்: -1.0, அதிகபட்சம்: 1.0)"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+msgid "Connect"
+msgstr "இணை"
 
-msgid "Icon size (min: 0, max: 96)"
-msgstr "ஐகான் அளவு (குறைந்தபட்சம்: 0, அதிகபட்சம்: 96)"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
+msgid "Collapse submenu"
+msgstr "துணைப்பட்டியைச் சுருக்கு"
 
-msgid "Tray horizontal alignment"
-msgstr "தட்டு கிடைமட்ட சீரமைப்பு"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "துணைப்பட்டியை விரி"
 
-msgid "Center"
-msgstr "மையம்"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
+msgid "Pin to panel"
+msgstr "பலகையில் பொருத்து"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
+msgid "Device settings"
+msgstr "சாதன அமைப்புகள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "%d – %d%% க்கு நிறம் ஒதுக்கு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "%d – %d%% மின்கல அளவு வரம்புக்கு நிறத்தை அமை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:58
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+"பல சாதனங்களின் மின்கல அளவைக் கண்காணிக்கவும், சாதனம் ஆதரிக்கும்போது இரைச்சல் கட்டுப்பாடு, "
+"சமனாக்கி, சைகைகள் போன்ற மேம்பட்ட கட்டுப்பாடுகளைப் பெறவும் Flathub-இலிருந்து BudsLink-ஐ "
+"நிறுவுங்கள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:62
+msgid "Currently supported earbuds and headbands are:"
+msgstr "தற்போது ஆதரிக்கப்படும் காதணிகளும் தலைப்பட்டைக் கருவிகளும்:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:65
+msgid "AirPods"
+msgstr "AirPods"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:66
+msgid "Beats"
+msgstr "Beats"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:67
+msgid "Sony"
+msgstr "Sony"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:68
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:69
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:70
+msgid "Bose"
+msgstr "Bose"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:71
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:72
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:78
+msgid "Installed"
+msgstr "நிறுவப்பட்டது"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:80
+msgid "Update Extension"
+msgstr "நீட்சியைப் புதுப்பி"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:82
+msgid "Update BudsLink"
+msgstr "BudsLink-ஐப் புதுப்பி"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:84
+msgid "Not Installed"
+msgstr "நிறுவப்படவில்லை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:88
+msgid "Refresh"
+msgstr "புதுப்பி"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
+msgid "Battery Status:"
+msgstr "மின்கல நிலை:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Reported"
+msgstr "அறிவிக்கப்பட்டது"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Not Available"
+msgstr "கிடைக்கவில்லை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:55
+msgid "Reported from Battery Service (BAS)"
+msgstr "மின்கலச் சேவையிலிருந்து (BAS) அறிவிக்கப்பட்டது"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:57
+msgid "Reported from BudsLink app"
+msgstr "BudsLink பயன்பாட்டிலிருந்து அறிவிக்கப்பட்டது"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
+msgid "Icon"
+msgstr "ஐகான்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
+msgid "Select Icon"
+msgstr "ஐகானைத் தேர்ந்தெடு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "குறிகாட்டிக்கும் விரைவுப் பட்டிக்கும் பயன்படும் ஐகானைத் தேர்ந்தெடு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:76
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr "ஐகானை மின்கலச் சேவை (BAS) அமைப்புகளில் அமைக்கலாம்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:77
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr "ஐகானை மாற்ற மின்கலச் சேவை (BAS) அமைப்புகளுக்குச் செல்லுங்கள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:79
+msgid "Icon can be configured in the BudsLink app"
+msgstr "ஐகானை BudsLink பயன்பாட்டில் அமைக்கலாம்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:80
+msgid "Open the BudsLink app to change the icon"
+msgstr "ஐகானை மாற்ற BudsLink பயன்பாட்டைத் திறங்கள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
+msgid "Quick Menu"
+msgstr "விரைவுப் பட்டியல்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:145
+msgid "Display Battery Level"
+msgstr "மின்கல அளவைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:146
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "புளூடூத் பலகை விரைவுப் பட்டியில் மின்கல அளவைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
+msgid "Indicator"
+msgstr "காட்டி"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
+msgid "Configure Indicator"
+msgstr "குறிகாட்டியை அமை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
+msgid "Choose how the indicator should behave"
+msgstr "குறிகாட்டி எப்படி நடந்துகொள்ள வேண்டும் எனத் தேர்ந்தெடு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:175
+msgid "Do not show Icon"
+msgstr "ஐகானைக் காட்டாதே"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:176
+msgid "Show Icon without Battery level"
+msgstr "மின்கல அளவு இல்லாமல் ஐகானைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:177
+msgid "Show Icon with Battery Level"
+msgstr "மின்கல அளவுடன் ஐகானைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
+msgid "Hide Icon"
+msgstr "ஐகானை மறை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
+msgid "Show Icon"
+msgstr "ஐகானைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
+msgid "Configure device."
+msgstr "சாதனத்தை அமை."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:243
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr "சாதனத் தகவலை அழி: சாதன இணைசேர்ப்பை நீக்கிய பின் பொத்தான் கிடைக்கும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:275
+msgid "(Removed)"
+msgstr "(அகற்றப்பட்டது)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:276
+msgid "(Paired)"
+msgstr "(இணைசேர்க்கப்பட்டது)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "ஒற்றைக் குறிகாட்டி, பலகைப் பொத்தான், விரைவுப் பட்டி, தொகுப்புப் படம்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "பல குறிகாட்டிகள், வட்ட மின்கல விட்செட்கள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "ஐகான் "
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "மின்கலம் 1 ஐகான்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "மின்கலம் 2 ஐகான்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "மின்கலம் 3 ஐகான்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "மின்கலச் சேவை (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:188
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr "%s பயன்முறையை முடக்கிய பின் பொத்தான் கிடைக்கும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/quickSettings.js:78
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"Bluez-இன் சோதனை வசதிகளைக் கணினியில் இயக்கும் வரை சில புளூடூத் சாதனங்கள் மின்கல அளவை "
+"அறிவிப்பதில்லை. விவரங்களுக்கு <a href=\"%s\">Readme</a> பார்க்கவும்."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:101
+msgid "Alias"
+msgstr "மாற்றுப்பெயர்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:105
+msgid "Device Alias"
+msgstr "சாதன மாற்றுப்பெயர்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:199
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr "சாதனத் தகவலை அழி: UPower சாதனம் அகற்றப்பட்ட பின் பொத்தான் கிடைக்கும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:232
+msgid "(Offline)"
+msgstr "(இணைப்பில் இல்லை)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:233
+msgid "(Online)"
+msgstr "(இணைப்பில் உள்ளது)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
+msgid "Battery Widget Settings"
+msgstr "மின்கல நிரல்பலகை அமைப்புகள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
+msgid "Indicator Widget Settings"
+msgstr "குறிகாட்டி விட்செட் அமைப்புகள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+"குறிகாட்டி மின்கல விட்செட் அமைப்புகள் கணினித் தட்டுப் பயன்முறையிலோ, பல குறிகாட்டிகள் உள்ள "
+"பலகைப் பொத்தான் பயன்முறையிலோ மட்டுமே கிடைக்கும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr "ஐகானை மட்டும் காட்டு (பட்டை/புள்ளிகளை மறை)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+"ஐகானிலுள்ள மின்கல அளவுக் குறிகாட்டியை மறைக்கும். மின்கலத் தகவலுக்கு உரை விழுக்காட்டுடன் "
+"சேர்த்துப் பயன்படுத்துங்கள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
+msgid "Display battery percentage as text"
+msgstr "மின்கல விழுக்காட்டை உரையாகக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr "புளூடூத் சாதன ஐகானின் அருகே மின்கல விழுக்காட்டைக் காட்டும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
+msgid "Battery Level Indicator Type"
+msgstr "மின்கல அளவுக் குறிகாட்டி வகை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
+msgid "Dots offer better visibility"
+msgstr "புள்ளிகள் நன்றாகத் தெரியும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
+msgid "Battery Bar Position"
+msgstr "மின்கலப் பட்டையின் நிலை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr "சாதன ஐகானைப் பொருத்து மின்கலப் பட்டையை எங்கே காட்டுவது எனத் தேர்ந்தெடு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
+msgid "Device Icon Size"
+msgstr "சாதன ஐகான் அளவு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr "மின்கல அளவுக் குறிகாட்டிக்கு மேல் காட்டப்படும் சாதன ஐகானின் அளவைச் சரிசெய்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
+msgid "Battery Indicator Color Scheme"
+msgstr "மின்கலக் குறிகாட்டி நிறத் திட்டம்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
+msgid "Choose color scheme for level bar/dots"
+msgstr "அளவுப் பட்டை/புள்ளிகளுக்கான நிறத் திட்டத்தைத் தேர்ந்தெடு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
+msgid "Circle Widget Settings"
+msgstr "வட்ட விட்செட் அமைப்புகள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
+msgid "Circle Widget Color Scheme"
+msgstr "வட்ட விட்செட் நிறத் திட்டம்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
+msgid "Choose color scheme for battery circle widget"
+msgstr "மின்கல வட்ட விட்செட்டுக்கான நிறத் திட்டத்தைத் தேர்ந்தெடு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
+msgid "Battery Level Bar"
+msgstr "மின்கல அளவுப் பட்டை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
+msgid "Battery Level Dot"
+msgstr "மின்கல அளவுப் புள்ளி"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
 msgid "Left"
 msgstr "இடதுபுறம்"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
 msgid "Right"
 msgstr "வலதுபுறம்"
 
-msgid "Indicator ID"
-msgstr "குறிகாட்டி ஐடி"
-
-msgid "Icon Name"
-msgstr "ஐகான் பெயர்"
-
-msgid "Attention Icon Name"
-msgstr "கவனம் ஐகான் பெயர்"
-
-msgid "Preferences"
-msgstr "விருப்பங்கள்"
-
-msgid "Custom Icons"
-msgstr "தனிப்பயன் சின்னங்கள்"
-
-msgid "Saturation"
-msgstr "செறிவூட்டல்"
-
-msgid "Brightness"
-msgstr "பிரகாசம்"
-
-msgid "Contrast"
-msgstr "மாறுபாடு"
-
-msgid "Opacity"
-msgstr "ஒளிபுகாநிலை"
-
-msgid "Icon size"
-msgstr "ஐகான் அளவு"
-
-msgid "Icon size in pixel"
-msgstr "பிக்சலில் ஐகான் அளவு"
-
-msgid "Icon spacing"
-msgstr "ஐகான் இடைவெளி"
-
-msgid "Icon spacing within the tray"
-msgstr "தட்டுக்குள் ஐகான் இடைவெளி"
-
-msgid "Position in tray"
-msgstr "தட்டில் நிலை"
-
-msgid "Set where the Icon tray should appear in Gnome tray"
-msgstr "க்னோம் தட்டில் ஐகான் தட்டு எங்கு தோன்ற வேண்டும் என்பதை அமைக்கவும்"
-
-msgid "Order in tray"
-msgstr "தட்டில் ஆர்டர் செய்யுங்கள்"
-
-msgid "Set where the Icon tray should appear among other trays"
-msgstr "மற்ற தட்டுகளில் ஐகான் தட்டு எங்கு தோன்ற வேண்டும் என்பதை அமைக்கவும்"
-
-msgid "Custom icons"
-msgstr "தனிப்பயன் சின்னங்கள்"
-
-msgid "Replace any icons with custom icons from themes"
-msgstr "தீம்களிலிருந்து தனிப்பயன் ஐகான்களுடன் ஏதேனும் ஐகான்களை மாற்றவும்"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
+msgid "Below"
+msgstr "கீழே"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
+msgid "Symbolic"
+msgstr "குறியீட்டு வடிவம்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
+msgid "Colored"
+msgstr "வண்ணமயம்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
+msgid "Customized"
+msgstr "தனிப்பயனாக்கியது"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "BudsLink ஒருங்கிணைப்பை இயக்கு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"ஆதரிக்கப்படும் தலையணி, காதணிகளுக்குக் கூடுதல் வசதிகள் வழங்கப் பின்னணியில் இயங்கும் "
+"BudsLink பயன்பாட்டின் துணையாகச் செயல்படும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "Google Fast Pair சேவைகளை முடக்கு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"சில சாதனங்கள் Google Fast Pair-ஐ ஆதரித்தாலும் மின்கல அளவை அறிவிப்பதில்லை. பதிலாக "
+"BlueZ மின்கல அறிவிப்பைப் பயன்படுத்த GFPS கண்டறிதலை முடக்குங்கள்."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "பின்னணிப் பயன்பாடுகளிலிருந்து மறை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "GNOME பின்னணிப் பயன்பாடுகள் பட்டியலிலிருந்து BudsLink-ஐ மறை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "நிறுவல் நிலை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "BudsLink நிறுவல் நிலை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "Flathub-இல் BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "BudsLink ஆவணங்கள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
+msgid "Device"
+msgstr "சாதனம்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "சாதன வாரியான அமைவு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr "குறிப்பு: சாதனத்திற்கான அமைப்புகளைப் பொது அமைப்புகள் மீறும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:13
+msgid "No Bluetooth device paired!"
+msgstr "புளூடூத் சாதனம் எதுவும் இணைசேர்க்கப்படவில்லை!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "சோதனை நிலை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "மின்கலச் சேவை (BAS) அமைப்புகள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "GATT மின்கலச் சேவை அறிவிப்பை இயக்கு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:23
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+"GATT மின்கலச் சேவையைப் (BAS) பயன்படுத்தி புளூடூத் சாதனங்களின் மின்கல அளவைக் காட்டு."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "பொருத்தமான சாதனம் எதுவும் இணைசேர்க்கப்படவில்லை!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:9
+msgid "Bluetooth System Indicator Settings"
+msgstr "புளூடூத் கணினிக் குறிகாட்டி அமைப்புகள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:12
+msgid "Bluetooth Connection Status Indicator"
+msgstr "புளூடூத் இணைப்பு நிலைக் குறிகாட்டி"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:13
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+"நிபந்தனையுடன் மறை: புளூடூத் தொடர்பான வேறு குறிகாட்டிகள் இல்லாதபோது மட்டும் காட்டப்படும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:27
+msgid "Battery Indicator Settings"
+msgstr "மின்கலக் குறிகாட்டி அமைப்புகள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:30
+msgid "Choose Indicator mode"
+msgstr "குறிகாட்டிப் பயன்முறையைத் தேர்ந்தெடு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:31
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+"அணை: மின்கலக் குறிகாட்டி இல்லை.\n"
+"கணினிக் குறிகாட்டி: மேல் பட்டையில் மின்கல ஐகான்.\n"
+"பலகைப் பொத்தான்: பட்டியுடன் மின்கல ஐகான்."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:45
+msgid "Panel Button Mode"
+msgstr "பலகைப் பொத்தான் பயன்முறை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:48
+msgid "Panel button indicator mode."
+msgstr "பலகைப் பொத்தான் குறிகாட்டிப் பயன்முறை."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:49
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr "இயக்கம்: தேர்ந்த ஒரு சாதனத்தைக் காட்டு. அணைப்பு: அனைத்துச் சாதனங்களையும் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:56
+msgid "Indicator Settings"
+msgstr "குறிகாட்டி அமைப்புகள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:59
+msgid "Show Multiple Battery Indicators per Device"
+msgstr "ஒரு சாதனத்திற்குப் பல மின்கலக் குறிகாட்டிகளைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:60
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+"பல மின்கலங்கள் உள்ள சாதனங்களுக்கு: இயக்கினால் ஒவ்வொரு மின்கலத்திற்கும் தனிக் குறிகாட்டி "
+"காட்டப்படும். முடக்கினால் சாதனத்தின் மிக நெருக்கடியான (மிகக் குறைந்த) மின்கல அளவைக் "
+"காட்டும் ஒரே குறிகாட்டி தோன்றும்."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:67
+msgid "Show Popup on Hover"
+msgstr "சுட்டியை மேலே வைக்கும்போது மேல்தோன்றியைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:70
+msgid "Show Detailed Info on Hover"
+msgstr "சுட்டியை மேலே வைக்கும்போது விரிவான தகவலைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:71
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+"சுட்டிக்குறி குறிகாட்டியின் மேல் தனிப்பயன் நேரம் நின்றால் மின்கலத் தகவலும் கட்டுப்பாடுகளும் "
+"கொண்ட மேல்தோன்றியைக் காட்டும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:76
+msgid "Hover Activation Delay"
+msgstr "மேலே வைத்தல் செயல்படும் தாமதம்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:77
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+"விரிவான தகவல் காட்டப்படும் முன் சுட்டி குறிகாட்டியின் மேல் எத்தனை வினாடிகள் நிற்க வேண்டும் "
+"எனக் குறிப்பிடு."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:95
+msgid "Tooltips"
+msgstr "கருவிக்குறிப்புகள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:98
+msgid "Enable tooltips"
+msgstr "கருவிக்குறிப்புகளை இயக்கு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:99
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr "பெயரிடாத பொத்தான்களின் மேல் சுட்டியை வைக்கும்போது கருவிக்குறிப்புகளைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:107
+msgid "Default Behaviour"
+msgstr "இயல்புநிலை நடத்தை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:108
+msgid "Hide Always"
+msgstr "எப்போதும் மறை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:109
+msgid "Hide Conditionally"
+msgstr "நிபந்தனையுடன் மறை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:114
+msgid "Off"
+msgstr "அணை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:115
+msgid "System Tray"
+msgstr "கணினித் தட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:116
+msgid "Panel Button"
+msgstr "பலகைப் பொத்தான்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:9
+msgid "Note!"
+msgstr "குறிப்பு!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:17
+msgid "Quick Menu Settings"
+msgstr "விரைவுப் பட்டி அமைப்புகள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:20
+msgid "Modify Bluetooth device menu"
+msgstr "புளூடூத் சாதனப் பட்டியை மாற்றியமை"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:21
+msgid "Add battery information and device controls to the menu"
+msgstr "பட்டியில் மின்கலத் தகவலையும் சாதனக் கட்டுப்பாடுகளையும் சேர்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:26
+msgid "Enable popup submenu widget mode"
+msgstr "மேல்தோன்றித் துணைப்பட்டி விட்செட் பயன்முறையை இயக்கு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:27
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"மின்கல அளவுகளையும் பிற கட்டுப்பாடுகளையும் (ANC, இருந்தால்) காட்டும் துணைப்பட்டியைச் "
+"சேர்க்கும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:32
+msgid "Show battery icon for Bluetooth devices"
+msgstr "புளூடூத் சாதனங்களுக்கு மின்கல ஐகானைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:33
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr "புளூடூத் சாதன மின்கல அளவிற்கான ஐகானை மேல்தோன்று பட்டியில் காட்டும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:38
+msgid "Show Bluetooth device battery percentage"
+msgstr "புளூடூத் சாதன மின்கல விழுக்காட்டைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:39
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "புளூடூத் சாதன மின்கல அளவு விழுக்காட்டை உரையாகக் காட்டும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:44
+msgid "Display battery level icon before text"
+msgstr "உரைக்கு முன் மின்கல அளவு ஐகானைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:45
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "மின்கல அளவு ஐகானின் இடத்தையும் விழுக்காட்டு உரையின் இடத்தையும் மாற்றும்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:52
+msgid "Sort By History"
+msgstr "வரலாற்றின்படி வரிசைப்படுத்து"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:55
+msgid "Sort devices by connection history"
+msgstr "இணைப்பு வரலாற்றின்படி சாதனங்களை வரிசைப்படுத்து"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:56
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"இணைப்பு வரலாற்றின்படி சாதனங்களை வரிசைப்படுத்த இயக்குங்கள்; இணைப்பு நிலை, "
+"மாற்றுப்பெயர்ப்படி வரிசைப்படுத்த முடக்குங்கள்"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:9
+msgid "Enable UPower Devices"
+msgstr "UPower சாதனங்களை இயக்கு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:12
+msgid "Enable indicator for UPower devices"
+msgstr "UPower சாதனங்களுக்குக் குறிகாட்டியை இயக்கு"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:13
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"2.4GHz கம்பியில்லாச் சுட்டி, விசைப்பலகை போன்ற சில UPower சாதனங்கள், கருனியோ மூன்றாம் "
+"தரப்பு இயக்கிகளோ ஆதரித்தால் மின்கல அளவை அறிவிக்கும். அவற்றின் மின்கல நிலையை GNOME "
+"கணினித் தட்டில் காட்ட இவ்விருப்பத்தை இயக்குங்கள்."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:24
+msgid "No compatible device found!"
+msgstr "பொருத்தமான சாதனம் எதுவும் கிடைக்கவில்லை!"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
 msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
 msgstr "தட்டு சின்னங்கள். Jonas Kümmerlin, Marco Trevisan மற்றும் பல ஆசிரியர்கள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
 msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "புளூடூத் மின்கல அளவுகள். maniacx மற்றும் பங்களிப்பாளர்கள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
 msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
 msgstr "பட்டையை மறைத்தல். Thomas Vogt, Mathieu Lutfy மற்றும் பங்களிப்பாளர்கள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
 msgid "The idea of the see-through bar. By Enrico Sorio"
 msgstr "ஒளிபுகும் பட்டை என்ற எண்ணம். Enrico Sorio"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
 msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
 msgstr "இந்த அமைப்புகள் சாளரத்தின் கூறுகள், Tare Dock வழியாக. NarkAgni"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "பற்றி"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:79
 msgid "Links"
 msgstr "இணைப்புகள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:82
 msgid "GitHub Repository"
 msgstr "GitHub களஞ்சியம்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:89
 msgid "Credits"
 msgstr "நன்றிகள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
 msgid "Tare Topbar joins the work of these projects into one extension"
 msgstr "Tare Topbar இந்தத் திட்டங்களின் பணியை ஒரே நீட்டிப்பில் இணைக்கிறது"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:98
 msgid "Disclaimer"
 msgstr "பொறுப்புத் துறப்பு"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
 msgid ""
 "Tare Topbar is an independent open-source project. The projects above do not "
 "support it: report problems with Tare Topbar to Tare Topbar."
@@ -151,6 +977,7 @@ msgstr ""
 "அளிப்பதில்லை: Tare Topbar சிக்கல்களை Tare Topbar இடம் தெரிவிக்கவும்."
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
 msgid ""
 "A see-through top bar that hides, with tray icons and Bluetooth battery "
 "levels"
@@ -158,222 +985,336 @@ msgstr ""
 "மறைந்துகொள்ளும் ஒளிபுகும் மேல் பட்டை, தட்டு சின்னங்கள் மற்றும் புளூடூத் மின்கல அளவுகளுடன்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "Groups"
 msgstr "குழுக்கள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "The bar is clear, with a background behind each group of items"
 msgstr ""
 "பட்டை தெளிவாக இருக்கும், ஒவ்வொரு உருப்படிக் குழுவின் பின்னும் ஒரு பின்னணி இருக்கும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "Whole Bar"
 msgstr "முழுப் பட்டை"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "The bar is tinted from edge to edge"
 msgstr "பட்டை ஓரத்திலிருந்து ஓரம் வரை நிறமூட்டப்படும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
 msgid "Look"
 msgstr "தோற்றம்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
 msgid "See-Through Top Bar"
 msgstr "ஒளிபுகும் மேல் பட்டை"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
 msgid "The wallpaper shows through, behind the items or behind the whole bar"
 msgstr "உருப்படிகளின் பின்னோ முழுப் பட்டையின் பின்னோ சுவர்த்தாள் தெரியும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
 msgid "Background"
 msgstr "பின்னணி"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
 msgid "Behind"
 msgstr "எதன் பின்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
 msgid "Match What Is Behind"
 msgstr "பின்னால் இருப்பதற்கு ஏற்ப அமை"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
 msgid ""
 "The background takes the main colour of the window or wallpaper behind it"
 msgstr "பின்னால் உள்ள சாளரம் அல்லது சுவர்த்தாளின் முதன்மை நிறத்தைப் பின்னணி எடுத்துக்கொள்ளும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
 msgid "Colour"
 msgstr "நிறம்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
 msgid "Black suits most wallpapers"
 msgstr "கருப்பு பெரும்பாலான சுவர்த்தாள்களுக்குப் பொருந்தும்"
 
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "ஒளிபுகாநிலை"
+
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
 msgid "0% shows only the wallpaper, 100% is a solid colour"
 msgstr "0% சுவர்த்தாளை மட்டும் காட்டும், 100% முழு நிறம்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
 msgid "Corner Radius"
 msgstr "மூலை ஆரம்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
 msgid "Windows"
 msgstr "சாளரங்கள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
 msgid "Fill the Bar Under Windows"
 msgstr "சாளரங்களின் அருகே பட்டையை நிரப்பு"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
 msgid "When a window reaches the bar, such as a maximized one"
 msgstr "ஒரு சாளரம் பட்டையைத் தொடும்போது, எ.கா. பெரிதாக்கப்பட்ட சாளரம்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
 msgid "Opacity Under Windows"
 msgstr "சாளரங்களின் அருகே ஒளிபுகாநிலை"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
 msgid "Overview"
 msgstr "மேலோட்டம்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
 msgid "Same Look in the Overview"
 msgstr "மேலோட்டத்திலும் அதே தோற்றம்"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
 msgid "Off: the overview shows the bar the way GNOME draws it there"
 msgstr "முடக்கம்: GNOME வரையும் விதத்திலேயே மேலோட்டம் பட்டையைக் காட்டும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
 msgid "Battery levels in the Bluetooth menu of Quick Settings"
 msgstr "விரைவு அமைப்புகளின் புளூடூத் பட்டியலில் மின்கல அளவுகள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
 msgid "Battery levels in the bar"
 msgstr "பட்டையில் மின்கல அளவுகள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
 msgid "Shape, size and colours of the battery icons"
 msgstr "மின்கலச் சின்னங்களின் வடிவம், அளவு மற்றும் நிறங்கள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
 msgid "Choose the icon of each paired device, or leave one out"
 msgstr ""
 "இணைக்கப்பட்ட ஒவ்வொரு சாதனத்தின் சின்னத்தையும் தேர்ந்தெடுக்கவும், அல்லது ஒன்றை விலக்கவும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
 msgid "Mice, keyboards and controllers that report their battery to the system"
 msgstr "தங்கள் மின்கலத்தை கணினிக்குத் தெரிவிக்கும் சுட்டிகள், விசைப்பலகைகள், கட்டுப்படுத்திகள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
 msgid "Devices that report their battery over Bluetooth Low Energy"
 msgstr "Bluetooth Low Energy வழியாகத் தங்கள் மின்கலத்தைத் தெரிவிக்கும் சாதனங்கள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
 msgid "Earbuds with a level for each bud and the case"
 msgstr "ஒவ்வொரு காதணிக்கும் பெட்டிக்கும் தனி அளவு கொண்ட காதணி கேட்பிகள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
 msgid "Bluetooth"
 msgstr "புளூடூத்"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
 msgid "Bluetooth Battery Levels"
 msgstr "புளூடூத் மின்கல அளவுகள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
 msgid "See how much battery your headphones, mouse or keyboard have left"
 msgstr ""
 "உங்கள் கேட்பி, சுட்டி அல்லது விசைப்பலகையில் எவ்வளவு மின்கலம் மீதமுள்ளது எனப் பாருங்கள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
 msgid "Devices"
 msgstr "சாதனங்கள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
 msgid "Stays"
 msgstr "நிலைத்திருக்கும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
 msgid "Hiding"
 msgstr "மறை"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
 msgid "Hide the Top Bar"
 msgstr "மேல் பட்டையை மறை"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
 msgid "The bar slides away and gives its space to your windows"
 msgstr "பட்டை நகர்ந்து சென்று தன் இடத்தை உங்கள் சாளரங்களுக்குத் தரும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
 msgid "When the bar steps out of the way"
 msgstr "பட்டை எப்போது வழிவிடும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "ஒரு சாளரம் இடத்தை எடுக்கும்போது மட்டும் பட்டையை மறை"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
 msgid "Off: the bar is always hidden"
 msgstr "முடக்கம்: பட்டை எப்போதும் மறைந்திருக்கும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "செயலில் உள்ள சாளரம் இடத்தை எடுக்கும்போது மட்டும்"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "Screen Edge"
 msgstr "திரையின் ஓரம்"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "What brings the bar back"
 msgstr "பட்டையைத் திரும்பக் கொண்டுவருவது எது"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "சுட்டி திரையின் ஓரத்தை நெருங்கும்போது பட்டையைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "அந்நிலையில், முழுத்திரையிலும் பட்டையைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "அந்நிலையில், மேலோட்டத்தையும் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
 msgid "Edge Push"
 msgstr "ஓர அழுத்தம்"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
 msgid "How hard the pointer has to push against the edge"
 msgstr "சுட்டி ஓரத்தை எவ்வளவு வலுவாகத் தள்ள வேண்டும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
 msgid "Edge Push Time"
 msgstr "ஓர அழுத்த நேரம்"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
 msgid "The push has to happen within this time"
 msgstr "இந்த நேரத்திற்குள் அழுத்தம் நிகழ வேண்டும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "பட்டை மறைந்திருந்தாலும் செயல் மூலையை இயக்கத்தில் வை"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "மேலோட்டத்தில் பட்டையைக் காட்டு"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "மேல் பட்டை மறைந்திருக்கும்போது வட்டமான மூலைகளை வைத்திரு"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
 msgid "For themes that draw rounded screen corners under the bar"
 msgstr "பட்டையின் கீழ் வட்டமான திரை மூலைகளை வரையும் கருப்பொருள்களுக்கு"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "அசைவூட்டம்"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
 msgid "Slide at the Screen Edge"
 msgstr "திரை ஓரத்தில் நகர்வு"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
 msgid "Slide for the Overview"
 msgstr "மேலோட்டத்திற்கான நகர்வு"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "விசைப்பலகை குறுக்குவழிகள்"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "Show the Bar"
 msgstr "பட்டையைக் காட்டு"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "A key combination that brings the bar back"
 msgstr "பட்டையைத் திரும்பக் கொண்டுவரும் விசைச் சேர்க்கை"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
 msgid "Hides Again After"
 msgstr "மீண்டும் மறையும் நேரம்"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "குறுக்குவழியை மீண்டும் அழுத்தினால் பட்டை மறையும்"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
 msgid "Turn It Off"
 msgstr "அதை முடக்கு"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
 msgid "%s is still on"
 msgstr "%s இன்னும் இயக்கத்தில் உள்ளது"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
 msgid ""
 "It does the same job, so this part of Tare Topbar waits until you turn it off"
 msgstr ""
@@ -381,14 +1322,17 @@ msgstr ""
 "பகுதி காத்திருக்கும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/ResetButtons.js:45
 msgid "Reset all in this group"
 msgstr "இந்தக் குழுவில் உள்ள அனைத்தையும் மீட்டமை"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:38
 msgid "Set Shortcut"
 msgstr "குறுக்குவழியை அமை"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
 msgid ""
 "Press a key combination, e.g. Super+Alt+T\n"
 "Esc cancels, Backspace clears"
@@ -397,149 +1341,115 @@ msgstr ""
 "Esc ரத்து செய்யும், Backspace அழிக்கும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:92
 msgid "None"
 msgstr "ஏதுமில்லை"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
 msgid "Remove shortcut"
 msgstr "குறுக்குவழியை நீக்கு"
 
+#: src/prefs/TrayPage.js:24
+msgid "Center"
+msgstr "மையம்"
+
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
 msgid "Automatic"
 msgstr "தானியங்கி"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
 msgid "Tray"
 msgstr "தட்டு"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
 msgid "Tray Icons"
 msgstr "தட்டு சின்னங்கள்"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
 msgid "Apps that keep running in the background show their icon in the bar"
 msgstr "பின்னணியில் தொடர்ந்து இயங்கும் செயலிகள் தங்கள் சின்னத்தைப் பட்டையில் காட்டும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:44
 msgid "Icons"
 msgstr "சின்னங்கள்"
 
 # Machine translation, not reviewed.
-msgid "Icon Look"
-msgstr "சின்னத் தோற்றம்"
-
-# Machine translation, not reviewed.
-msgid "100% makes every icon grey"
-msgstr "100% எல்லாச் சின்னங்களையும் சாம்பல் நிறமாக்கும்"
-
-# Machine translation, not reviewed.
-msgid "Give the tray icon of an app another icon"
-msgstr "ஒரு செயலியின் தட்டு சின்னத்திற்கு வேறு சின்னம் கொடுங்கள்"
-
-# Machine translation, not reviewed.
-msgid "About"
-msgstr "பற்றி"
-
-# Machine translation, not reviewed.
-msgid "Quick Menu"
-msgstr "விரைவுப் பட்டியல்"
-
-# Machine translation, not reviewed.
-msgid "Indicator"
-msgstr "காட்டி"
-
-# Machine translation, not reviewed.
-msgid "Battery Widget Settings"
-msgstr "மின்கல நிரல்பலகை அமைப்புகள்"
-
-# Machine translation, not reviewed.
-msgid "Device"
-msgstr "சாதனம்"
-
-# Machine translation, not reviewed.
-msgid "UPower"
-msgstr "UPower"
-
-# Machine translation, not reviewed.
-msgid "Battery Service (BAS)"
-msgstr "மின்கலச் சேவை (BAS)"
-
-# Machine translation, not reviewed.
-msgid "BudsLink Companion"
-msgstr "BudsLink Companion"
-
-# Machine translation, not reviewed.
-msgid "Only hide panel when a window takes the space"
-msgstr "ஒரு சாளரம் இடத்தை எடுக்கும்போது மட்டும் பட்டையை மறை"
-
-# Machine translation, not reviewed.
-msgid "Only when the active window takes the space"
-msgstr "செயலில் உள்ள சாளரம் இடத்தை எடுக்கும்போது மட்டும்"
-
-# Machine translation, not reviewed.
-msgid "Show panel when mouse approaches edge of the screen"
-msgstr "சுட்டி திரையின் ஓரத்தை நெருங்கும்போது பட்டையைக் காட்டு"
-
-# Machine translation, not reviewed.
-msgid "In the above case, also show panel when fullscreen"
-msgstr "அந்நிலையில், முழுத்திரையிலும் பட்டையைக் காட்டு"
-
-# Machine translation, not reviewed.
-msgid "In the above case show overview, too"
-msgstr "அந்நிலையில், மேலோட்டத்தையும் காட்டு"
-
-# Machine translation, not reviewed.
-msgid "Keep hot corner sensitive, even in hidden state"
-msgstr "பட்டை மறைந்திருந்தாலும் செயல் மூலையை இயக்கத்தில் வை"
-
-# Machine translation, not reviewed.
-msgid "Show panel in overview"
-msgstr "மேலோட்டத்தில் பட்டையைக் காட்டு"
-
-# Machine translation, not reviewed.
-msgid "Keep round corners when top bar is hidden"
-msgstr "மேல் பட்டை மறைந்திருக்கும்போது வட்டமான மூலைகளை வைத்திரு"
-
-# Machine translation, not reviewed.
-msgid "Animation"
-msgstr "அசைவூட்டம்"
-
-# Machine translation, not reviewed.
-msgid "Keyboard shortcuts"
-msgstr "விசைப்பலகை குறுக்குவழிகள்"
-
-# Machine translation, not reviewed.
-msgid "Pressing the shortcut again rehides the panel"
-msgstr "குறுக்குவழியை மீண்டும் அழுத்தினால் பட்டை மறையும்"
-
-# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:46
 msgid "Tray Horizontal Alignment"
 msgstr "தட்டின் கிடைமட்டச் சீரமைப்பு"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Compact Mode"
 msgstr "கச்சிதப் பயன்முறை"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Puts tray indicators closer together"
 msgstr "தட்டு காட்டிகளை நெருக்கமாக வைக்கும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Enable Legacy Tray Icons support"
 msgstr "பழைய தட்டு சின்னங்களுக்கான ஆதரவை இயக்கு"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Add X11 legacy tray icons to the panel area"
 msgstr "பழைய X11 தட்டு சின்னங்களைப் பட்டையில் சேர்க்கும்"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "சின்னத் தோற்றம்"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:54
 msgid "Icon Size"
 msgstr "சின்ன அளவு"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:58
 msgid "Desaturation"
 msgstr "நிறச்செறிவு குறைப்பு"
 
 # Machine translation, not reviewed.
-msgid "Charging"
-msgstr "சார்ஜ் ஆகிறது"
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "100% எல்லாச் சின்னங்களையும் சாம்பல் நிறமாக்கும்"
+
+#: src/prefs/TrayPage.js:60
+msgid "Brightness"
+msgstr "பிரகாசம்"
+
+#: src/prefs/TrayPage.js:62
+msgid "Contrast"
+msgstr "மாறுபாடு"
+
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
+msgid "Custom Icons"
+msgstr "தனிப்பயன் சின்னங்கள்"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "ஒரு செயலியின் தட்டு சின்னத்திற்கு வேறு சின்னம் கொடுங்கள்"
+
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "குறிகாட்டி ஐடி"
+
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "ஐகான் பெயர்"
+
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "கவனம் ஐகான் பெயர்"

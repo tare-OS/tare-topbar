@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Merges the translations of the three upstream projects into po/, one file per language.
+# Merges the translations of the three upstream projects into the languages that po/ has.
 #
 #   tools/merge-translations.sh <appindicator checkout> <hidetopbar checkout> <Bluetooth-Battery-Meter checkout>
 #
@@ -7,7 +7,11 @@
 # projects translate the same text, the first one named wins. Text that only Tare Topbar has
 # (its own settings pages) is not in any of them, so its translations exist only in po/.
 #
-# A po/<language>.po that already exists is read first, so translations added here survive.
+# Each po/<language>.po is read first, so translations added here survive. A language without
+# such a file is left out: Tare Topbar does not ship every language its upstreams have. To add
+# one, make its file first: msginit -i po/tare-topbar@tare-os.pot -l <language> -o po/<language>.po
+#
+# Run "make mergepo" afterwards. It sets aside the text that Tare Topbar does not use.
 set -euo pipefail
 
 [[ $# -eq 3 ]] || {
@@ -23,7 +27,6 @@ appindicator=$(realpath "$1")
 hidetopbar=$(realpath "$2")
 bluetooth=$(realpath "$3")
 root=$(cd "$(dirname "$0")/.." && pwd)
-mkdir -p "$root/po"
 
 # Hide Top Bar names some languages with their country; the other two do not.
 short_code() {
@@ -35,12 +38,18 @@ short_code() {
 	esac
 }
 
+# The files to merge for each language, one a line, our own first.
 declare -A sources=()
-add() { sources[$1]+="${sources[$1]:+$'\n'}$2"; }
-
 for po in "$root"/po/*.po; do
-	[[ -e $po ]] && add "$(basename "$po" .po)" "$po"
+	[[ -e $po ]] && sources[$(basename "$po" .po)]=$po
 done
+
+# Leaves out a language that po/ does not have.
+add() {
+	[[ -v sources[$1] ]] || return 0
+	sources[$1]+=$'\n'$2
+}
+
 for po in "$appindicator"/locale/*.po "$bluetooth"/po/*.po; do
 	add "$(basename "$po" .po)" "$po"
 done
@@ -57,4 +66,4 @@ for language in "${!sources[@]}"; do
 	mv "$merged" "$root/po/$language.po"
 done
 
-echo "merge-translations: wrote ${#sources[@]} languages to po/"
+echo "merge-translations: updated ${#sources[@]} languages in po/"

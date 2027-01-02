@@ -8,9 +8,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tare-topbar\n"
-"Report-Msgid-Bugs-To: https://github.com/ubuntu/gnome-shell-extension-"
-"appindicator\n"
-"POT-Creation-Date: 2023-03-07 02:36+0100\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
 "PO-Revision-Date: 2023-04-20 12:56+0300\n"
 "Last-Translator: Sabri Ünal <libreajans@gmail.com>\n"
 "Language-Team: Turkish <takim@gnome.org.tr>\n"
@@ -18,769 +17,951 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.2.2\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "Enable Legacy Tray Icons support"
-msgstr "Eski Tepsi Simgeleri desteğini etkinleştir"
-
-msgid "Opacity (min: 0, max: 255)"
-msgstr "Opaklık (az: 0, çok: 255)"
-
-msgid "Desaturation (min: 0.0, max: 1.0)"
-msgstr "Doygunluk (az: 0.0, çok: 1.0)"
-
-msgid "Brightness (min: -1.0, max: 1.0)"
-msgstr "Parlaklık (az: -1.0, çok: 1.0)"
-
-msgid "Contrast (min: -1.0, max: 1.0)"
-msgstr "Karşıtlık (az: -1.0, çok: 1.0)"
-
-msgid "Icon size (min: 0, max: 96)"
-msgstr "Simge boyutu (az: 0, çok : 96)"
-
-msgid "Tray horizontal alignment"
-msgstr "Tepsi yatay hizalama"
-
-msgid "Center"
-msgstr "Ortala"
-
-msgid "Left"
-msgstr "Sol"
-
-msgid "Right"
-msgstr "Sağ"
-
-msgid "Indicator ID"
-msgstr "Belirteç Kimliği"
-
-msgid "Icon Name"
-msgstr "Simge Adı"
-
-msgid "Attention Icon Name"
-msgstr "Dikkat Simgesi Adı"
-
-msgid "Preferences"
-msgstr "Tercihler"
-
-msgid "Custom Icons"
-msgstr "Özel Simgeler"
-
-msgid "Enable legacy tray icons support"
-msgstr "Eski tepsi simgeleri desteğini etkinleştir"
-
-msgid "Saturation"
-msgstr "Doygunluk"
-
-msgid "Brightness"
-msgstr "Parlaklık"
-
-msgid "Contrast"
-msgstr "Karşıtlık"
-
-msgid "Opacity"
-msgstr "Matlık"
-
-msgid "Icon size"
-msgstr "Simge boyutu"
-
-msgid "Icon size in pixel"
-msgstr "Simge boyutu (piksel olarak)"
-
-msgid "Icon spacing"
-msgstr "Simge boşluğu"
-
-msgid "Icon spacing within the tray"
-msgstr "Tepsi içindeki simge boşluğu"
-
-msgid "Position in tray"
-msgstr "Tepsideki konumu"
-
-msgid "Set where the Icon tray should appear in Gnome tray"
-msgstr "Simge tepsisinin GNOME tepsisinde nerede görüneceğini ayarla"
-
-msgid "Order in tray"
-msgstr "Tepsideki sırası"
-
-msgid "Set where the Icon tray should appear among other trays"
-msgstr "Simge tepsisinin diğer tepsiler arasında nerede görüneceğini ayarla"
-
-msgid "Custom icons"
-msgstr "Özel simgeler"
-
-msgid "Replace any icons with custom icons from themes"
-msgstr "Herhangi bir simgeyi temalardaki özel simgelerle değiştir"
-
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
 msgid "Bluetooth Battery Meter"
-msgstr ""
+msgstr "Bluetooth Pil Ölçer"
 
-#, javascript-format
-msgid "%d Connected"
-msgid_plural "%d Connected"
-msgstr[0] "%d Bağlı"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "Şarj oluyor"
 
-msgid "Expand submenu"
-msgstr ""
-
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
 msgid "Disconnect"
 msgstr "Bağlantıyı Kes"
 
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
 msgid "Connect"
 msgstr "Bağlan"
 
-#, javascript-format
-msgid "Disconnect %s"
-msgstr "%s Bağlantısını Kes"
-
-#, javascript-format
-msgid "Connect to %s"
-msgstr "Bağlan: %s"
-
-msgid "Pin to panel"
-msgstr ""
-
-msgid "Device settings"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
 msgid "Collapse submenu"
-msgstr ""
-
-msgid "Battery Status:"
-msgstr ""
-
-msgid "Reported"
-msgstr ""
-
-msgid "Not Available"
-msgstr ""
-
-msgid "Reported from Battery Service (BAS)"
-msgstr ""
-
-msgid "Reported from BudsLink app"
-msgstr ""
-
-msgid "Icon"
-msgstr "simge"
-
-msgid "Select Icon"
-msgstr ""
-
-msgid "Select the icon used for the indicator and quick menu"
-msgstr ""
-
-msgid "Icon can be configured in Battery Service (BAS) Settings"
-msgstr ""
-
-msgid "Go to Battery Service (BAS) Settings to change the icon"
-msgstr ""
-
-msgid "Icon can be configured in the BudsLink app"
-msgstr ""
-
-msgid "Open the BudsLink app to change the icon"
-msgstr ""
+msgstr "Alt menüyü daralt"
 
 # Machine translation, not reviewed.
-msgid "Quick Menu"
-msgstr "Hızlı Menü"
-
-msgid "Display Battery Level"
-msgstr ""
-
-msgid "Display battery level in the Bluetooth panel quick menu"
-msgstr ""
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "Alt menüyü genişlet"
 
 # Machine translation, not reviewed.
-msgid "Indicator"
-msgstr "Gösterge"
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
+msgid "Pin to panel"
+msgstr "Panele sabitle"
 
-msgid "Configure Indicator"
-msgstr ""
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
+msgid "Device settings"
+msgstr "Aygıt ayarları"
 
-msgid "Choose how the indicator should behave"
-msgstr ""
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "%d – %d%% için renk ata"
 
-msgid "Do not show Icon"
-msgstr ""
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "%d – %d%% pil düzeyi aralığı için renk belirle"
 
-msgid "Show Icon without Battery level"
-msgstr ""
-
-msgid "Show Icon with Battery Level"
-msgstr ""
-
-msgid "Hide Icon"
-msgstr ""
-
-msgid "Show Icon"
-msgstr ""
-
-msgid "Configure device."
-msgstr ""
-
-msgid ""
-"Delete device information: The button is available after unpairing device"
-msgstr ""
-
-msgid "(Removed)"
-msgstr ""
-
-msgid "(Paired)"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:58
 msgid ""
 "Install BudsLink from Flathub to monitor battery levels for multiple devices "
 "and access advanced controls such as noise control, equalizer, and gestures, "
 "when supported by the device"
 msgstr ""
+"Birden çok aygıtın pil düzeyini izlemek ve aygıt desteklediğinde gürültü "
+"denetimi, ekolayzır ve hareketler gibi gelişmiş denetimlere erişmek için "
+"Flathub’dan BudsLink’i kurun"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:62
 msgid "Currently supported earbuds and headbands are:"
-msgstr ""
+msgstr "Şu anda desteklenen kulak içi ve kafa bantlı kulaklıklar:"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:65
 msgid "AirPods"
 msgstr "AirPods"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:66
 msgid "Beats"
 msgstr "Beats"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:67
 msgid "Sony"
 msgstr "Sony"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:68
 msgid "Samsung Galaxy Buds"
 msgstr "Samsung Galaxy Buds"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:69
 msgid "Nothing / CMF"
 msgstr "Nothing / CMF"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:70
 msgid "Bose"
 msgstr "Bose"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:71
 msgid "Sennheiser"
 msgstr "Sennheiser"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:72
 msgid "Redmi / Xiaomi"
 msgstr "Redmi / Xiaomi"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:78
 msgid "Installed"
-msgstr ""
+msgstr "Kurulu"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:80
 msgid "Update Extension"
-msgstr ""
+msgstr "Uzantıyı Güncelle"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:82
 msgid "Update BudsLink"
-msgstr ""
+msgstr "BudsLink’i Güncelle"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:84
 msgid "Not Installed"
-msgstr ""
+msgstr "Kurulu Değil"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:88
 msgid "Refresh"
-msgstr ""
+msgstr "Yenile"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
+msgid "Battery Status:"
+msgstr "Pil Durumu:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Reported"
+msgstr "Bildirilen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Not Available"
+msgstr "Yok"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:55
+msgid "Reported from Battery Service (BAS)"
+msgstr "Pil Hizmetinden (BAS) bildirildi"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:57
+msgid "Reported from BudsLink app"
+msgstr "BudsLink uygulamasından bildirildi"
+
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
+msgid "Icon"
+msgstr "simge"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
+msgid "Select Icon"
+msgstr "Simge Seç"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "Gösterge ve hızlı menü için kullanılacak simgeyi seçin"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:76
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr "Simge, Pil Hizmeti (BAS) Ayarlarından yapılandırılabilir"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:77
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr "Simgeyi değiştirmek için Pil Hizmeti (BAS) Ayarlarına gidin"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:79
+msgid "Icon can be configured in the BudsLink app"
+msgstr "Simge BudsLink uygulamasından yapılandırılabilir"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:80
+msgid "Open the BudsLink app to change the icon"
+msgstr "Simgeyi değiştirmek için BudsLink uygulamasını açın"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
+msgid "Quick Menu"
+msgstr "Hızlı Menü"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:145
+msgid "Display Battery Level"
+msgstr "Pil Düzeyini Göster"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:146
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "Pil düzeyini Bluetooth paneli hızlı menüsünde göster"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
+msgid "Indicator"
+msgstr "Gösterge"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
+msgid "Configure Indicator"
+msgstr "Göstergeyi Yapılandır"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
+msgid "Choose how the indicator should behave"
+msgstr "Göstergenin nasıl davranacağını seçin"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:175
+msgid "Do not show Icon"
+msgstr "Simgeyi Gösterme"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:176
+msgid "Show Icon without Battery level"
+msgstr "Simgeyi Pil Düzeyi Olmadan Göster"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:177
+msgid "Show Icon with Battery Level"
+msgstr "Simgeyi Pil Düzeyiyle Göster"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
+msgid "Hide Icon"
+msgstr "Simgeyi Gizle"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
+msgid "Show Icon"
+msgstr "Simgeyi Göster"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
+msgid "Configure device."
+msgstr "Aygıtı yapılandır."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:243
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+"Aygıt bilgisini sil: Düğme, aygıtın eşleştirmesi kaldırıldıktan sonra "
+"kullanılabilir"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:275
+msgid "(Removed)"
+msgstr "(Kaldırıldı)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:276
+msgid "(Paired)"
+msgstr "(Eşleştirilmiş)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Tek Gösterge, Panel Düğmesi, Hızlı Menü, Albüm Kapağı"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Birden Çok Gösterge, Dairesel Pil Bileşenleri"
+
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "İkon "
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "Pil 1 Simgesi"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "Pil 2 Simgesi"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "Pil 3 Simgesi"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "Pil Hizmeti (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:188
 #, javascript-format
-msgid "Assign color for %d – %d%%"
-msgstr ""
+msgid "The button is available after disabling %s mode"
+msgstr "Düğme, %s kipi devre dışı bırakıldıktan sonra kullanılabilir"
 
-#, javascript-format
-msgid "Set color for the battery level range of %d – %d%%"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/quickSettings.js:78
 #, javascript-format
 msgid ""
 "Certain Bluetooth devices do not report battery level until Bluez's "
 "experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
 "for details."
 msgstr ""
+"Bazı Bluetooth aygıtları, Bluez’in deneysel özellikleri sistemde "
+"etkinleştirilmedikçe pil düzeyi bildirmez. Ayrıntılar için <a "
+"href=\"%s\">Readme</a> dosyasına bakın."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:101
 msgid "Alias"
-msgstr ""
+msgstr "Takma ad"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:105
 msgid "Device Alias"
-msgstr ""
+msgstr "Aygıtın Takma Adı"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:199
 msgid ""
 "Delete device information: The button is available after upower device are "
 "removed"
 msgstr ""
+"Aygıt bilgisini sil: Düğme, UPower aygıtı kaldırıldıktan sonra kullanılabilir"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:232
 msgid "(Offline)"
-msgstr ""
+msgstr "(Çevrim dışı)"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:233
 msgid "(Online)"
-msgstr ""
-
-msgid "GNU General Public License, version 3 or later"
-msgstr "GNU Genel Kamu Lisansı, sürüm 3 ya da sonrası"
-
-#, javascript-format
-msgid "© %s %s"
-msgstr "© %s %s"
-
-#, javascript-format
-msgid ""
-"This application comes with absolutely no warranty. See the <a "
-"href=\"%s\">%s</a> for details."
-msgstr ""
-"Bu program kesinlikle hiçbir garanti vermiyor. Ayrıntılar için <a "
-"href=\"%s\">%s</a> bağlantısına bakın."
-
-msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
-msgstr ""
-
-msgid "Multiple Indicators, Circular Battery Widgets"
-msgstr ""
-
-msgid "Icon "
-msgstr "İkon "
-
-msgid "Battery 1 Icon"
-msgstr ""
-
-msgid "Battery 2 Icon"
-msgstr ""
-
-msgid "Battery 3 Icon"
-msgstr ""
+msgstr "(Çevrim içi)"
 
 # Machine translation, not reviewed.
-msgid "Battery Service (BAS)"
-msgstr "Pil Hizmeti (BAS)"
-
-#, javascript-format
-msgid "The button is available after disabling %s mode"
-msgstr ""
-
-msgid "UPower"
-msgstr "UPower"
-
-msgid "Enable UPower Devices"
-msgstr ""
-
-msgid "Enable indicator for UPower devices"
-msgstr ""
-
-msgid ""
-"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
-"report battery levels if supported by the kernel or third-party drivers. "
-"Enable this option to display their battery status in the GNOME system tray."
-msgstr ""
-
-msgid "Configuration by Device"
-msgstr ""
-
-msgid "Note: General settings override device-specific settings"
-msgstr ""
-
-msgid "No compatible device found!"
-msgstr ""
-
-# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
 msgid "Battery Widget Settings"
 msgstr "Pil Araç Takımı Ayarları"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
 msgid "Indicator Widget Settings"
-msgstr ""
+msgstr "Gösterge Bileşeni Ayarları"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
 msgid ""
 "Indicator Battery Widget Settings available only for System Tray mode or "
 "Panel Button mode with multiple indicators"
 msgstr ""
+"Gösterge Pil Bileşeni Ayarları yalnızca Sistem Tepsisi kipinde veya birden "
+"çok göstergeli Panel Düğmesi kipinde kullanılabilir"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
 msgid "Show icon only (Hide Bar/Dots)"
-msgstr ""
+msgstr "Yalnızca simgeyi göster (Çubuğu/Noktaları gizle)"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
 msgid ""
 "Hides the battery level indicator on the icon. Pair with text percentage for "
 "battery information"
 msgstr ""
+"Simgedeki pil düzeyi göstergesini gizler. Pil bilgisi için yüzde metniyle "
+"birlikte kullanın"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
 msgid "Display battery percentage as text"
-msgstr ""
+msgstr "Pil yüzdesini metin olarak göster"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
 msgid "Displays battery percentage beside the Bluetooth device icon"
-msgstr ""
+msgstr "Pil yüzdesini Bluetooth aygıt simgesinin yanında gösterir"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
 msgid "Battery Level Indicator Type"
-msgstr ""
+msgstr "Pil Düzeyi Göstergesi Türü"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
 msgid "Dots offer better visibility"
-msgstr ""
+msgstr "Noktalar daha iyi görünür"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
 msgid "Battery Bar Position"
-msgstr ""
+msgstr "Pil Çubuğu Konumu"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
 msgid "Choose where to display the battery bar relative to the device icon"
-msgstr ""
+msgstr "Pil çubuğunun aygıt simgesine göre nerede gösterileceğini seçin"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
 msgid "Device Icon Size"
-msgstr ""
+msgstr "Aygıt Simgesi Boyutu"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
 msgid ""
 "Adjust the size of the device icon displayed above the battery level "
 "indicator"
 msgstr ""
-
-msgid "Battery Indicator Color Scheme"
-msgstr ""
-
-msgid "Choose color scheme for level bar/dots"
-msgstr ""
-
-msgid "Circle Widget Settings"
-msgstr ""
-
-msgid "Circle Widget Color Scheme"
-msgstr ""
-
-msgid "Choose color scheme for battery circle widget"
-msgstr ""
-
-msgid "Battery Level Bar"
-msgstr ""
-
-msgid "Battery Level Dot"
-msgstr ""
-
-msgid "Below"
-msgstr ""
-
-msgid "Symbolic"
-msgstr ""
-
-msgid "Colored"
-msgstr ""
-
-msgid "Customized"
-msgstr ""
+"Pil düzeyi göstergesinin üstünde gösterilen aygıt simgesinin boyutunu "
+"ayarlayın"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
+msgid "Battery Indicator Color Scheme"
+msgstr "Pil Göstergesi Renk Düzeni"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
+msgid "Choose color scheme for level bar/dots"
+msgstr "Düzey çubuğu/noktaları için renk düzeni seçin"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
+msgid "Circle Widget Settings"
+msgstr "Dairesel Bileşen Ayarları"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
+msgid "Circle Widget Color Scheme"
+msgstr "Dairesel Bileşen Renk Düzeni"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
+msgid "Choose color scheme for battery circle widget"
+msgstr "Dairesel pil bileşeni için renk düzeni seçin"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
+msgid "Battery Level Bar"
+msgstr "Pil Düzeyi Çubuğu"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
+msgid "Battery Level Dot"
+msgstr "Pil Düzeyi Noktası"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
+msgid "Left"
+msgstr "Sol"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
+msgid "Right"
+msgstr "Sağ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
+msgid "Below"
+msgstr "Altında"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
+msgid "Symbolic"
+msgstr "Simgesel"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
+msgid "Colored"
+msgstr "Renkli"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
+msgid "Customized"
+msgstr "Özelleştirilmiş"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "BudsLink tümleştirmesini etkinleştir"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"Desteklenen kulaklıklar için ek özellikler sunmak üzere arka planda çalışan "
+"BudsLink uygulamasına eşlik eder"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "Google Fast Pair Hizmetlerini Devre Dışı Bırak"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"Bazı aygıtlar Google Fast Pair’i destekler ancak pil düzeyi bildirmez. Bunun "
+"yerine BlueZ pil bildirimini kullanmak için GFPS algılamayı devre dışı "
+"bırakın."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "Arka Plan Uygulamalarından Gizle"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "BudsLink’i GNOME Arka Plan Uygulamaları listesinden gizle"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "Kurulum Durumu"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "BudsLink Kurulum Durumu"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "Flathub’da BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "BudsLink Belgeleri"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
 msgid "Device"
 msgstr "Aygıt"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "Aygıta Göre Yapılandırma"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr "Not: Genel ayarlar aygıta özgü ayarları geçersiz kılar"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:13
 msgid "No Bluetooth device paired!"
-msgstr ""
+msgstr "Eşleştirilmiş Bluetooth aygıtı yok!"
 
-msgid "About"
-msgstr "Hakkında"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "Deneysel"
 
-msgid "Read me"
-msgstr "Beni Oku"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "Pil Hizmeti (BAS) Ayarları"
 
-msgid "Report an Issue"
-msgstr "Sorun Bildir"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "GATT Pil Hizmeti Bildirimini Etkinleştir"
 
-msgid "Translations"
-msgstr "Çeviriler"
-
-msgid "View sources on Github"
-msgstr "Github'da kaynak kodunu görüntüle"
-
-msgid "Legal"
-msgstr "Yasal"
-
-msgid "Weblate"
-msgstr "Weblate"
-
-msgid "Online Tutorials"
-msgstr "Çevrimiçi Eğitimler"
-
-msgid "Note!"
-msgstr "Not!"
-
-msgid "Quick Menu Settings"
-msgstr "Hızlı Menü Ayarları"
-
-msgid "Modify Bluetooth device menu"
-msgstr ""
-
-msgid "Add battery information and device controls to the menu"
-msgstr ""
-
-msgid "Enable popup submenu widget mode"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:23
 msgid ""
-"Adds a submenu that displays battery levels and other controls (ANC) if "
-"available"
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
 msgstr ""
+"GATT Pil Hizmetini (BAS) kullanarak Bluetooth aygıtlarının pil düzeyini "
+"göster."
 
-msgid "Show battery icon for Bluetooth devices"
-msgstr ""
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "Eşleştirilmiş uyumlu aygıt yok!"
 
-msgid "Displays an icon in the popup menu for Bluetooth device battery level"
-msgstr ""
-
-msgid "Show Bluetooth device battery percentage"
-msgstr "Bluetooth aygıtının pil yüzdesini göster"
-
-msgid "Displays Bluetooth device battery level percentage in text"
-msgstr "Bluetooth aygıtının pil düzeyi yüzdesini metin olarak gösterir"
-
-msgid "Display battery level icon before text"
-msgstr "Pil düzeyi simgesini metinden önce göster"
-
-msgid "Swaps position of battery level icon and percentage text"
-msgstr "Pil düzeyi simgesi ile yüzde metninin konumunu değiştirir"
-
-msgid "Sort By History"
-msgstr ""
-
-msgid "Sort devices by connection history"
-msgstr ""
-
-msgid ""
-"Enable to sort devices by connection history, or disable to sort by "
-"connection status and alias"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:9
 msgid "Bluetooth System Indicator Settings"
-msgstr ""
+msgstr "Bluetooth Sistem Göstergesi Ayarları"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:12
 msgid "Bluetooth Connection Status Indicator"
-msgstr ""
+msgstr "Bluetooth Bağlantı Durumu Göstergesi"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:13
 msgid ""
 "Hide conditionally: Displayed only when no other bluetooth related "
 "indicators are present"
 msgstr ""
+"Koşullu gizle: Yalnızca Bluetooth ile ilgili başka gösterge yokken gösterilir"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:27
 msgid "Battery Indicator Settings"
-msgstr ""
+msgstr "Pil Göstergesi Ayarları"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:30
 msgid "Choose Indicator mode"
-msgstr ""
+msgstr "Gösterge kipini seçin"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:31
 msgid ""
 "Off: No battery indicator.\n"
 "System Indicator: Battery icon in top bar.\n"
 "Panel Button: Battery icon with menu."
 msgstr ""
+"Kapalı: Pil göstergesi yok.\n"
+"Sistem Göstergesi: Üst çubukta pil simgesi.\n"
+"Panel Düğmesi: Menülü pil simgesi."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:45
 msgid "Panel Button Mode"
-msgstr ""
+msgstr "Panel Düğmesi Kipi"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:48
 msgid "Panel button indicator mode."
-msgstr ""
+msgstr "Panel düğmesi gösterge kipi."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:49
 msgid "On: Show one selected device. Off: Show all devices"
-msgstr ""
+msgstr "Açık: Seçili tek aygıtı göster. Kapalı: Tüm aygıtları göster"
 
+#: src/bluetooth/ui/indicator.ui:56
 msgid "Indicator Settings"
 msgstr "Gösterge Ayarları"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:59
 msgid "Show Multiple Battery Indicators per Device"
-msgstr ""
+msgstr "Aygıt Başına Birden Çok Pil Göstergesi Göster"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:60
 msgid ""
 "For devices with multiple batteries, when enabled, shows a separate "
 "indicator for each battery. When disabled, shows a single indicator "
 "representing the most critical (lowest) battery level of the device."
 msgstr ""
+"Birden çok pili olan aygıtlarda, etkinken her pil için ayrı bir gösterge "
+"gösterir. Devre dışıyken aygıtın en kritik (en düşük) pil düzeyini temsil "
+"eden tek bir gösterge gösterir."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:67
 msgid "Show Popup on Hover"
-msgstr ""
+msgstr "Üzerine Gelince Açılır Pencere Göster"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:70
 msgid "Show Detailed Info on Hover"
-msgstr ""
+msgstr "Üzerine Gelince Ayrıntılı Bilgi Göster"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:71
 msgid ""
 "Displays a popup with battery info and controls when the mouse pointer "
 "hovers over the indicator for a custom delay"
 msgstr ""
+"Fare imleci göstergenin üzerinde belirlenen süre durduğunda pil bilgisi ve "
+"denetimler içeren bir açılır pencere gösterir"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:76
 msgid "Hover Activation Delay"
-msgstr ""
+msgstr "Üzerine Gelme Etkinleşme Gecikmesi"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:77
 msgid ""
 "Specify the number of seconds the mouse must hover over the indicator before "
 "detailed information is displayed."
 msgstr ""
+"Ayrıntılı bilgi gösterilmeden önce farenin göstergenin üzerinde kaç saniye "
+"durması gerektiğini belirtin."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:95
 msgid "Tooltips"
-msgstr ""
+msgstr "İpuçları"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:98
 msgid "Enable tooltips"
-msgstr ""
+msgstr "İpuçlarını etkinleştir"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:99
 msgid "Show tooltips when hovering over unlabeled buttons"
-msgstr ""
+msgstr "Etiketsiz düğmelerin üzerine gelince ipucu göster"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:107
 msgid "Default Behaviour"
-msgstr ""
+msgstr "Varsayılan Davranış"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:108
 msgid "Hide Always"
-msgstr ""
+msgstr "Her Zaman Gizle"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:109
 msgid "Hide Conditionally"
-msgstr ""
+msgstr "Koşullu Gizle"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:114
 msgid "Off"
-msgstr ""
+msgstr "Kapalı"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:115
 msgid "System Tray"
-msgstr ""
+msgstr "Sistem Tepsisi"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:116
 msgid "Panel Button"
-msgstr ""
+msgstr "Panel Düğmesi"
+
+#: src/bluetooth/ui/quickSettings.ui:9
+msgid "Note!"
+msgstr "Not!"
+
+#: src/bluetooth/ui/quickSettings.ui:17
+msgid "Quick Menu Settings"
+msgstr "Hızlı Menü Ayarları"
 
 # Machine translation, not reviewed.
-msgid "BudsLink Companion"
-msgstr "BudsLink Companion"
-
-msgid "Enable BudsLink integration"
-msgstr ""
-
-msgid ""
-"Acts as a Companion with the BudsLink app, which runs in the background to "
-"provide additional features for supported headphones and earbuds"
-msgstr ""
-
-msgid "Hide from Background Apps"
-msgstr ""
-
-msgid "Hide BudsLink from the GNOME Background Apps list"
-msgstr ""
-
-msgid "Installation Status"
-msgstr ""
-
-msgid "BudsLink Installation Status"
-msgstr ""
-
-msgid "BudsLink on Flathub"
-msgstr ""
-
-msgid "BudsLink Documentation"
-msgstr ""
-
-msgid "Experimental"
-msgstr ""
-
-msgid "Battery Service (BAS) Settings"
-msgstr ""
-
-msgid "Enable GATT Battery Service Reporting"
-msgstr ""
-
-msgid ""
-"Display battery levels for Bluetooth devices using the GATT Battery Service "
-"(BAS)."
-msgstr ""
-
-msgid "No compatible device paired!"
-msgstr ""
-
-msgid "Sensitivity"
-msgstr "Duyarlılık"
-
-msgid "Show panel when mouse approaches edge of the screen"
-msgstr "Fare ekran kenarına yaklaştığında üst çubuğu göster"
-
-msgid "In the above case, also show panel when fullscreen"
-msgstr "Yukarıdaki durumda, tam ekranda da üst çubuğu göster"
-
-msgid "Show panel in overview"
-msgstr "Genel Görünüm'de üst çubuğu göster"
-
-msgid "Keep hot corner sensitive, even in hidden state"
-msgstr "Gizli durumda bile sıcak köşeyi etkin tut"
-
-msgid "In the above case show overview, too"
-msgstr "Yukarıdaki durumda genel görünümü de göster"
-
-msgid "Keep round corners when top bar is hidden"
-msgstr "Üst çubuk gizliyken yuvarlak köşeleri koru"
-
-msgid "Pressure barrier's threshold:"
-msgstr "Basınç bariyerinin eşiği:"
-
-msgid "Pressure barrier's timeout:"
-msgstr "Basınç bariyerinin zaman aşımı:"
-
-msgid "Animation"
-msgstr "Animasyon"
-
-msgid "Slide animation time when entering/leaving overview:"
-msgstr "Genel görünüme girerken/çıkarken kayma animasyon süresi:"
-
-msgid "Slide animation time when mouse approaches edge of the screen:"
-msgstr "Fare ekran kenarına yaklaştığında kayma animasyon süresi:"
-
-msgid "Keyboard shortcuts"
-msgstr "Klavye kısayolları"
-
-msgid ""
-"Key that triggers the bar to be shown (press backspace to deactivate the "
-"shortcut):"
-msgstr ""
-"Üst çubuğun gösterilmesini tetikleyen tuş (kısayolu devre dışı bırakmak için "
-"Backspace tuşuna basın):"
-
-msgid ""
-"Delay before the bar rehides after key press (a value of 0 disables the "
-"rehiding):"
-msgstr ""
-"Tuşa basıldıktan sonra üst çubuğun yeniden gizlenmesine kadar gecikme (0 "
-"değeri yeniden gizlenmeyi devre dışı bırakır):"
-
-msgid "Pressing the shortcut again rehides the panel"
-msgstr "Kısayola yeniden basmak üst çubuğu yeniden gizler"
-
-msgid "Intellihide"
-msgstr "Akıllı gizleme"
-
-msgid "Only hide panel when a window takes the space"
-msgstr "Üst çubuğu yalnızca bir pencere yer kapladığında gizle"
-
-msgid "Only when the active window takes the space"
-msgstr "Yalnızca etkin pencere yer kapladığında"
+#: src/bluetooth/ui/quickSettings.ui:20
+msgid "Modify Bluetooth device menu"
+msgstr "Bluetooth aygıt menüsünü değiştir"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:21
+msgid "Add battery information and device controls to the menu"
+msgstr "Menüye pil bilgisi ve aygıt denetimleri ekle"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:26
+msgid "Enable popup submenu widget mode"
+msgstr "Açılır alt menü bileşeni kipini etkinleştir"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:27
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"Pil düzeylerini ve varsa diğer denetimleri (ANC) gösteren bir alt menü ekler"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:32
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Bluetooth aygıtları için pil simgesi göster"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:33
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr "Açılır menüde Bluetooth aygıtının pil düzeyi için bir simge gösterir"
+
+#: src/bluetooth/ui/quickSettings.ui:38
+msgid "Show Bluetooth device battery percentage"
+msgstr "Bluetooth aygıtının pil yüzdesini göster"
+
+#: src/bluetooth/ui/quickSettings.ui:39
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "Bluetooth aygıtının pil düzeyi yüzdesini metin olarak gösterir"
+
+#: src/bluetooth/ui/quickSettings.ui:44
+msgid "Display battery level icon before text"
+msgstr "Pil düzeyi simgesini metinden önce göster"
+
+#: src/bluetooth/ui/quickSettings.ui:45
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Pil düzeyi simgesi ile yüzde metninin konumunu değiştirir"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:52
+msgid "Sort By History"
+msgstr "Geçmişe Göre Sırala"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:55
+msgid "Sort devices by connection history"
+msgstr "Aygıtları bağlantı geçmişine göre sırala"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:56
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"Aygıtları bağlantı geçmişine göre sıralamak için etkinleştirin, bağlantı "
+"durumu ve takma ada göre sıralamak için devre dışı bırakın"
+
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:9
+msgid "Enable UPower Devices"
+msgstr "UPower Aygıtlarını Etkinleştir"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:12
+msgid "Enable indicator for UPower devices"
+msgstr "UPower aygıtları için göstergeyi etkinleştir"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:13
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"2,4 GHz kablosuz fare, klavye gibi bazı UPower aygıtları, çekirdek veya "
+"üçüncü taraf sürücüler destekliyorsa pil düzeyi bildirebilir. Pil "
+"durumlarını GNOME sistem tepsisinde göstermek için bu seçeneği etkinleştirin."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:24
+msgid "No compatible device found!"
+msgstr "Uyumlu aygıt bulunamadı!"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
 msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
 msgstr ""
 "Tepsi simgeleri. Jonas Kümmerlin, Marco Trevisan ve diğer birçok yazar "
 "tarafından"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
 msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Bluetooth pil düzeyleri. maniacx ve katkıda bulunanlar tarafından"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
 msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
 msgstr ""
 "Çubuğun gizlenmesi. Thomas Vogt, Mathieu Lutfy ve katkıda bulunanlar "
 "tarafından"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
 msgid "The idea of the see-through bar. By Enrico Sorio"
 msgstr "Saydam çubuk fikri. Enrico Sorio tarafından"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
 msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
 msgstr ""
 "Bu ayarlar penceresinin öğeleri, Tare Dock aracılığıyla. NarkAgni tarafından"
 
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "Hakkında"
+
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:79
 msgid "Links"
 msgstr "Bağlantılar"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:82
 msgid "GitHub Repository"
 msgstr "GitHub Deposu"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:89
 msgid "Credits"
 msgstr "Emeği Geçenler"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
 msgid "Tare Topbar joins the work of these projects into one extension"
 msgstr "Tare Topbar bu projelerin çalışmalarını tek bir eklentide birleştirir"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:98
 msgid "Disclaimer"
 msgstr "Sorumluluk Reddi"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
 msgid ""
 "Tare Topbar is an independent open-source project. The projects above do not "
 "support it: report problems with Tare Topbar to Tare Topbar."
@@ -789,6 +970,7 @@ msgstr ""
 "destek vermez: Tare Topbar sorunlarını Tare Topbar'a bildirin."
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
 msgid ""
 "A see-through top bar that hides, with tray icons and Bluetooth battery "
 "levels"
@@ -797,235 +979,341 @@ msgstr ""
 "çubuk"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "Groups"
 msgstr "Gruplar"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "The bar is clear, with a background behind each group of items"
 msgstr "Çubuk saydamdır, her öğe grubunun arkasında bir arka plan vardır"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "Whole Bar"
 msgstr "Tüm Çubuk"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "The bar is tinted from edge to edge"
 msgstr "Çubuk bir kenardan diğerine renklendirilir"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
 msgid "Look"
 msgstr "Görünüm"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
 msgid "See-Through Top Bar"
 msgstr "Saydam Üst Çubuk"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
 msgid "The wallpaper shows through, behind the items or behind the whole bar"
 msgstr "Duvar kâğıdı, öğelerin veya tüm çubuğun arkasından görünür"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
 msgid "Background"
 msgstr "Arka Plan"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
 msgid "Behind"
 msgstr "Neyin Arkasında"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
 msgid "Match What Is Behind"
 msgstr "Arkadakine Uydur"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
 msgid ""
 "The background takes the main colour of the window or wallpaper behind it"
 msgstr ""
 "Arka plan, arkasındaki pencerenin veya duvar kâğıdının ana rengini alır"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
 msgid "Colour"
 msgstr "Renk"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
 msgid "Black suits most wallpapers"
 msgstr "Siyah çoğu duvar kâğıdına uyar"
 
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "Matlık"
+
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
 msgid "0% shows only the wallpaper, 100% is a solid colour"
 msgstr "%0 yalnızca duvar kâğıdını gösterir, %100 düz bir renktir"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
 msgid "Corner Radius"
 msgstr "Köşe Yarıçapı"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
 msgid "Windows"
 msgstr "Pencereler"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
 msgid "Fill the Bar Under Windows"
 msgstr "Pencerelerde Çubuğu Doldur"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
 msgid "When a window reaches the bar, such as a maximized one"
 msgstr "Bir pencere çubuğa ulaştığında, örneğin büyütülmüş bir pencere"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
 msgid "Opacity Under Windows"
 msgstr "Pencerelerde Matlık"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
 msgid "Overview"
 msgstr "Genel Görünüm"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
 msgid "Same Look in the Overview"
 msgstr "Genel Görünüm'de Aynı Görünüm"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
 msgid "Off: the overview shows the bar the way GNOME draws it there"
 msgstr "Kapalı: Genel Görünüm, çubuğu GNOME'un orada çizdiği gibi gösterir"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
 msgid "Battery levels in the Bluetooth menu of Quick Settings"
 msgstr "Hızlı Ayarlar'ın Bluetooth menüsünde pil düzeyleri"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
 msgid "Battery levels in the bar"
 msgstr "Çubukta pil düzeyleri"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
 msgid "Shape, size and colours of the battery icons"
 msgstr "Pil simgelerinin biçimi, boyutu ve renkleri"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
 msgid "Choose the icon of each paired device, or leave one out"
 msgstr "Eşleştirilmiş her aygıtın simgesini seçin veya birini dışarıda bırakın"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
 msgid "Mice, keyboards and controllers that report their battery to the system"
 msgstr "Pilini sisteme bildiren fareler, klavyeler ve oyun kumandaları"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
 msgid "Devices that report their battery over Bluetooth Low Energy"
 msgstr "Pilini Bluetooth Low Energy ile bildiren aygıtlar"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
 msgid "Earbuds with a level for each bud and the case"
 msgstr "Her kulaklık ve kutu için ayrı düzeyi olan kulak içi kulaklıklar"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
 msgid "Bluetooth Battery Levels"
 msgstr "Bluetooth Pil Düzeyleri"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
 msgid "See how much battery your headphones, mouse or keyboard have left"
 msgstr ""
 "Kulaklığınızın, farenizin veya klavyenizin ne kadar pili kaldığını görün"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
 msgid "Devices"
 msgstr "Aygıtlar"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
 msgid "Stays"
 msgstr "Kalır"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
 msgid "Hiding"
 msgstr "Gizleme"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
 msgid "Hide the Top Bar"
 msgstr "Üst Çubuğu Gizle"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
 msgid "The bar slides away and gives its space to your windows"
 msgstr "Çubuk kayarak çekilir ve yerini pencerelerinize bırakır"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
 msgid "When the bar steps out of the way"
 msgstr "Çubuk ne zaman yoldan çekilir"
 
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "Üst çubuğu yalnızca bir pencere yer kapladığında gizle"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
 msgid "Off: the bar is always hidden"
 msgstr "Kapalı: çubuk her zaman gizlidir"
 
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "Yalnızca etkin pencere yer kapladığında"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "Screen Edge"
 msgstr "Ekran Kenarı"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "What brings the bar back"
 msgstr "Çubuğu ne geri getirir"
 
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Fare ekran kenarına yaklaştığında üst çubuğu göster"
+
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "Yukarıdaki durumda, tam ekranda da üst çubuğu göster"
+
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "Yukarıdaki durumda genel görünümü de göster"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
 msgid "Edge Push"
 msgstr "Kenar İtmesi"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
 msgid "How hard the pointer has to push against the edge"
 msgstr "İşaretçinin kenarı ne kadar güçlü itmesi gerektiği"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
 msgid "Edge Push Time"
 msgstr "Kenar İtme Süresi"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
 msgid "The push has to happen within this time"
 msgstr "İtme bu süre içinde gerçekleşmelidir"
 
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Gizli durumda bile sıcak köşeyi etkin tut"
+
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "Genel Görünüm'de üst çubuğu göster"
+
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "Üst çubuk gizliyken yuvarlak köşeleri koru"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
 msgid "For themes that draw rounded screen corners under the bar"
 msgstr "Çubuğun altına yuvarlatılmış ekran köşeleri çizen temalar için"
 
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "Animasyon"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
 msgid "Slide at the Screen Edge"
 msgstr "Ekran Kenarında Kayma"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
 msgid "Slide for the Overview"
 msgstr "Genel Görünüm İçin Kayma"
 
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "Klavye kısayolları"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "Show the Bar"
 msgstr "Çubuğu Göster"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "A key combination that brings the bar back"
 msgstr "Çubuğu geri getiren bir tuş birleşimi"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
 msgid "Hides Again After"
 msgstr "Yeniden Gizlenme Süresi"
 
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Kısayola yeniden basmak üst çubuğu yeniden gizler"
+
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
 msgid "Turn It Off"
 msgstr "Kapat"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
 msgid "%s is still on"
 msgstr "%s hâlâ açık"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
 msgid ""
 "It does the same job, so this part of Tare Topbar waits until you turn it off"
 msgstr ""
 "Aynı işi yaptığı için Tare Topbar'ın bu bölümü, siz onu kapatana kadar bekler"
 
 # Machine translation, not reviewed.
+#: src/prefs/ResetButtons.js:45
 msgid "Reset all in this group"
 msgstr "Bu gruptakilerin tümünü sıfırla"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:38
 msgid "Set Shortcut"
 msgstr "Kısayol Ayarla"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
 msgid ""
 "Press a key combination, e.g. Super+Alt+T\n"
 "Esc cancels, Backspace clears"
@@ -1034,73 +1322,118 @@ msgstr ""
 "Esc iptal eder, Backspace temizler"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:92
 msgid "None"
 msgstr "Yok"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
 msgid "Remove shortcut"
 msgstr "Kısayolu kaldır"
 
+#: src/prefs/TrayPage.js:24
+msgid "Center"
+msgstr "Ortala"
+
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
 msgid "Automatic"
 msgstr "Otomatik"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
 msgid "Tray"
 msgstr "Tepsi"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
 msgid "Tray Icons"
 msgstr "Tepsi Simgeleri"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
 msgid "Apps that keep running in the background show their icon in the bar"
 msgstr ""
 "Arka planda çalışmayı sürdüren uygulamalar simgelerini çubukta gösterir"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:44
 msgid "Icons"
 msgstr "Simgeler"
 
 # Machine translation, not reviewed.
-msgid "Icon Look"
-msgstr "Simge Görünümü"
-
-# Machine translation, not reviewed.
-msgid "100% makes every icon grey"
-msgstr "%100 tüm simgeleri gri yapar"
-
-# Machine translation, not reviewed.
-msgid "Give the tray icon of an app another icon"
-msgstr "Bir uygulamanın tepsi simgesine başka bir simge verin"
-
-# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:46
 msgid "Tray Horizontal Alignment"
 msgstr "Tepsinin Yatay Hizalaması"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Compact Mode"
 msgstr "Sıkışık Kip"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Puts tray indicators closer together"
 msgstr "Tepsi göstergelerini birbirine yaklaştırır"
 
+#: src/prefs/TrayPage.js:50
+msgid "Enable Legacy Tray Icons support"
+msgstr "Eski Tepsi Simgeleri desteğini etkinleştir"
+
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Add X11 legacy tray icons to the panel area"
 msgstr "Eski X11 tepsi simgelerini çubuğa ekler"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "Simge Görünümü"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:54
 msgid "Icon Size"
 msgstr "Simge Boyutu"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:58
 msgid "Desaturation"
 msgstr "Doygunluğu Azaltma"
 
 # Machine translation, not reviewed.
-msgid "Charging"
-msgstr "Şarj oluyor"
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "%100 tüm simgeleri gri yapar"
+
+#: src/prefs/TrayPage.js:60
+msgid "Brightness"
+msgstr "Parlaklık"
+
+#: src/prefs/TrayPage.js:62
+msgid "Contrast"
+msgstr "Karşıtlık"
+
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
+msgid "Custom Icons"
+msgstr "Özel Simgeler"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "Bir uygulamanın tepsi simgesine başka bir simge verin"
+
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "Belirteç Kimliği"
+
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "Simge Adı"
+
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "Dikkat Simgesi Adı"
 
 #~ msgid "Spacing between icons (min: 0, max: 20)"
 #~ msgstr "Simgeler arasında boşluk (az: 0, çok: 20)"

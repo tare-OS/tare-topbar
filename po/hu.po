@@ -8,9 +8,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: tare-topbar\n"
-"Report-Msgid-Bugs-To: https://github.com/ubuntu/gnome-shell-extension-"
-"appindicator/issues\n"
-"POT-Creation-Date: 2023-03-07 02:36+0100\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
 "PO-Revision-Date: 2023-09-22 08:57+0200\n"
 "Last-Translator: Balázs Úr <ur.balazs at fsf dot hu>\n"
 "Language-Team: Hungarian\n"
@@ -21,702 +20,948 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 23.04.3\n"
 
-msgid "Enable Legacy Tray Icons support"
-msgstr "Örökölt tálcaikonok támogatásának engedélyezése"
-
-msgid "Opacity (min: 0, max: 255)"
-msgstr "Átlátszatlanság (legkisebb: 0, legnagyobb: 255)"
-
-msgid "Desaturation (min: 0.0, max: 1.0)"
-msgstr "Telítetlenség (legkisebb: 0.0, legnagyobb: 1.0)"
-
-msgid "Brightness (min: -1.0, max: 1.0)"
-msgstr "Fényerő (legkisebb: -1.0, legnagyobb: 1.0)"
-
-msgid "Contrast (min: -1.0, max: 1.0)"
-msgstr "Kontraszt (legkisebb: -1.0, legnagyobb: 1.0)"
-
-msgid "Icon size (min: 0, max: 96)"
-msgstr "Ikonméret (legkisebb: 0, legnagyobb: 96)"
-
-msgid "Tray horizontal alignment"
-msgstr "Tálca vízszintes elrendezése"
-
-msgid "Center"
-msgstr "Középre"
-
-msgid "Left"
-msgstr "Balra"
-
-msgid "Right"
-msgstr "Jobbra"
-
-msgid "Indicator ID"
-msgstr "Jelző azonosítója"
-
-msgid "Icon Name"
-msgstr "Ikon neve"
-
-msgid "Attention Icon Name"
-msgstr "Figyelem ikon neve"
-
-msgid "Preferences"
-msgstr "Beállítások"
-
-msgid "Custom Icons"
-msgstr "Egyéni ikonok"
-
-msgid "Enable legacy tray icons support"
-msgstr "Örökölt tálcaikonok támogatásának engedélyezése"
-
-msgid "Saturation"
-msgstr "Telítettség"
-
-msgid "Brightness"
-msgstr "Fényerő"
-
-msgid "Contrast"
-msgstr "Kontraszt"
-
-msgid "Opacity"
-msgstr "Átlátszatlanság"
-
-msgid "Icon size"
-msgstr "Ikonméret"
-
-msgid "Icon size in pixel"
-msgstr "Ikonméret képpontban"
-
-msgid "Icon spacing"
-msgstr "Ikon térköze"
-
-msgid "Icon spacing within the tray"
-msgstr "Ikon térköze a tálcán belül"
-
-msgid "Position in tray"
-msgstr "Elhelyezkedés a tálcán"
-
-msgid "Set where the Icon tray should appear in Gnome tray"
-msgstr "Annak beállítása, hogy az ikontálca hol jelenjen meg a GNOME tálcán"
-
-msgid "Order in tray"
-msgstr "Sorrend a tálcán"
-
-msgid "Set where the Icon tray should appear among other trays"
-msgstr ""
-"Annak beállítása, hogy az ikontálca hol jelenjen meg az egyéb tálcák között"
-
-msgid "Custom icons"
-msgstr "Egyéni ikonok"
-
-msgid "Replace any icons with custom icons from themes"
-msgstr "Bármely ikon cseréje a témákból származó egyéni ikonokkal"
-
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
 msgid "Bluetooth Battery Meter"
-msgstr ""
+msgstr "Bluetooth akkumulátorjelző"
 
-#, javascript-format
-msgid "%d Connected"
-msgid_plural "%d Connected"
-msgstr[0] "%d kapcsolódva"
-msgstr[1] "%d kapcsolódva"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "Töltés"
 
-msgid "Expand submenu"
-msgstr "Almenü lenyitása"
-
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
 msgid "Disconnect"
 msgstr "Leválasztás"
 
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
 msgid "Connect"
 msgstr "Kapcsolódás"
 
-#, javascript-format
-msgid "Disconnect %s"
-msgstr "%s leválasztása"
-
-#, javascript-format
-msgid "Connect to %s"
-msgstr "Kapcsolódás ehhez: %s"
-
-msgid "Pin to panel"
-msgstr "Rögzítés a panelra"
-
-msgid "Device settings"
-msgstr "Eszköz beállítások"
-
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
 msgid "Collapse submenu"
 msgstr "Almenü összecsukása"
 
-msgid "Battery Status:"
-msgstr ""
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "Almenü lenyitása"
 
-msgid "Reported"
-msgstr ""
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
+msgid "Pin to panel"
+msgstr "Rögzítés a panelra"
 
-msgid "Not Available"
-msgstr ""
-
-msgid "Reported from Battery Service (BAS)"
-msgstr ""
-
-msgid "Reported from BudsLink app"
-msgstr ""
-
-msgid "Icon"
-msgstr "Ikon"
-
-msgid "Select Icon"
-msgstr ""
-
-msgid "Select the icon used for the indicator and quick menu"
-msgstr ""
-
-msgid "Icon can be configured in Battery Service (BAS) Settings"
-msgstr ""
-
-msgid "Go to Battery Service (BAS) Settings to change the icon"
-msgstr ""
-
-msgid "Icon can be configured in the BudsLink app"
-msgstr ""
-
-msgid "Open the BudsLink app to change the icon"
-msgstr ""
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
+msgid "Device settings"
+msgstr "Eszköz beállítások"
 
 # Machine translation, not reviewed.
-msgid "Quick Menu"
-msgstr "Gyors menü"
-
-msgid "Display Battery Level"
-msgstr ""
-
-msgid "Display battery level in the Bluetooth panel quick menu"
-msgstr ""
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Szín hozzárendelése a %d – %d%% tartományhoz"
 
 # Machine translation, not reviewed.
-msgid "Indicator"
-msgstr "Jelző"
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Szín beállítása a %d – %d%% közötti akkumulátorszinthez"
 
-msgid "Configure Indicator"
-msgstr ""
-
-msgid "Choose how the indicator should behave"
-msgstr ""
-
-msgid "Do not show Icon"
-msgstr ""
-
-msgid "Show Icon without Battery level"
-msgstr ""
-
-msgid "Show Icon with Battery Level"
-msgstr ""
-
-msgid "Hide Icon"
-msgstr ""
-
-msgid "Show Icon"
-msgstr ""
-
-msgid "Configure device."
-msgstr ""
-
-msgid ""
-"Delete device information: The button is available after unpairing device"
-msgstr ""
-
-msgid "(Removed)"
-msgstr ""
-
-msgid "(Paired)"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:58
 msgid ""
 "Install BudsLink from Flathub to monitor battery levels for multiple devices "
 "and access advanced controls such as noise control, equalizer, and gestures, "
 "when supported by the device"
 msgstr ""
+"Telepítse a BudsLinket a Flathubról több eszköz akkumulátorszintjének "
+"figyeléséhez és speciális vezérlők, például zajszűrés, hangszínszabályzó és "
+"kézmozdulatok eléréséhez, ha az eszköz támogatja"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:62
 msgid "Currently supported earbuds and headbands are:"
-msgstr ""
+msgstr "A jelenleg támogatott fülhallgatók és fejhallgatók:"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:65
 msgid "AirPods"
 msgstr "AirPods"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:66
 msgid "Beats"
 msgstr "Beats"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:67
 msgid "Sony"
 msgstr "Sony"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:68
 msgid "Samsung Galaxy Buds"
 msgstr "Samsung Galaxy Buds"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:69
 msgid "Nothing / CMF"
 msgstr "Nothing / CMF"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:70
 msgid "Bose"
 msgstr "Bose"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:71
 msgid "Sennheiser"
 msgstr "Sennheiser"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:72
 msgid "Redmi / Xiaomi"
 msgstr "Redmi / Xiaomi"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:78
 msgid "Installed"
-msgstr ""
+msgstr "Telepítve"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:80
 msgid "Update Extension"
-msgstr ""
+msgstr "Kiterjesztés frissítése"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:82
 msgid "Update BudsLink"
-msgstr ""
+msgstr "BudsLink frissítése"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:84
 msgid "Not Installed"
-msgstr ""
+msgstr "Nincs telepítve"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:88
 msgid "Refresh"
-msgstr ""
+msgstr "Frissítés"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
+msgid "Battery Status:"
+msgstr "Akkumulátor állapota:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Reported"
+msgstr "Jelentve"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Not Available"
+msgstr "Nem érhető el"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:55
+msgid "Reported from Battery Service (BAS)"
+msgstr "Az akkumulátorszolgáltatás (BAS) jelentése alapján"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:57
+msgid "Reported from BudsLink app"
+msgstr "A BudsLink alkalmazás jelentése alapján"
+
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
+msgid "Icon"
+msgstr "Ikon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
+msgid "Select Icon"
+msgstr "Ikon kiválasztása"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "Válassza ki a jelzőhöz és a gyorsmenühöz használt ikont"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:76
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr "Az ikon az Akkumulátorszolgáltatás (BAS) beállításaiban adható meg"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:77
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+"Az ikon módosításához nyissa meg az Akkumulátorszolgáltatás (BAS) "
+"beállításait"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:79
+msgid "Icon can be configured in the BudsLink app"
+msgstr "Az ikon a BudsLink alkalmazásban adható meg"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:80
+msgid "Open the BudsLink app to change the icon"
+msgstr "Az ikon módosításához nyissa meg a BudsLink alkalmazást"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
+msgid "Quick Menu"
+msgstr "Gyors menü"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:145
+msgid "Display Battery Level"
+msgstr "Akkumulátorszint megjelenítése"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:146
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "Akkumulátorszint megjelenítése a Bluetooth panel gyorsmenüjében"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
+msgid "Indicator"
+msgstr "Jelző"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
+msgid "Configure Indicator"
+msgstr "Jelző beállítása"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
+msgid "Choose how the indicator should behave"
+msgstr "Válassza ki a jelző viselkedését"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:175
+msgid "Do not show Icon"
+msgstr "Ne jelenjen meg ikon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:176
+msgid "Show Icon without Battery level"
+msgstr "Ikon megjelenítése akkumulátorszint nélkül"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:177
+msgid "Show Icon with Battery Level"
+msgstr "Ikon megjelenítése akkumulátorszinttel"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
+msgid "Hide Icon"
+msgstr "Ikon elrejtése"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
+msgid "Show Icon"
+msgstr "Ikon megjelenítése"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
+msgid "Configure device."
+msgstr "Eszköz beállítása."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:243
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr "Eszközadatok törlése: a gomb a párosítás megszüntetése után érhető el"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:275
+msgid "(Removed)"
+msgstr "(Eltávolítva)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:276
+msgid "(Paired)"
+msgstr "(Párosítva)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Egyetlen jelző, panelgomb, gyorsmenü, albumborító"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Több jelző, kör alakú akkumulátor-vezérlőelemek"
+
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "Ikon "
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "1. akkumulátor ikonja"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "2. akkumulátor ikonja"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "3. akkumulátor ikonja"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "Akkumulátorszolgáltatás (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:188
 #, javascript-format
-msgid "Assign color for %d – %d%%"
-msgstr ""
+msgid "The button is available after disabling %s mode"
+msgstr "A gomb a(z) %s mód kikapcsolása után érhető el"
 
-#, javascript-format
-msgid "Set color for the battery level range of %d – %d%%"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/quickSettings.js:78
 #, javascript-format
 msgid ""
 "Certain Bluetooth devices do not report battery level until Bluez's "
 "experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
 "for details."
 msgstr ""
+"Egyes Bluetooth eszközök nem jelentik az akkumulátorszintet, amíg a BlueZ "
+"kísérleti funkciói nincsenek engedélyezve a rendszerben. Részletek a <a "
+"href=\"%s\">Readme</a> fájlban."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:101
 msgid "Alias"
-msgstr ""
+msgstr "Álnév"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:105
 msgid "Device Alias"
-msgstr ""
+msgstr "Eszköz álneve"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:199
 msgid ""
 "Delete device information: The button is available after upower device are "
 "removed"
 msgstr ""
+"Eszközadatok törlése: a gomb a UPower eszköz eltávolítása után érhető el"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:232
 msgid "(Offline)"
-msgstr ""
+msgstr "(Nem elérhető)"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:233
 msgid "(Online)"
-msgstr ""
-
-msgid "GNU General Public License, version 3 or later"
-msgstr "GNU General Public License, 3-as vagy későbbi verzió"
-
-#, javascript-format
-msgid "© %s %s"
-msgstr "© %s %s"
-
-#, javascript-format
-msgid ""
-"This application comes with absolutely no warranty. See the <a "
-"href=\"%s\">%s</a> for details."
-msgstr ""
-"Erre az alkalmazásra egyáltalán nem vonatkozik garancia. További részletek "
-"a(z) <a href=\"%s\">%s</a> szövegében."
-
-msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
-msgstr ""
-
-msgid "Multiple Indicators, Circular Battery Widgets"
-msgstr ""
-
-msgid "Icon "
-msgstr "Ikon "
-
-msgid "Battery 1 Icon"
-msgstr ""
-
-msgid "Battery 2 Icon"
-msgstr ""
-
-msgid "Battery 3 Icon"
-msgstr ""
+msgstr "(Elérhető)"
 
 # Machine translation, not reviewed.
-msgid "Battery Service (BAS)"
-msgstr "Akkumulátorszolgáltatás (BAS)"
-
-#, javascript-format
-msgid "The button is available after disabling %s mode"
-msgstr ""
-
-msgid "UPower"
-msgstr "UPower"
-
-msgid "Enable UPower Devices"
-msgstr ""
-
-msgid "Enable indicator for UPower devices"
-msgstr ""
-
-msgid ""
-"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
-"report battery levels if supported by the kernel or third-party drivers. "
-"Enable this option to display their battery status in the GNOME system tray."
-msgstr ""
-
-msgid "Configuration by Device"
-msgstr ""
-
-msgid "Note: General settings override device-specific settings"
-msgstr ""
-
-msgid "No compatible device found!"
-msgstr ""
-
-# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
 msgid "Battery Widget Settings"
 msgstr "Akkumulátorwidget beállításai"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
 msgid "Indicator Widget Settings"
-msgstr ""
+msgstr "Jelző vezérlőelem beállításai"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
 msgid ""
 "Indicator Battery Widget Settings available only for System Tray mode or "
 "Panel Button mode with multiple indicators"
 msgstr ""
+"A jelző akkumulátor-vezérlőelemének beállításai csak rendszertálca módban "
+"vagy több jelzős panelgomb módban érhetők el"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
 msgid "Show icon only (Hide Bar/Dots)"
-msgstr ""
+msgstr "Csak ikon megjelenítése (sáv/pontok elrejtése)"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
 msgid ""
 "Hides the battery level indicator on the icon. Pair with text percentage for "
 "battery information"
 msgstr ""
+"Elrejti az akkumulátorszint jelzőjét az ikonon. Az akkumulátor adataihoz "
+"párosítsa a szöveges százalékkal"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
 msgid "Display battery percentage as text"
-msgstr ""
+msgstr "Akkumulátor százalék megjelenítése szövegként"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
 msgid "Displays battery percentage beside the Bluetooth device icon"
 msgstr ""
+"Az akkumulátor százalékát a Bluetooth eszköz ikonja mellett jeleníti meg"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
 msgid "Battery Level Indicator Type"
-msgstr ""
+msgstr "Akkumulátorszint-jelző típusa"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
 msgid "Dots offer better visibility"
-msgstr ""
+msgstr "A pontok jobban láthatók"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
 msgid "Battery Bar Position"
-msgstr ""
+msgstr "Akkumulátorsáv helyzete"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
 msgid "Choose where to display the battery bar relative to the device icon"
 msgstr ""
+"Válassza ki, hol jelenjen meg az akkumulátorsáv az eszközikonhoz képest"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
 msgid "Device Icon Size"
-msgstr ""
+msgstr "Eszközikon mérete"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
 msgid ""
 "Adjust the size of the device icon displayed above the battery level "
 "indicator"
 msgstr ""
-
-msgid "Battery Indicator Color Scheme"
-msgstr ""
-
-msgid "Choose color scheme for level bar/dots"
-msgstr ""
-
-msgid "Circle Widget Settings"
-msgstr ""
-
-msgid "Circle Widget Color Scheme"
-msgstr ""
-
-msgid "Choose color scheme for battery circle widget"
-msgstr ""
-
-msgid "Battery Level Bar"
-msgstr ""
-
-msgid "Battery Level Dot"
-msgstr ""
-
-msgid "Below"
-msgstr ""
-
-msgid "Symbolic"
-msgstr ""
-
-msgid "Colored"
-msgstr ""
-
-msgid "Customized"
-msgstr ""
+"Az akkumulátorszint-jelző fölött megjelenő eszközikon méretének beállítása"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
+msgid "Battery Indicator Color Scheme"
+msgstr "Akkumulátorjelző színsémája"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
+msgid "Choose color scheme for level bar/dots"
+msgstr "Válassza ki a szintsáv/pontok színsémáját"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
+msgid "Circle Widget Settings"
+msgstr "Kör alakú vezérlőelem beállításai"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
+msgid "Circle Widget Color Scheme"
+msgstr "Kör alakú vezérlőelem színsémája"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
+msgid "Choose color scheme for battery circle widget"
+msgstr "Válassza ki a kör alakú akkumulátor-vezérlőelem színsémáját"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
+msgid "Battery Level Bar"
+msgstr "Akkumulátorszint-sáv"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
+msgid "Battery Level Dot"
+msgstr "Akkumulátorszint-pont"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
+msgid "Left"
+msgstr "Balra"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
+msgid "Right"
+msgstr "Jobbra"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
+msgid "Below"
+msgstr "Alatta"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
+msgid "Symbolic"
+msgstr "Szimbolikus"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
+msgid "Colored"
+msgstr "Színes"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
+msgid "Customized"
+msgstr "Egyéni"
+
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "BudsLink kiegészítő"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "BudsLink integráció engedélyezése"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"A háttérben futó BudsLink alkalmazás kísérőjeként működik, amely további "
+"funkciókat nyújt a támogatott fejhallgatókhoz és fülhallgatókhoz"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "Google Fast Pair szolgáltatások letiltása"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"Egyes eszközök támogatják a Google Fast Pairt, de nem jelentik az "
+"akkumulátorszintet. Tiltsa le a GFPS észlelését, hogy helyette a BlueZ "
+"akkumulátorjelentését használja."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "Elrejtés a háttéralkalmazások közül"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "A BudsLink elrejtése a GNOME háttéralkalmazások listájából"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "Telepítés állapota"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "BudsLink telepítésének állapota"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "BudsLink a Flathubon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "BudsLink dokumentáció"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
 msgid "Device"
 msgstr "Eszköz"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "Beállítás eszközönként"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr "Megjegyzés: az általános beállítások felülírják az eszközönkéntieket"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:13
 msgid "No Bluetooth device paired!"
-msgstr ""
+msgstr "Nincs párosított Bluetooth eszköz!"
 
-msgid "About"
-msgstr "Névjegy"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "Kísérleti"
 
-msgid "Read me"
-msgstr "Olvass el"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "Akkumulátorszolgáltatás (BAS) beállításai"
 
-msgid "Report an Issue"
-msgstr "Hiba jelentése"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "GATT akkumulátorszolgáltatás jelentéseinek engedélyezése"
 
-msgid "Translations"
-msgstr "Fordítások"
-
-msgid "View sources on Github"
-msgstr "Forráskód"
-
-msgid "Legal"
-msgstr "Jogi információk"
-
-msgid "Weblate"
-msgstr "Weblate"
-
-msgid "Online Tutorials"
-msgstr "Segédlet"
-
-msgid "Note!"
-msgstr "Megjegyzés"
-
-msgid "Quick Menu Settings"
-msgstr "Rendszermenü beállítások"
-
-msgid "Modify Bluetooth device menu"
-msgstr ""
-
-msgid "Add battery information and device controls to the menu"
-msgstr ""
-
-msgid "Enable popup submenu widget mode"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:23
 msgid ""
-"Adds a submenu that displays battery levels and other controls (ANC) if "
-"available"
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
 msgstr ""
+"A Bluetooth eszközök akkumulátorszintjének megjelenítése a GATT "
+"akkumulátorszolgáltatás (BAS) segítségével."
 
-msgid "Show battery icon for Bluetooth devices"
-msgstr ""
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "Nincs párosított kompatibilis eszköz!"
 
-msgid "Displays an icon in the popup menu for Bluetooth device battery level"
-msgstr ""
-
-msgid "Show Bluetooth device battery percentage"
-msgstr "Töltöttségi szint"
-
-msgid "Displays Bluetooth device battery level percentage in text"
-msgstr "Szövegesen is megjeleníti a töltöttségi szintet"
-
-msgid "Display battery level icon before text"
-msgstr "Sorrend megfordítása"
-
-msgid "Swaps position of battery level icon and percentage text"
-msgstr "Felcseréli a töltöttségi szint és ikon elhelyezkedését"
-
-msgid "Sort By History"
-msgstr ""
-
-msgid "Sort devices by connection history"
-msgstr ""
-
-msgid ""
-"Enable to sort devices by connection history, or disable to sort by "
-"connection status and alias"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:9
 msgid "Bluetooth System Indicator Settings"
-msgstr ""
+msgstr "Bluetooth rendszerjelző beállításai"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:12
 msgid "Bluetooth Connection Status Indicator"
-msgstr ""
+msgstr "Bluetooth kapcsolatállapot-jelző"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:13
 msgid ""
 "Hide conditionally: Displayed only when no other bluetooth related "
 "indicators are present"
 msgstr ""
+"Feltételes elrejtés: csak akkor jelenik meg, ha nincs más Bluetooth-jelző"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:27
 msgid "Battery Indicator Settings"
-msgstr ""
+msgstr "Akkumulátorjelző beállításai"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:30
 msgid "Choose Indicator mode"
-msgstr ""
+msgstr "Válassza ki a jelző módját"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:31
 msgid ""
 "Off: No battery indicator.\n"
 "System Indicator: Battery icon in top bar.\n"
 "Panel Button: Battery icon with menu."
 msgstr ""
+"Ki: nincs akkumulátorjelző.\n"
+"Rendszerjelző: akkumulátorikon a felső sávon.\n"
+"Panelgomb: akkumulátorikon menüvel."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:45
 msgid "Panel Button Mode"
-msgstr ""
+msgstr "Panelgomb mód"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:48
 msgid "Panel button indicator mode."
-msgstr ""
+msgstr "A panelgomb jelző módja."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:49
 msgid "On: Show one selected device. Off: Show all devices"
 msgstr ""
+"Be: egy kiválasztott eszköz megjelenítése. Ki: minden eszköz megjelenítése"
 
+#: src/bluetooth/ui/indicator.ui:56
 msgid "Indicator Settings"
 msgstr "Indikátor beállítások"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:59
 msgid "Show Multiple Battery Indicators per Device"
-msgstr ""
+msgstr "Több akkumulátorjelző megjelenítése eszközönként"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:60
 msgid ""
 "For devices with multiple batteries, when enabled, shows a separate "
 "indicator for each battery. When disabled, shows a single indicator "
 "representing the most critical (lowest) battery level of the device."
 msgstr ""
+"Több akkumulátoros eszközöknél bekapcsolva minden akkumulátorhoz külön jelző "
+"jelenik meg. Kikapcsolva egyetlen jelző mutatja az eszköz legkritikusabb "
+"(legalacsonyabb) akkumulátorszintjét."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:67
 msgid "Show Popup on Hover"
-msgstr ""
+msgstr "Felugró ablak megjelenítése rámutatáskor"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:70
 msgid "Show Detailed Info on Hover"
-msgstr ""
+msgstr "Részletes információk rámutatáskor"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:71
 msgid ""
 "Displays a popup with battery info and controls when the mouse pointer "
 "hovers over the indicator for a custom delay"
 msgstr ""
+"Az akkumulátor adatait és vezérlőit tartalmazó felugró ablakot jelenít meg, "
+"ha az egérmutató a megadott ideig a jelző fölött marad"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:76
 msgid "Hover Activation Delay"
-msgstr ""
+msgstr "Rámutatás késleltetése"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:77
 msgid ""
 "Specify the number of seconds the mouse must hover over the indicator before "
 "detailed information is displayed."
 msgstr ""
-
-msgid "Tooltips"
-msgstr ""
-
-msgid "Enable tooltips"
-msgstr ""
-
-msgid "Show tooltips when hovering over unlabeled buttons"
-msgstr ""
-
-msgid "Default Behaviour"
-msgstr ""
-
-msgid "Hide Always"
-msgstr ""
-
-msgid "Hide Conditionally"
-msgstr ""
-
-msgid "Off"
-msgstr ""
-
-msgid "System Tray"
-msgstr ""
-
-msgid "Panel Button"
-msgstr ""
-
-msgid "BudsLink Companion"
-msgstr "BudsLink kiegészítő"
-
-msgid "Enable BudsLink integration"
-msgstr ""
-
-msgid ""
-"Acts as a Companion with the BudsLink app, which runs in the background to "
-"provide additional features for supported headphones and earbuds"
-msgstr ""
-
-msgid "Hide from Background Apps"
-msgstr ""
-
-msgid "Hide BudsLink from the GNOME Background Apps list"
-msgstr ""
-
-msgid "Installation Status"
-msgstr ""
-
-msgid "BudsLink Installation Status"
-msgstr ""
-
-msgid "BudsLink on Flathub"
-msgstr ""
-
-msgid "BudsLink Documentation"
-msgstr ""
-
-msgid "Experimental"
-msgstr ""
-
-msgid "Battery Service (BAS) Settings"
-msgstr ""
-
-msgid "Enable GATT Battery Service Reporting"
-msgstr ""
-
-msgid ""
-"Display battery levels for Bluetooth devices using the GATT Battery Service "
-"(BAS)."
-msgstr ""
-
-msgid "No compatible device paired!"
-msgstr ""
+"Adja meg, hány másodpercig kell az egérnek a jelző fölött maradnia a "
+"részletes információk megjelenítése előtt."
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:95
+msgid "Tooltips"
+msgstr "Buboréksúgók"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:98
+msgid "Enable tooltips"
+msgstr "Buboréksúgók engedélyezése"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:99
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr "Buboréksúgó megjelenítése a felirat nélküli gombokra mutatáskor"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:107
+msgid "Default Behaviour"
+msgstr "Alapértelmezett viselkedés"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:108
+msgid "Hide Always"
+msgstr "Elrejtés mindig"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:109
+msgid "Hide Conditionally"
+msgstr "Elrejtés feltételesen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:114
+msgid "Off"
+msgstr "Ki"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:115
+msgid "System Tray"
+msgstr "Rendszertálca"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:116
+msgid "Panel Button"
+msgstr "Panelgomb"
+
+#: src/bluetooth/ui/quickSettings.ui:9
+msgid "Note!"
+msgstr "Megjegyzés"
+
+#: src/bluetooth/ui/quickSettings.ui:17
+msgid "Quick Menu Settings"
+msgstr "Rendszermenü beállítások"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:20
+msgid "Modify Bluetooth device menu"
+msgstr "Bluetooth eszközmenü módosítása"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:21
+msgid "Add battery information and device controls to the menu"
+msgstr "Akkumulátoradatok és eszközvezérlők hozzáadása a menühöz"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:26
+msgid "Enable popup submenu widget mode"
+msgstr "Felugró almenüs vezérlőelem mód engedélyezése"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:27
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"Almenüt ad hozzá, amely az akkumulátorszinteket és egyéb vezérlőket (ANC) "
+"jeleníti meg, ha elérhetők"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:32
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Akkumulátorikon megjelenítése a Bluetooth eszközöknél"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:33
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+"Ikont jelenít meg a felugró menüben a Bluetooth eszköz akkumulátorszintjéhez"
+
+#: src/bluetooth/ui/quickSettings.ui:38
+msgid "Show Bluetooth device battery percentage"
+msgstr "Töltöttségi szint"
+
+#: src/bluetooth/ui/quickSettings.ui:39
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "Szövegesen is megjeleníti a töltöttségi szintet"
+
+#: src/bluetooth/ui/quickSettings.ui:44
+msgid "Display battery level icon before text"
+msgstr "Sorrend megfordítása"
+
+#: src/bluetooth/ui/quickSettings.ui:45
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Felcseréli a töltöttségi szint és ikon elhelyezkedését"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:52
+msgid "Sort By History"
+msgstr "Rendezés előzmények szerint"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:55
+msgid "Sort devices by connection history"
+msgstr "Eszközök rendezése a kapcsolódási előzmények szerint"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:56
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"Bekapcsolva az eszközöket a kapcsolódási előzmények, kikapcsolva a kapcsolat "
+"állapota és az álnév szerint rendezi"
+
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:9
+msgid "Enable UPower Devices"
+msgstr "UPower eszközök engedélyezése"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:12
+msgid "Enable indicator for UPower devices"
+msgstr "Jelző engedélyezése a UPower eszközökhöz"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:13
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"Egyes UPower eszközök, például a 2,4 GHz-es vezeték nélküli egér vagy "
+"billentyűzet, jelenthetik az akkumulátorszintet, ha a kernel vagy külső "
+"illesztőprogramok támogatják. Kapcsolja be ezt, hogy az állapotuk "
+"megjelenjen a GNOME rendszertálcán."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:24
+msgid "No compatible device found!"
+msgstr "Nem található kompatibilis eszköz!"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
 msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
 msgstr ""
 "Tálcaikonok. Készítette: Jonas Kümmerlin, Marco Trevisan és sokan mások"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
 msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Bluetooth-akkumulátorszintek. Készítette: maniacx és közreműködői"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
 msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
 msgstr ""
 "A sáv elrejtése. Készítette: Thomas Vogt, Mathieu Lutfy és közreműködőik"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
 msgid "The idea of the see-through bar. By Enrico Sorio"
 msgstr "Az átlátszó sáv ötlete. Készítette: Enrico Sorio"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
 msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
 msgstr ""
 "A beállítóablak elemei, a Tare Dock közvetítésével. Készítette: NarkAgni"
 
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "Névjegy"
+
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:79
 msgid "Links"
 msgstr "Hivatkozások"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:82
 msgid "GitHub Repository"
 msgstr "GitHub-tároló"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:89
 msgid "Credits"
 msgstr "Köszönetnyilvánítás"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
 msgid "Tare Topbar joins the work of these projects into one extension"
 msgstr ""
 "A Tare Topbar egyetlen kiterjesztésben egyesíti ezeknek a projekteknek a "
 "munkáját"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:98
 msgid "Disclaimer"
 msgstr "Jogi nyilatkozat"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
 msgid ""
 "Tare Topbar is an independent open-source project. The projects above do not "
 "support it: report problems with Tare Topbar to Tare Topbar."
@@ -725,6 +970,7 @@ msgstr ""
 "nyújtanak hozzá támogatást: a Tare Topbar hibáit a Tare Topbarnál jelentse."
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
 msgid ""
 "A see-through top bar that hides, with tray icons and Bluetooth battery "
 "levels"
@@ -733,226 +979,340 @@ msgstr ""
 "akkumulátorszintekkel"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "Groups"
 msgstr "Csoportok"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "The bar is clear, with a background behind each group of items"
 msgstr "A sáv átlátszó, és minden elemcsoport mögött háttér van"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "Whole Bar"
 msgstr "Teljes sáv"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "The bar is tinted from edge to edge"
 msgstr "A sáv széltől szélig színezett"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
 msgid "Look"
 msgstr "Kinézet"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
 msgid "See-Through Top Bar"
 msgstr "Átlátszó felső sáv"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
 msgid "The wallpaper shows through, behind the items or behind the whole bar"
 msgstr "A háttérkép átlátszik az elemek vagy a teljes sáv mögött"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
 msgid "Background"
 msgstr "Háttér"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
 msgid "Behind"
 msgstr "Mi mögött"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
 msgid "Match What Is Behind"
 msgstr "Igazítás a mögötte lévőhöz"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
 msgid ""
 "The background takes the main colour of the window or wallpaper behind it"
 msgstr "A háttér átveszi a mögötte lévő ablak vagy háttérkép fő színét"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
 msgid "Colour"
 msgstr "Szín"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
 msgid "Black suits most wallpapers"
 msgstr "A fekete a legtöbb háttérképhez illik"
 
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "Átlátszatlanság"
+
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
 msgid "0% shows only the wallpaper, 100% is a solid colour"
 msgstr "0% esetén csak a háttérkép látszik, 100% egyszínű kitöltés"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
 msgid "Corner Radius"
 msgstr "Sarkok sugara"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
 msgid "Windows"
 msgstr "Ablakok"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
 msgid "Fill the Bar Under Windows"
 msgstr "Sáv kitöltése ablakoknál"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
 msgid "When a window reaches the bar, such as a maximized one"
 msgstr "Amikor egy ablak eléri a sávot, például egy teljes méretű ablak"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
 msgid "Opacity Under Windows"
 msgstr "Átlátszatlanság ablakoknál"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
 msgid "Overview"
 msgstr "Áttekintés"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
 msgid "Same Look in the Overview"
 msgstr "Azonos megjelenés az áttekintésben"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
 msgid "Off: the overview shows the bar the way GNOME draws it there"
 msgstr "Ki: az áttekintés úgy mutatja a sávot, ahogy a GNOME ott rajzolja"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
 msgid "Battery levels in the Bluetooth menu of Quick Settings"
 msgstr "Akkumulátorszintek a gyorsbeállítások Bluetooth menüjében"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
 msgid "Battery levels in the bar"
 msgstr "Akkumulátorszintek a sávon"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
 msgid "Shape, size and colours of the battery icons"
 msgstr "Az akkumulátorikonok alakja, mérete és színei"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
 msgid "Choose the icon of each paired device, or leave one out"
 msgstr "Válassza ki minden párosított eszköz ikonját, vagy hagyjon ki egyet"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
 msgid "Mice, keyboards and controllers that report their battery to the system"
 msgstr ""
 "Egerek, billentyűzetek és vezérlők, amelyek jelentik az akkumulátorukat a "
 "rendszernek"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
 msgid "Devices that report their battery over Bluetooth Low Energy"
 msgstr ""
 "Eszközök, amelyek Bluetooth Low Energy kapcsolaton jelentik az "
 "akkumulátorukat"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
 msgid "Earbuds with a level for each bud and the case"
 msgstr "Fülhallgatók külön szinttel mindkét fülhallgatóhoz és a tokhoz"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
 msgid "Bluetooth Battery Levels"
 msgstr "Bluetooth-akkumulátorszintek"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
 msgid "See how much battery your headphones, mouse or keyboard have left"
 msgstr ""
 "Nézze meg, mennyi töltés maradt a fejhallgatóban, az egérben vagy a "
 "billentyűzetben"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
 msgid "Devices"
 msgstr "Eszközök"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
 msgid "Stays"
 msgstr "Marad"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
 msgid "Hiding"
 msgstr "Elrejtés"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
 msgid "Hide the Top Bar"
 msgstr "Felső sáv elrejtése"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
 msgid "The bar slides away and gives its space to your windows"
 msgstr "A sáv kicsúszik, és átadja a helyét az ablakoknak"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
 msgid "When the bar steps out of the way"
 msgstr "Mikor tér ki a sáv az útból"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "Sáv elrejtése csak akkor, ha egy ablak elfoglalja a helyét"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
 msgid "Off: the bar is always hidden"
 msgstr "Ki: a sáv mindig rejtve van"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "Csak ha az aktív ablak foglalja el a helyet"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "Screen Edge"
 msgstr "Képernyő széle"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "What brings the bar back"
 msgstr "Mi hozza vissza a sávot"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Sáv megjelenítése, amikor az egér a képernyő széléhez közelít"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "Ilyenkor a sáv teljes képernyős módban is megjelenik"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "Ilyenkor az áttekintés is megjelenik"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
 msgid "Edge Push"
 msgstr "Nyomás a szélen"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
 msgid "How hard the pointer has to push against the edge"
 msgstr "Milyen erősen kell a mutatónak a szélhez nyomódnia"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
 msgid "Edge Push Time"
 msgstr "Nyomás ideje"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
 msgid "The push has to happen within this time"
 msgstr "A nyomásnak ezen az időn belül kell megtörténnie"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Az aktív sarok rejtett állapotban is érzékeny marad"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "Sáv megjelenítése az áttekintésben"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "Lekerekített sarkok megtartása, amikor a felső sáv rejtve van"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
 msgid "For themes that draw rounded screen corners under the bar"
 msgstr ""
 "Olyan témákhoz, amelyek lekerekített képernyősarkokat rajzolnak a sáv alá"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "Animáció"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
 msgid "Slide at the Screen Edge"
 msgstr "Csúszás a képernyő szélén"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
 msgid "Slide for the Overview"
 msgstr "Csúszás az áttekintéshez"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "Gyorsbillentyűk"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "Show the Bar"
 msgstr "Sáv megjelenítése"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "A key combination that brings the bar back"
 msgstr "Billentyűkombináció, amely visszahozza a sávot"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
 msgid "Hides Again After"
 msgstr "Újra elrejtőzik ennyi idő után"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "A gyorsbillentyű ismételt megnyomása elrejti a sávot"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
 msgid "Turn It Off"
 msgstr "Kikapcsolás"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
 msgid "%s is still on"
 msgstr "A következő még be van kapcsolva: %s"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
 msgid ""
 "It does the same job, so this part of Tare Topbar waits until you turn it off"
 msgstr ""
@@ -960,14 +1320,17 @@ msgstr ""
 "amíg ki nem kapcsolja"
 
 # Machine translation, not reviewed.
+#: src/prefs/ResetButtons.js:45
 msgid "Reset all in this group"
 msgstr "A csoport összes beállításának visszaállítása"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:38
 msgid "Set Shortcut"
 msgstr "Gyorsbillentyű beállítása"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
 msgid ""
 "Press a key combination, e.g. Super+Alt+T\n"
 "Esc cancels, Backspace clears"
@@ -976,113 +1339,114 @@ msgstr ""
 "Az Esc megszakítja, a Backspace törli"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:92
 msgid "None"
 msgstr "Nincs"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
 msgid "Remove shortcut"
 msgstr "Gyorsbillentyű eltávolítása"
 
+#: src/prefs/TrayPage.js:24
+msgid "Center"
+msgstr "Középre"
+
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
 msgid "Automatic"
 msgstr "Automatikus"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
 msgid "Tray"
 msgstr "Tálca"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
 msgid "Tray Icons"
 msgstr "Tálcaikonok"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
 msgid "Apps that keep running in the background show their icon in the bar"
 msgstr "A háttérben futó alkalmazások megjelenítik ikonjukat a sávon"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:44
 msgid "Icons"
 msgstr "Ikonok"
 
 # Machine translation, not reviewed.
-msgid "Icon Look"
-msgstr "Ikonok megjelenése"
-
-# Machine translation, not reviewed.
-msgid "100% makes every icon grey"
-msgstr "100% esetén minden ikon szürke"
-
-# Machine translation, not reviewed.
-msgid "Give the tray icon of an app another icon"
-msgstr "Adjon másik ikont egy alkalmazás tálcaikonjának"
-
-# Machine translation, not reviewed.
-msgid "Only hide panel when a window takes the space"
-msgstr "Sáv elrejtése csak akkor, ha egy ablak elfoglalja a helyét"
-
-# Machine translation, not reviewed.
-msgid "Only when the active window takes the space"
-msgstr "Csak ha az aktív ablak foglalja el a helyet"
-
-# Machine translation, not reviewed.
-msgid "Show panel when mouse approaches edge of the screen"
-msgstr "Sáv megjelenítése, amikor az egér a képernyő széléhez közelít"
-
-# Machine translation, not reviewed.
-msgid "In the above case, also show panel when fullscreen"
-msgstr "Ilyenkor a sáv teljes képernyős módban is megjelenik"
-
-# Machine translation, not reviewed.
-msgid "In the above case show overview, too"
-msgstr "Ilyenkor az áttekintés is megjelenik"
-
-# Machine translation, not reviewed.
-msgid "Keep hot corner sensitive, even in hidden state"
-msgstr "Az aktív sarok rejtett állapotban is érzékeny marad"
-
-# Machine translation, not reviewed.
-msgid "Show panel in overview"
-msgstr "Sáv megjelenítése az áttekintésben"
-
-# Machine translation, not reviewed.
-msgid "Keep round corners when top bar is hidden"
-msgstr "Lekerekített sarkok megtartása, amikor a felső sáv rejtve van"
-
-# Machine translation, not reviewed.
-msgid "Animation"
-msgstr "Animáció"
-
-# Machine translation, not reviewed.
-msgid "Keyboard shortcuts"
-msgstr "Gyorsbillentyűk"
-
-# Machine translation, not reviewed.
-msgid "Pressing the shortcut again rehides the panel"
-msgstr "A gyorsbillentyű ismételt megnyomása elrejti a sávot"
-
-# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:46
 msgid "Tray Horizontal Alignment"
 msgstr "Tálca vízszintes igazítása"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Compact Mode"
 msgstr "Kompakt mód"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Puts tray indicators closer together"
 msgstr "Közelebb helyezi egymáshoz a tálcaikonokat"
 
+#: src/prefs/TrayPage.js:50
+msgid "Enable Legacy Tray Icons support"
+msgstr "Örökölt tálcaikonok támogatásának engedélyezése"
+
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Add X11 legacy tray icons to the panel area"
 msgstr "Régi X11-tálcaikonok hozzáadása a sávhoz"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "Ikonok megjelenése"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:54
 msgid "Icon Size"
 msgstr "Ikonméret"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:58
 msgid "Desaturation"
 msgstr "Telítettség csökkentése"
 
 # Machine translation, not reviewed.
-msgid "Charging"
-msgstr "Töltés"
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "100% esetén minden ikon szürke"
+
+#: src/prefs/TrayPage.js:60
+msgid "Brightness"
+msgstr "Fényerő"
+
+#: src/prefs/TrayPage.js:62
+msgid "Contrast"
+msgstr "Kontraszt"
+
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
+msgid "Custom Icons"
+msgstr "Egyéni ikonok"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "Adjon másik ikont egy alkalmazás tálcaikonjának"
+
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "Jelző azonosítója"
+
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "Ikon neve"
+
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "Figyelem ikon neve"

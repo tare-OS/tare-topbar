@@ -1,0 +1,1433 @@
+# hi translation of tare-topbar.
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
+"PO-Revision-Date: 2027-01-02 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
+msgid "Bluetooth Battery Meter"
+msgstr "ब्लूटूथ बैटरी मीटर"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "चार्ज हो रहा है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
+msgid "Disconnect"
+msgstr "डिस्कनेक्ट करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+msgid "Connect"
+msgstr "कनेक्ट करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
+msgid "Collapse submenu"
+msgstr "उप-मेन्यू समेटें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "उप-मेन्यू फैलाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
+msgid "Pin to panel"
+msgstr "पैनल पर पिन करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
+msgid "Device settings"
+msgstr "डिवाइस सेटिंग्स"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "%d – %d%% के लिए रंग तय करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "%d – %d%% के बैटरी स्तर के दायरे का रंग तय करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:58
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+"कई डिवाइसों के बैटरी स्तर पर नज़र रखने और, डिवाइस के समर्थन पर, शोर नियंत्रण, इक्वलाइज़र "
+"और जेस्चर जैसे उन्नत नियंत्रण पाने के लिए Flathub से BudsLink इंस्टॉल करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:62
+msgid "Currently supported earbuds and headbands are:"
+msgstr "फ़िलहाल समर्थित ईयरबड और हेडबैंड ये हैं:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:65
+msgid "AirPods"
+msgstr "AirPods"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:66
+msgid "Beats"
+msgstr "Beats"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:67
+msgid "Sony"
+msgstr "Sony"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:68
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:69
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:70
+msgid "Bose"
+msgstr "Bose"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:71
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:72
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:78
+msgid "Installed"
+msgstr "इंस्टॉल है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:80
+msgid "Update Extension"
+msgstr "एक्सटेंशन अद्यतन करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:82
+msgid "Update BudsLink"
+msgstr "BudsLink अद्यतन करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:84
+msgid "Not Installed"
+msgstr "इंस्टॉल नहीं है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:88
+msgid "Refresh"
+msgstr "ताज़ा करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
+msgid "Battery Status:"
+msgstr "बैटरी की स्थिति:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Reported"
+msgstr "सूचित"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Not Available"
+msgstr "उपलब्ध नहीं"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:55
+msgid "Reported from Battery Service (BAS)"
+msgstr "बैटरी सेवा (BAS) से सूचित"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:57
+msgid "Reported from BudsLink app"
+msgstr "BudsLink ऐप से सूचित"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
+msgid "Icon"
+msgstr "आइकन"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
+msgid "Select Icon"
+msgstr "आइकन चुनें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "सूचक और त्वरित मेन्यू में इस्तेमाल होने वाला आइकन चुनें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:76
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr "आइकन को बैटरी सेवा (BAS) सेटिंग्स में विन्यस्त किया जा सकता है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:77
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr "आइकन बदलने के लिए बैटरी सेवा (BAS) सेटिंग्स में जाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:79
+msgid "Icon can be configured in the BudsLink app"
+msgstr "आइकन को BudsLink ऐप में विन्यस्त किया जा सकता है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:80
+msgid "Open the BudsLink app to change the icon"
+msgstr "आइकन बदलने के लिए BudsLink ऐप खोलें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
+msgid "Quick Menu"
+msgstr "त्वरित मेन्यू"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:145
+msgid "Display Battery Level"
+msgstr "बैटरी स्तर दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:146
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "ब्लूटूथ पैनल के त्वरित मेन्यू में बैटरी स्तर दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
+msgid "Indicator"
+msgstr "सूचक"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
+msgid "Configure Indicator"
+msgstr "सूचक विन्यस्त करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
+msgid "Choose how the indicator should behave"
+msgstr "चुनें कि सूचक का व्यवहार कैसा हो"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:175
+msgid "Do not show Icon"
+msgstr "आइकन न दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:176
+msgid "Show Icon without Battery level"
+msgstr "बैटरी स्तर के बिना आइकन दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:177
+msgid "Show Icon with Battery Level"
+msgstr "बैटरी स्तर के साथ आइकन दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
+msgid "Hide Icon"
+msgstr "आइकन छिपाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
+msgid "Show Icon"
+msgstr "आइकन दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
+msgid "Configure device."
+msgstr "डिवाइस विन्यस्त करें।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:243
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr "डिवाइस की जानकारी मिटाएँ: बटन डिवाइस का युग्मन हटाने के बाद उपलब्ध होता है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:275
+msgid "(Removed)"
+msgstr "(हटाया गया)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:276
+msgid "(Paired)"
+msgstr "(युग्मित)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "एकल सूचक, पैनल बटन, त्वरित मेन्यू, एल्बम कला"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "कई सूचक, वृत्ताकार बैटरी विजेट"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "आइकन "
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "बैटरी 1 का आइकन"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "बैटरी 2 का आइकन"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "बैटरी 3 का आइकन"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "बैटरी सेवा (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:188
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr "बटन %s मोड अक्षम करने के बाद उपलब्ध होता है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/quickSettings.js:78
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"कुछ ब्लूटूथ डिवाइस तब तक बैटरी स्तर नहीं बताते जब तक सिस्टम में Bluez की प्रायोगिक "
+"सुविधाएँ सक्षम न हों। विवरण के लिए <a href=\"%s\">Readme</a> देखें।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:101
+msgid "Alias"
+msgstr "उपनाम"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:105
+msgid "Device Alias"
+msgstr "डिवाइस का उपनाम"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:199
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr "डिवाइस की जानकारी मिटाएँ: बटन upower डिवाइस हटाए जाने के बाद उपलब्ध होता है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:232
+msgid "(Offline)"
+msgstr "(ऑफ़लाइन)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:233
+msgid "(Online)"
+msgstr "(ऑनलाइन)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
+msgid "Battery Widget Settings"
+msgstr "बैटरी विजेट सेटिंग्स"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
+msgid "Indicator Widget Settings"
+msgstr "सूचक विजेट सेटिंग्स"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+"सूचक बैटरी विजेट सेटिंग्स केवल सिस्टम ट्रे मोड में, या कई सूचकों वाले पैनल बटन मोड में उपलब्ध हैं"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr "केवल आइकन दिखाएँ (पट्टी/बिंदु छिपाएँ)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+"आइकन पर लगे बैटरी स्तर सूचक को छिपाता है। बैटरी की जानकारी के लिए इसे प्रतिशत के पाठ के "
+"साथ इस्तेमाल करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
+msgid "Display battery percentage as text"
+msgstr "बैटरी प्रतिशत को पाठ के रूप में दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr "ब्लूटूथ डिवाइस आइकन के बगल में बैटरी प्रतिशत दिखाता है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
+msgid "Battery Level Indicator Type"
+msgstr "बैटरी स्तर सूचक का प्रकार"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
+msgid "Dots offer better visibility"
+msgstr "बिंदु ज़्यादा साफ़ दिखते हैं"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
+msgid "Battery Bar Position"
+msgstr "बैटरी पट्टी की स्थिति"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr "चुनें कि डिवाइस आइकन के सापेक्ष बैटरी पट्टी कहाँ दिखे"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
+msgid "Device Icon Size"
+msgstr "डिवाइस आइकन का आकार"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr "बैटरी स्तर सूचक के ऊपर दिखने वाले डिवाइस आइकन का आकार समायोजित करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
+msgid "Battery Indicator Color Scheme"
+msgstr "बैटरी सूचक की रंग योजना"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
+msgid "Choose color scheme for level bar/dots"
+msgstr "स्तर पट्टी/बिंदुओं की रंग योजना चुनें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
+msgid "Circle Widget Settings"
+msgstr "वृत्त विजेट सेटिंग्स"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
+msgid "Circle Widget Color Scheme"
+msgstr "वृत्त विजेट की रंग योजना"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
+msgid "Choose color scheme for battery circle widget"
+msgstr "बैटरी वृत्त विजेट की रंग योजना चुनें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
+msgid "Battery Level Bar"
+msgstr "बैटरी स्तर पट्टी"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
+msgid "Battery Level Dot"
+msgstr "बैटरी स्तर बिंदु"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
+msgid "Left"
+msgstr "बायाँ"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
+msgid "Right"
+msgstr "दायाँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
+msgid "Below"
+msgstr "नीचे"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
+msgid "Symbolic"
+msgstr "सांकेतिक"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
+msgid "Colored"
+msgstr "रंगीन"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
+msgid "Customized"
+msgstr "अनुकूलित"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "BudsLink सहयोगी"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "BudsLink एकीकरण सक्षम करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"BudsLink ऐप के सहयोगी के रूप में काम करता है, जो समर्थित हेडफ़ोन और ईयरबड को अतिरिक्त "
+"सुविधाएँ देने के लिए पृष्ठभूमि में चलता है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "Google Fast Pair सेवाएँ अक्षम करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"कुछ डिवाइस Google Fast Pair का समर्थन करते हैं पर बैटरी स्तर नहीं बताते। इसके बजाय "
+"BlueZ की बैटरी जानकारी इस्तेमाल करने के लिए GFPS पहचान अक्षम करें।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "पृष्ठभूमि ऐप से छिपाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "BudsLink को GNOME की पृष्ठभूमि ऐप सूची से छिपाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "इंस्टॉल की स्थिति"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "BudsLink इंस्टॉल की स्थिति"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "Flathub पर BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "BudsLink दस्तावेज़"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
+msgid "Device"
+msgstr "डिवाइस"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "डिवाइस के अनुसार विन्यास"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr "नोट: सामान्य सेटिंग्स डिवाइस-विशेष सेटिंग्स पर हावी होती हैं"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:13
+msgid "No Bluetooth device paired!"
+msgstr "कोई ब्लूटूथ डिवाइस युग्मित नहीं है!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "प्रायोगिक"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "बैटरी सेवा (BAS) सेटिंग्स"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "GATT बैटरी सेवा से सूचना सक्षम करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:23
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr "GATT बैटरी सेवा (BAS) से ब्लूटूथ डिवाइसों के बैटरी स्तर दिखाएँ।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "कोई संगत डिवाइस युग्मित नहीं है!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:9
+msgid "Bluetooth System Indicator Settings"
+msgstr "ब्लूटूथ सिस्टम सूचक सेटिंग्स"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:12
+msgid "Bluetooth Connection Status Indicator"
+msgstr "ब्लूटूथ कनेक्शन स्थिति सूचक"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:13
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr "सशर्त छिपाएँ: केवल तब दिखता है जब ब्लूटूथ से जुड़ा कोई और सूचक मौजूद न हो"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:27
+msgid "Battery Indicator Settings"
+msgstr "बैटरी सूचक सेटिंग्स"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:30
+msgid "Choose Indicator mode"
+msgstr "सूचक मोड चुनें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:31
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+"बंद: कोई बैटरी सूचक नहीं।\n"
+"सिस्टम सूचक: शीर्ष पट्टी में बैटरी आइकन।\n"
+"पैनल बटन: मेन्यू के साथ बैटरी आइकन।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:45
+msgid "Panel Button Mode"
+msgstr "पैनल बटन मोड"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:48
+msgid "Panel button indicator mode."
+msgstr "पैनल बटन सूचक मोड।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:49
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr "चालू: चुना हुआ एक डिवाइस दिखाएँ। बंद: सभी डिवाइस दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:56
+msgid "Indicator Settings"
+msgstr "सूचक सेटिंग्स"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:59
+msgid "Show Multiple Battery Indicators per Device"
+msgstr "हर डिवाइस के कई बैटरी सूचक दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:60
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+"कई बैटरियों वाले डिवाइसों के लिए, सक्षम होने पर हर बैटरी का अलग सूचक दिखता है। अक्षम "
+"होने पर एक ही सूचक दिखता है, जो डिवाइस की सबसे नाज़ुक (सबसे कम) बैटरी का स्तर बताता है।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:67
+msgid "Show Popup on Hover"
+msgstr "पॉइंटर ठहराने पर पॉपअप दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:70
+msgid "Show Detailed Info on Hover"
+msgstr "पॉइंटर ठहराने पर विस्तृत जानकारी दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:71
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+"माउस पॉइंटर को सूचक पर तय समय तक ठहराने पर बैटरी की जानकारी और नियंत्रणों वाला "
+"पॉपअप दिखाता है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:76
+msgid "Hover Activation Delay"
+msgstr "ठहराव से सक्रिय होने की देरी"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:77
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr "बताएँ कि विस्तृत जानकारी दिखने से पहले माउस को सूचक पर कितने सेकंड ठहरना होगा।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:95
+msgid "Tooltips"
+msgstr "टूलटिप"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:98
+msgid "Enable tooltips"
+msgstr "टूलटिप सक्षम करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:99
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr "बिना लेबल वाले बटनों पर पॉइंटर ले जाने पर टूलटिप दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:107
+msgid "Default Behaviour"
+msgstr "तयशुदा व्यवहार"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:108
+msgid "Hide Always"
+msgstr "हमेशा छिपाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:109
+msgid "Hide Conditionally"
+msgstr "सशर्त छिपाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:114
+msgid "Off"
+msgstr "बंद"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:115
+msgid "System Tray"
+msgstr "सिस्टम ट्रे"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:116
+msgid "Panel Button"
+msgstr "पैनल बटन"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:9
+msgid "Note!"
+msgstr "ध्यान दें!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:17
+msgid "Quick Menu Settings"
+msgstr "त्वरित मेन्यू सेटिंग्स"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:20
+msgid "Modify Bluetooth device menu"
+msgstr "ब्लूटूथ डिवाइस मेन्यू बदलें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:21
+msgid "Add battery information and device controls to the menu"
+msgstr "मेन्यू में बैटरी की जानकारी और डिवाइस नियंत्रण जोड़ें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:26
+msgid "Enable popup submenu widget mode"
+msgstr "पॉपअप उप-मेन्यू विजेट मोड सक्षम करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:27
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"एक उप-मेन्यू जोड़ता है जो बैटरी स्तर और उपलब्ध होने पर अन्य नियंत्रण (ANC) दिखाता है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:32
+msgid "Show battery icon for Bluetooth devices"
+msgstr "ब्लूटूथ डिवाइसों के लिए बैटरी आइकन दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:33
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr "पॉपअप मेन्यू में ब्लूटूथ डिवाइस के बैटरी स्तर का आइकन दिखाता है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:38
+msgid "Show Bluetooth device battery percentage"
+msgstr "ब्लूटूथ डिवाइस का बैटरी प्रतिशत दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:39
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "ब्लूटूथ डिवाइस के बैटरी स्तर का प्रतिशत पाठ में दिखाता है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:44
+msgid "Display battery level icon before text"
+msgstr "बैटरी स्तर आइकन पाठ से पहले दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:45
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "बैटरी स्तर आइकन और प्रतिशत पाठ की जगह आपस में बदलता है"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:52
+msgid "Sort By History"
+msgstr "इतिहास के अनुसार क्रम"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:55
+msgid "Sort devices by connection history"
+msgstr "डिवाइसों को कनेक्शन इतिहास के अनुसार क्रम में रखें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:56
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"डिवाइसों को कनेक्शन इतिहास के अनुसार क्रम में रखने के लिए सक्षम करें, या कनेक्शन स्थिति और "
+"उपनाम के अनुसार रखने के लिए अक्षम करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:9
+msgid "Enable UPower Devices"
+msgstr "UPower डिवाइस सक्षम करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:12
+msgid "Enable indicator for UPower devices"
+msgstr "UPower डिवाइसों के लिए सूचक सक्षम करें"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:13
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"कुछ UPower डिवाइस, जैसे 2.4GHz वायरलेस माउस, कीबोर्ड आदि, कर्नेल या तृतीय-पक्ष "
+"ड्राइवरों का समर्थन होने पर बैटरी स्तर बता सकते हैं। GNOME सिस्टम ट्रे में उनकी बैटरी स्थिति "
+"दिखाने के लिए यह विकल्प सक्षम करें।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:24
+msgid "No compatible device found!"
+msgstr "कोई संगत डिवाइस नहीं मिला!"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr "ट्रे आइकन। Jonas Kümmerlin, Marco Trevisan और कई अन्य लेखकों द्वारा"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "ब्लूटूथ बैटरी स्तर। maniacx और योगदानकर्ताओं द्वारा"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
+msgstr "पट्टी छिपाना। Thomas Vogt, Mathieu Lutfy और योगदानकर्ताओं द्वारा"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "आर-पार दिखने वाली पट्टी का विचार। Enrico Sorio द्वारा"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "इस सेटिंग्स विंडो के विजेट, Tare Dock के ज़रिए। NarkAgni द्वारा"
+
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "परिचय"
+
+#: src/prefs/AboutPage.js:79
+msgid "Links"
+msgstr "लिंक्स"
+
+#: src/prefs/AboutPage.js:82
+msgid "GitHub Repository"
+msgstr "GitHub रिपॉजिटरी"
+
+#: src/prefs/AboutPage.js:89
+msgid "Credits"
+msgstr "क्रेडिट"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar इन परियोजनाओं के काम को एक ही एक्सटेंशन में जोड़ता है"
+
+#: src/prefs/AboutPage.js:98
+msgid "Disclaimer"
+msgstr "अस्वीकरण"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar एक स्वतंत्र मुक्त-स्रोत परियोजना है। ऊपर की परियोजनाएँ इसका समर्थन नहीं "
+"करतीं: Tare Topbar की समस्याएँ Tare Topbar को ही बताएँ।"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr "छिपने वाली, आर-पार दिखने वाली शीर्ष पट्टी, ट्रे आइकन और ब्लूटूथ बैटरी स्तर के साथ"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
+msgid "Groups"
+msgstr "समूह"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "पट्टी पारदर्शी रहती है और वस्तुओं के हर समूह के पीछे पृष्ठभूमि होती है"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
+msgid "Whole Bar"
+msgstr "पूरी पट्टी"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
+msgid "The bar is tinted from edge to edge"
+msgstr "पट्टी पर एक किनारे से दूसरे किनारे तक हल्का रंग चढ़ा होता है"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
+msgid "Look"
+msgstr "रूप"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
+msgid "See-Through Top Bar"
+msgstr "आर-पार दिखने वाली शीर्ष पट्टी"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "वॉलपेपर आर-पार दिखता है, वस्तुओं के पीछे या पूरी पट्टी के पीछे"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
+msgid "Background"
+msgstr "पृष्ठभूमि"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
+msgid "Behind"
+msgstr "पीछे"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
+msgid "Match What Is Behind"
+msgstr "पीछे के रंग से मिलाएँ"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "पृष्ठभूमि अपने पीछे की विंडो या वॉलपेपर का मुख्य रंग ले लेती है"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
+msgid "Colour"
+msgstr "रंग"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
+msgid "Black suits most wallpapers"
+msgstr "काला रंग ज़्यादातर वॉलपेपर पर जँचता है"
+
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "अपारदर्शिता"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% पर केवल वॉलपेपर दिखता है, 100% पर ठोस रंग"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
+msgid "Corner Radius"
+msgstr "कोने की त्रिज्या"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
+msgid "Windows"
+msgstr "विंडो"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
+msgid "Fill the Bar Under Windows"
+msgstr "विंडो के नीचे पट्टी भरें"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "जब कोई विंडो पट्टी तक पहुँचती है, जैसे अधिकतम की गई विंडो"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
+msgid "Opacity Under Windows"
+msgstr "विंडो के नीचे अपारदर्शिता"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
+msgid "Overview"
+msgstr "अवलोकन"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
+msgid "Same Look in the Overview"
+msgstr "अवलोकन में भी वही रूप"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "बंद: अवलोकन में पट्टी वैसी दिखती है जैसी GNOME वहाँ बनाता है"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "त्वरित सेटिंग्स के ब्लूटूथ मेन्यू में बैटरी स्तर"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
+msgid "Battery levels in the bar"
+msgstr "पट्टी में बैटरी स्तर"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
+msgid "Shape, size and colours of the battery icons"
+msgstr "बैटरी आइकन का आकार, माप और रंग"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "हर युग्मित डिवाइस का आइकन चुनें, या किसी को छोड़ दें"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "माउस, कीबोर्ड और कंट्रोलर जो सिस्टम को अपनी बैटरी बताते हैं"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "डिवाइस जो Bluetooth Low Energy से अपनी बैटरी बताते हैं"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
+msgid "Earbuds with a level for each bud and the case"
+msgstr "ईयरबड, हर बड और केस के अलग स्तर के साथ"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
+msgid "Bluetooth"
+msgstr "ब्लूटूथ"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
+msgid "Bluetooth Battery Levels"
+msgstr "ब्लूटूथ बैटरी स्तर"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "देखें कि आपके हेडफ़ोन, माउस या कीबोर्ड में कितनी बैटरी बची है"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
+msgid "Devices"
+msgstr "डिवाइस"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
+msgid "Stays"
+msgstr "बनी रहती है"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
+msgid "Hiding"
+msgstr "छिपना"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
+msgid "Hide the Top Bar"
+msgstr "शीर्ष पट्टी छिपाएँ"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
+msgid "The bar slides away and gives its space to your windows"
+msgstr "पट्टी सरककर हट जाती है और अपनी जगह आपकी विंडो को दे देती है"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
+msgid "When the bar steps out of the way"
+msgstr "पट्टी रास्ते से कब हटे"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "पैनल तभी छिपाएँ जब कोई विंडो वह जगह ले"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
+msgid "Off: the bar is always hidden"
+msgstr "बंद: पट्टी हमेशा छिपी रहती है"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "केवल तब जब सक्रिय विंडो वह जगह ले"
+
+#: src/prefs/HidingPage.js:51
+msgid "Screen Edge"
+msgstr "स्क्रीन का किनारा"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
+msgid "What brings the bar back"
+msgstr "पट्टी को वापस क्या लाता है"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "माउस के स्क्रीन के किनारे के पास आने पर पैनल दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "ऊपर वाली स्थिति में, पूर्ण स्क्रीन होने पर भी पैनल दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "ऊपर वाली स्थिति में अवलोकन भी दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
+msgid "Edge Push"
+msgstr "किनारे पर दबाव"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
+msgid "How hard the pointer has to push against the edge"
+msgstr "पॉइंटर को किनारे पर कितने ज़ोर से धकेलना होगा"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
+msgid "Edge Push Time"
+msgstr "किनारे पर धकेलने का समय"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
+msgid "The push has to happen within this time"
+msgstr "धक्का इतने समय के भीतर होना चाहिए"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "छिपी अवस्था में भी हॉट कॉर्नर को संवेदनशील रखें"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "अवलोकन में पैनल दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "शीर्ष पट्टी छिपी होने पर भी गोल कोने बनाए रखें"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "उन थीम के लिए जो पट्टी के नीचे स्क्रीन के गोल कोने बनाती हैं"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "एनिमेशन"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
+msgid "Slide at the Screen Edge"
+msgstr "स्क्रीन के किनारे पर सरकना"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
+msgid "Slide for the Overview"
+msgstr "अवलोकन के लिए सरकना"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "कीबोर्ड शॉर्टकट"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
+msgid "Show the Bar"
+msgstr "पट्टी दिखाएँ"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
+msgid "A key combination that brings the bar back"
+msgstr "पट्टी को वापस लाने वाला कुंजी संयोजन"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
+msgid "Hides Again After"
+msgstr "फिर छिपने का समय"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "शॉर्टकट दोबारा दबाने पर पैनल फिर छिप जाता है"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
+msgid "Turn It Off"
+msgstr "इसे बंद करें"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
+msgid "%s is still on"
+msgstr "%s अब भी चालू है"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"यह वही काम करता है, इसलिए Tare Topbar का यह हिस्सा आपके उसे बंद करने तक रुका रहता है"
+
+#: src/prefs/ResetButtons.js:45
+msgid "Reset all in this group"
+msgstr "इस समूह में सभी को रीसेट करें"
+
+#: src/prefs/ShortcutRow.js:38
+msgid "Set Shortcut"
+msgstr "शॉर्टकट सेट करें"
+
+# Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"कोई कुंजी संयोजन दबाएँ, जैसे Super+Alt+T\n"
+"Esc रद्द करता है, Backspace हटाता है"
+
+#: src/prefs/ShortcutRow.js:92
+msgid "None"
+msgstr "कोई नहीं"
+
+# Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
+msgid "Remove shortcut"
+msgstr "शॉर्टकट हटाएँ"
+
+#: src/prefs/TrayPage.js:24
+msgid "Center"
+msgstr "मध्य"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
+msgid "Automatic"
+msgstr "स्वचालित"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
+msgid "Tray"
+msgstr "ट्रे"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
+msgid "Tray Icons"
+msgstr "ट्रे आइकन"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "पृष्ठभूमि में चलते रहने वाले ऐप पट्टी में अपना आइकन दिखाते हैं"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:44
+msgid "Icons"
+msgstr "आइकन"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:46
+msgid "Tray Horizontal Alignment"
+msgstr "ट्रे का क्षैतिज संरेखण"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
+msgid "Compact Mode"
+msgstr "सघन मोड"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
+msgid "Puts tray indicators closer together"
+msgstr "ट्रे सूचकों को पास-पास रखता है"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
+msgid "Enable Legacy Tray Icons support"
+msgstr "पुराने ट्रे आइकन का समर्थन सक्षम करें"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "पुराने X11 ट्रे आइकन पैनल क्षेत्र में जोड़ें"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "आइकन का रूप"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:54
+msgid "Icon Size"
+msgstr "आइकन आकार"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:58
+msgid "Desaturation"
+msgstr "रंग फीकापन"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "100% हर आइकन को धूसर कर देता है"
+
+#: src/prefs/TrayPage.js:60
+msgid "Brightness"
+msgstr "चमक (Brightness)"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:62
+msgid "Contrast"
+msgstr "कंट्रास्ट"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
+msgid "Custom Icons"
+msgstr "कस्टम आइकन"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "किसी ऐप के ट्रे आइकन को दूसरा आइकन दें"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "सूचक ID"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "आइकन का नाम"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "ध्यान-आकर्षक आइकन का नाम"

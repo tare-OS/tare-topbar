@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tare-topbar\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-27 10:15+0200\n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
 "PO-Revision-Date: 2025-09-18 07:56+0200\n"
 "Last-Translator: Jimmy Scionti <jimmy.scionti@gmail.com>\n"
 "Language-Team: Jimmy Scionti <jimmy.scionti@gmail.com>\n"
@@ -15,231 +15,303 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "Custom Icons"
-msgstr "Icone personalizzate"
-
-msgid "Indicator ID"
-msgstr "ID indicatore"
-
-msgid "Icon Name"
-msgstr "Nome icona"
-
-msgid "Attention Icon Name"
-msgstr "Nome icona attiva"
-
-msgid "General"
-msgstr "Generale"
-
-msgid "Enable Legacy Tray Icons support"
-msgstr "Abilita il supporto per le icone legacy"
-
-msgid "Add X11 legacy tray icons to the panel area"
-msgstr "Aggiunge le icone X11 sul pannello"
-
-msgid "Opacity"
-msgstr "Opacità"
-
-msgid "Desaturation"
-msgstr "Desaturazione"
-
-msgid "Brightness"
-msgstr "Luminosità"
-
-msgid "Contrast"
-msgstr "Contrasto"
-
-msgid "Icon Size"
-msgstr "Dimensione icona"
-
-msgid "Center"
-msgstr "Centro"
-
-msgid "Left"
-msgstr "Sinistra"
-
-msgid "Right"
-msgstr "Destra"
-
-msgid "Tray Horizontal Alignment"
-msgstr "Allineamento orizzontale"
-
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
 msgid "Bluetooth Battery Meter"
 msgstr "Bluetooth Battery Meter"
 
-#, javascript-format
-msgid "%d Connected"
-msgid_plural "%d Connected"
-msgstr[0] "%d Connesso"
-msgstr[1] "%d Connessi"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "In carica"
 
-msgid "Expand submenu"
-msgstr "Apri sottomenu"
-
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
 msgid "Disconnect"
 msgstr "Disconnetti"
 
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
 msgid "Connect"
 msgstr "Connetti"
 
-#, javascript-format
-msgid "Disconnect %s"
-msgstr "Disconnetti %s"
-
-#, javascript-format
-msgid "Connect to %s"
-msgstr "Connetti a %s"
-
-msgid "Pin to panel"
-msgstr "Fissa al pannello"
-
-msgid "Device settings"
-msgstr "Impostazioni dispositivo"
-
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
 msgid "Collapse submenu"
 msgstr "Chiudi sottomenu"
 
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "Apri sottomenu"
+
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
+msgid "Pin to panel"
+msgstr "Fissa al pannello"
+
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
+msgid "Device settings"
+msgstr "Impostazioni dispositivo"
+
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Assegna colore per %d – %d%%"
+
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Colore per l'intervallo della batteria del %d – %d%%"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:58
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+"Installa BudsLink da Flathub per controllare il livello della batteria di "
+"più dispositivi e accedere a funzioni avanzate come controllo del rumore, "
+"equalizzatore e gesti, se supportati dal dispositivo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:62
+msgid "Currently supported earbuds and headbands are:"
+msgstr "Gli auricolari e le cuffie attualmente supportati sono:"
+
+#: src/bluetooth/preferences/budslinkCompanion.js:65
+msgid "AirPods"
+msgstr "AirPods"
+
+#: src/bluetooth/preferences/budslinkCompanion.js:66
+msgid "Beats"
+msgstr "Beats"
+
+#: src/bluetooth/preferences/budslinkCompanion.js:67
+msgid "Sony"
+msgstr "Sony"
+
+#: src/bluetooth/preferences/budslinkCompanion.js:68
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+#: src/bluetooth/preferences/budslinkCompanion.js:69
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+#: src/bluetooth/preferences/budslinkCompanion.js:70
+msgid "Bose"
+msgstr "Bose"
+
+#: src/bluetooth/preferences/budslinkCompanion.js:71
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+#: src/bluetooth/preferences/budslinkCompanion.js:72
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:78
+msgid "Installed"
+msgstr "Installato"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:80
+msgid "Update Extension"
+msgstr "Aggiorna l'estensione"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:82
+msgid "Update BudsLink"
+msgstr "Aggiorna BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:84
+msgid "Not Installed"
+msgstr "Non installato"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:88
+msgid "Refresh"
+msgstr "Ricarica"
+
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
 msgid "Battery Status:"
 msgstr "Stato batteria:"
 
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
 msgid "Reported"
 msgstr "Riportato"
 
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
 msgid "Not Available"
 msgstr "Non disponibile"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:55
 msgid "Reported from Battery Service (BAS)"
-msgstr ""
+msgstr "Rilevato dal servizio batteria (BAS)"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:57
 msgid "Reported from BudsLink app"
-msgstr ""
+msgstr "Rilevato dall'app BudsLink"
 
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
 msgid "Icon"
 msgstr "Icona"
 
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
 msgid "Select Icon"
 msgstr "Seleziona icona"
 
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
 msgid "Select the icon used for the indicator and quick menu"
 msgstr "Seleziona l'icona utilizzata per l'indicatore e il menu rapido"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:76
 msgid "Icon can be configured in Battery Service (BAS) Settings"
 msgstr ""
+"L'icona può essere configurata nelle impostazioni del servizio batteria (BAS)"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:77
 msgid "Go to Battery Service (BAS) Settings to change the icon"
-msgstr ""
+msgstr "Vai alle impostazioni del servizio batteria (BAS) per cambiare l'icona"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:79
 msgid "Icon can be configured in the BudsLink app"
-msgstr ""
+msgstr "L'icona può essere configurata nell'app BudsLink"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:80
 msgid "Open the BudsLink app to change the icon"
-msgstr ""
+msgstr "Apri l'app BudsLink per cambiare l'icona"
 
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
 msgid "Quick Menu"
 msgstr "Menu rapido"
 
+#: src/bluetooth/preferences/device.js:145
 msgid "Display Battery Level"
 msgstr "Mostra livello batteria"
 
+#: src/bluetooth/preferences/device.js:146
 msgid "Display battery level in the Bluetooth panel quick menu"
 msgstr ""
 "Mostra il livello della batteria nel menu rapido del pannello Bluetooth"
 
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
 msgid "Indicator"
 msgstr "Indicatore"
 
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
 msgid "Configure Indicator"
 msgstr "Configura indicatore"
 
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
 msgid "Choose how the indicator should behave"
 msgstr "Scegli come dovrebbe comportarsi l'indicatore"
 
+#: src/bluetooth/preferences/device.js:175
 msgid "Do not show Icon"
 msgstr "Non mostrare icona"
 
+#: src/bluetooth/preferences/device.js:176
 msgid "Show Icon without Battery level"
 msgstr "Mostra icona senza livello batteria"
 
+#: src/bluetooth/preferences/device.js:177
 msgid "Show Icon with Battery Level"
 msgstr "Mostra icona con livello batteria"
 
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
 msgid "Hide Icon"
 msgstr "Nascondi icona"
 
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
 msgid "Show Icon"
 msgstr "Mostra icona"
 
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
 msgid "Configure device."
 msgstr "Configura dispositivo."
 
+#: src/bluetooth/preferences/device.js:243
 msgid ""
 "Delete device information: The button is available after unpairing device"
 msgstr ""
 "Elimina informazioni sul dispositivo: il pulsante è disponibile dopo aver "
 "disaccoppiato il dispositivo"
 
+#: src/bluetooth/preferences/device.js:275
 msgid "(Removed)"
 msgstr "(Rimosso)"
 
+#: src/bluetooth/preferences/device.js:276
 msgid "(Paired)"
 msgstr "(Accoppiato)"
 
-msgid ""
-"Install BudsLink from Flathub to monitor battery levels for multiple devices "
-"and access advanced controls such as noise control, equalizer, and gestures, "
-"when supported by the device"
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
 msgstr ""
+"Indicatore singolo, pulsante del pannello, menu rapido, copertina dell'album"
 
-msgid "Currently supported earbuds and headbands are:"
-msgstr ""
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Indicatori multipli, widget circolari della batteria"
 
-msgid "AirPods"
-msgstr "AirPods"
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "Icona "
 
-msgid "Beats"
-msgstr "Beats"
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "Icona batteria 1"
 
-msgid "Sony"
-msgstr "Sony"
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "Icona batteria 2"
 
-msgid "Samsung Galaxy Buds"
-msgstr "Samsung Galaxy Buds"
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "Icona batteria 3"
 
-msgid "Nothing / CMF"
-msgstr "Nothing / CMF"
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "Servizio batteria (BAS)"
 
-msgid "Bose"
-msgstr "Bose"
-
-msgid "Sennheiser"
-msgstr "Sennheiser"
-
-msgid "Redmi / Xiaomi"
-msgstr "Redmi / Xiaomi"
-
-msgid "Installed"
-msgstr ""
-
-msgid "Update Extension"
-msgstr ""
-
-msgid "Update BudsLink"
-msgstr ""
-
-msgid "Not Installed"
-msgstr ""
-
-msgid "Refresh"
-msgstr ""
-
+#: src/bluetooth/preferences/gattBas.js:188
 #, javascript-format
-msgid "Assign color for %d – %d%%"
-msgstr "Assegna colore per %d – %d%%"
+msgid "The button is available after disabling %s mode"
+msgstr "Il pulsante è disponibile dopo aver disabilitato la modalità %s"
 
-#, javascript-format
-msgid "Set color for the battery level range of %d – %d%%"
-msgstr "Colore per l'intervallo della batteria del %d – %d%%"
-
+#: src/bluetooth/preferences/quickSettings.js:78
 #, javascript-format
 msgid ""
 "Certain Bluetooth devices do not report battery level until Bluez's "
@@ -250,12 +322,15 @@ msgstr ""
 "quando le funzionalità sperimentali dello stack Bluez non sono abilitate nel "
 "sistema. Controlla il <a href=\"%s\">Leggimi</a> per i dettagli."
 
+#: src/bluetooth/preferences/upowerDevices.js:101
 msgid "Alias"
 msgstr "Alias"
 
+#: src/bluetooth/preferences/upowerDevices.js:105
 msgid "Device Alias"
 msgstr "Alias dispositivo"
 
+#: src/bluetooth/preferences/upowerDevices.js:199
 msgid ""
 "Delete device information: The button is available after upower device are "
 "removed"
@@ -263,88 +338,23 @@ msgstr ""
 "Elimina informazioni sul dispositivo: il pulsante è disponibile dopo che i "
 "dispositivi upower sono stati rimossi"
 
+#: src/bluetooth/preferences/upowerDevices.js:232
 msgid "(Offline)"
 msgstr "(Disconnesso)"
 
+#: src/bluetooth/preferences/upowerDevices.js:233
 msgid "(Online)"
 msgstr "(Connesso)"
 
-msgid "GNU General Public License, version 3 or later"
-msgstr "GNU General Public License, versione 3 o successiva"
-
-#, javascript-format
-msgid "© %s %s"
-msgstr "© %s %s"
-
-#, javascript-format
-msgid ""
-"This application comes with absolutely no warranty. See the <a "
-"href=\"%s\">%s</a> for details."
-msgstr ""
-"Questa applicazione non è assolutamente coperta da garanzia. Vedi <a "
-"href=\"%s\">%s</a> per i dettagli."
-
-msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
-msgstr ""
-"Indicatore singolo, pulsante del pannello, menu rapido, copertina dell'album"
-
-msgid "Multiple Indicators, Circular Battery Widgets"
-msgstr "Indicatori multipli, widget circolari della batteria"
-
-msgid "Icon "
-msgstr "Icona "
-
-msgid "Battery 1 Icon"
-msgstr "Icona batteria 1"
-
-msgid "Battery 2 Icon"
-msgstr "Icona batteria 2"
-
-msgid "Battery 3 Icon"
-msgstr "Icona batteria 3"
-
-msgid "Battery Service (BAS)"
-msgstr "Servizio batteria (BAS)"
-
-#, javascript-format
-msgid "The button is available after disabling %s mode"
-msgstr "Il pulsante è disponibile dopo aver disabilitato la modalità %s"
-
-msgid "UPower"
-msgstr "UPower"
-
-msgid "Enable UPower Devices"
-msgstr "Abilita i dispositivi UPower"
-
-msgid "Enable indicator for UPower devices"
-msgstr "Abilita l'indicatore per i dispositivi UPower"
-
-msgid ""
-"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
-"report battery levels if supported by the kernel or third-party drivers. "
-"Enable this option to display their battery status in the GNOME system tray."
-msgstr ""
-"Alcuni dispositivi UPower, come mouse e tastiere wireless 2.4GHz, possono "
-"segnalare i livelli della batteria se supportati dal kernel o da driver di "
-"terze parti. Abilita questa opzione per visualizzare lo stato della loro "
-"batteria nella barra di sistema GNOME."
-
-msgid "Configuration by Device"
-msgstr "Configurazione per dispositivo"
-
-msgid "Note: General settings override device-specific settings"
-msgstr ""
-"Nota: le impostazioni generali prevalgono sulle impostazioni del dispositivo"
-
-msgid "No compatible device found!"
-msgstr "Nessun dispositivo compatibile trovato!"
-
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
 msgid "Battery Widget Settings"
 msgstr "Impostazioni del widget della batteria"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
 msgid "Indicator Widget Settings"
 msgstr "Impostazioni del widget dell'indicatore"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
 msgid ""
 "Indicator Battery Widget Settings available only for System Tray mode or "
 "Panel Button mode with multiple indicators"
@@ -353,9 +363,11 @@ msgstr ""
 "solo per la modalità barra di sistema o la modalità pulsante nel pannello "
 "con indicatori multipli"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
 msgid "Show icon only (Hide Bar/Dots)"
 msgstr "Mostra solo l'icona (Nascondi barra/punti)"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
 msgid ""
 "Hides the battery level indicator on the icon. Pair with text percentage for "
 "battery information"
@@ -363,31 +375,39 @@ msgstr ""
 "Nasconde l'indicatore del livello della batteria sull'icona. Si abbina con "
 "la percentuale di testo per le informazioni sulla batteria"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
 msgid "Display battery percentage as text"
 msgstr "Mostra la percentuale della batteria come testo"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
 msgid "Displays battery percentage beside the Bluetooth device icon"
 msgstr ""
 "Mostra la percentuale della batteria accanto all'icona del dispositivo "
 "Bluetooth"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
 msgid "Battery Level Indicator Type"
 msgstr "Tipo di indicatore del livello della batteria"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
 msgid "Dots offer better visibility"
 msgstr "I puntini offrono una migliore visibilità"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
 msgid "Battery Bar Position"
 msgstr "Posizione barra batteria"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
 msgid "Choose where to display the battery bar relative to the device icon"
 msgstr ""
 "Scegli dove visualizzare la barra della batteria rispetto all'icona del "
 "dispositivo"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
 msgid "Device Icon Size"
 msgstr "Dimensioni icona dispositivo"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
 msgid ""
 "Adjust the size of the device icon displayed above the battery level "
 "indicator"
@@ -395,131 +415,177 @@ msgstr ""
 "Regola le dimensioni dell'icona del dispositivo visualizzata sopra "
 "l'indicatore del livello della batteria"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
 msgid "Battery Indicator Color Scheme"
 msgstr "Schema colori dell'indicatore della batteria"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
 msgid "Choose color scheme for level bar/dots"
 msgstr "Scegli lo schema di colori per la barra/i punti del livello"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
 msgid "Circle Widget Settings"
 msgstr "Impostazioni del widget circolare"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
 msgid "Circle Widget Color Scheme"
 msgstr "Schema colori del widget circolare"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
 msgid "Choose color scheme for battery circle widget"
 msgstr "Scegli lo schema di colori per il widget circolare della batteria"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
 msgid "Battery Level Bar"
 msgstr "Livello batteria a barre"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
 msgid "Battery Level Dot"
 msgstr "Livello batteria a punti"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
+msgid "Left"
+msgstr "Sinistra"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
+msgid "Right"
+msgstr "Destra"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
 msgid "Below"
 msgstr "Sotto"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
 msgid "Symbolic"
 msgstr "Simbolico"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
 msgid "Colored"
 msgstr "Colorato"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
 msgid "Customized"
 msgstr "Personalizzato"
 
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "Abilita l'integrazione con BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"Fa da compagno dell'app BudsLink, che resta in esecuzione in background per "
+"offrire funzioni aggiuntive alle cuffie e agli auricolari supportati"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "Disabilita i servizi Google Fast Pair"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"Alcuni dispositivi supportano Google Fast Pair ma non comunicano il livello "
+"della batteria. Disabilita il rilevamento GFPS per usare invece le "
+"informazioni sulla batteria di BlueZ."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "Nascondi dalle applicazioni in background"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr ""
+"Nasconde BudsLink dall'elenco delle applicazioni in background di GNOME"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "Stato dell'installazione"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "Stato dell'installazione di BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "BudsLink su Flathub"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "Documentazione di BudsLink"
+
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
 msgid "Device"
 msgstr "Dispositivo"
 
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "Configurazione per dispositivo"
+
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr ""
+"Nota: le impostazioni generali prevalgono sulle impostazioni del dispositivo"
+
+#: src/bluetooth/ui/device.ui:13
 msgid "No Bluetooth device paired!"
 msgstr "Nessun dispositivo Bluetooth accoppiato!"
 
-msgid "About"
-msgstr "Informazioni"
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "Sperimentale"
 
-msgid "Read me"
-msgstr "Leggimi"
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "Impostazioni del servizio batteria (BAS)"
 
-msgid "Report an Issue"
-msgstr "Segnala un problema"
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "Abilita il rapporto del servizio batteria GATT"
 
-msgid "Translations"
-msgstr "Traduzioni"
-
-msgid "View sources on Github"
-msgstr "Visualizza sorgenti su Github"
-
-msgid "Legal"
-msgstr "Legale"
-
-msgid "Weblate"
-msgstr "Weblate"
-
-msgid "Online Tutorials"
-msgstr "Tutorial on-line"
-
-msgid "Note!"
-msgstr "Nota!"
-
-msgid "Quick Menu Settings"
-msgstr "Impostazioni del menu rapido"
-
-msgid "Modify Bluetooth device menu"
-msgstr "Modifica il menu del dispositivo Bluetooth"
-
-msgid "Add battery information and device controls to the menu"
-msgstr ""
-"Aggiungi informazioni sulla batteria e controlli del dispositivo al menu"
-
-msgid "Enable popup submenu widget mode"
-msgstr "Abilita la modalità widget del sottomenu a comparsa"
-
+#: src/bluetooth/ui/gattBas.ui:23
 msgid ""
-"Adds a submenu that displays battery levels and other controls (ANC) if "
-"available"
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
 msgstr ""
-"Aggiunge un sottomenu che visualizza i livelli della batteria e altri "
-"controlli (ANC) se disponibili"
+"Visualizza i livelli della batteria per i dispositivi Bluetooth utilizzando "
+"il servizio batteria GATT (BAS)."
 
-msgid "Show battery icon for Bluetooth devices"
-msgstr "Mostra l'icona della batteria per i dispositivi Bluetooth"
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "Nessun dispositivo compatibile accoppiato!"
 
-msgid "Displays an icon in the popup menu for Bluetooth device battery level"
-msgstr ""
-"Mostra un'icona nel menu a comparsa per il livello della batteria del "
-"dispositivo Bluetooth"
-
-msgid "Show Bluetooth device battery percentage"
-msgstr "Mostra la percentuale della batteria del dispositivo Bluetooth"
-
-msgid "Displays Bluetooth device battery level percentage in text"
-msgstr "Visualizza la percentuale del livello della batteria in cifre"
-
-msgid "Display battery level icon before text"
-msgstr "Visualizza l'icona del livello della batteria prima delle cifre"
-
-msgid "Swaps position of battery level icon and percentage text"
-msgstr "Scambia la posizione dell'icona del livello e delle cifre percentuali"
-
-msgid "Sort By History"
-msgstr "Ordina per cronologia"
-
-msgid "Sort devices by connection history"
-msgstr "Ordina i dispositivi per cronologia di connessione"
-
-msgid ""
-"Enable to sort devices by connection history, or disable to sort by "
-"connection status and alias"
-msgstr ""
-"Abilita per ordinare i dispositivi per cronologia di connessione o "
-"disabilita per ordinare per stato di connessione e alias"
-
+#: src/bluetooth/ui/indicator.ui:9
 msgid "Bluetooth System Indicator Settings"
 msgstr "Impostazioni dell'indicatore di sistema Bluetooth"
 
+#: src/bluetooth/ui/indicator.ui:12
 msgid "Bluetooth Connection Status Indicator"
 msgstr "Indicatore dello stato di connessione Bluetooth"
 
+#: src/bluetooth/ui/indicator.ui:13
 msgid ""
 "Hide conditionally: Displayed only when no other bluetooth related "
 "indicators are present"
@@ -527,12 +593,15 @@ msgstr ""
 "Nascondi condizionalmente: visualizzato solo quando non sono presenti altri "
 "indicatori relativi al Bluetooth"
 
+#: src/bluetooth/ui/indicator.ui:27
 msgid "Battery Indicator Settings"
 msgstr "Impostazioni dell'indicatore della batteria"
 
+#: src/bluetooth/ui/indicator.ui:30
 msgid "Choose Indicator mode"
 msgstr "Scegli la modalità dell'indicatore"
 
+#: src/bluetooth/ui/indicator.ui:31
 msgid ""
 "Off: No battery indicator.\n"
 "System Indicator: Battery icon in top bar.\n"
@@ -542,23 +611,29 @@ msgstr ""
 "Area di notifica: icona della batteria nella barra superiore.\n"
 "Pulsante nel pannello: icona della batteria nel menu."
 
+#: src/bluetooth/ui/indicator.ui:45
 msgid "Panel Button Mode"
 msgstr "Modalità pulsante nel pannello"
 
+#: src/bluetooth/ui/indicator.ui:48
 msgid "Panel button indicator mode."
 msgstr "Modalità indicatore pulsante nel pannello."
 
+#: src/bluetooth/ui/indicator.ui:49
 msgid "On: Show one selected device. Off: Show all devices"
 msgstr ""
 "Attivo: Mostra un dispositivo selezionato. Disattivato: Mostra tutti i "
 "dispositivi"
 
+#: src/bluetooth/ui/indicator.ui:56
 msgid "Indicator Settings"
 msgstr "Impostazioni dell'indicatore"
 
+#: src/bluetooth/ui/indicator.ui:59
 msgid "Show Multiple Battery Indicators per Device"
 msgstr "Mostra più indicatori della batteria per dispositivo"
 
+#: src/bluetooth/ui/indicator.ui:60
 msgid ""
 "For devices with multiple batteries, when enabled, shows a separate "
 "indicator for each battery. When disabled, shows a single indicator "
@@ -569,12 +644,15 @@ msgstr ""
 "che rappresenta il livello di batteria più critico (più basso) del "
 "dispositivo."
 
+#: src/bluetooth/ui/indicator.ui:67
 msgid "Show Popup on Hover"
 msgstr "Mostra popup al passaggio del mouse"
 
+#: src/bluetooth/ui/indicator.ui:70
 msgid "Show Detailed Info on Hover"
 msgstr "Mostra informazioni dettagliate al passaggio del mouse"
 
+#: src/bluetooth/ui/indicator.ui:71
 msgid ""
 "Displays a popup with battery info and controls when the mouse pointer "
 "hovers over the indicator for a custom delay"
@@ -582,9 +660,11 @@ msgstr ""
 "Visualizza un popup con informazioni sulla batteria e controlli quando il "
 "puntatore del mouse passa sopra l'indicatore per un tempo personalizzato"
 
+#: src/bluetooth/ui/indicator.ui:76
 msgid "Hover Activation Delay"
 msgstr "Ritardo di attivazione al passaggio del mouse"
 
+#: src/bluetooth/ui/indicator.ui:77
 msgid ""
 "Specify the number of seconds the mouse must hover over the indicator before "
 "detailed information is displayed."
@@ -592,191 +672,201 @@ msgstr ""
 "Specifica il numero di secondi in cui il mouse deve rimanere sopra "
 "l'indicatore prima che vengano visualizzate informazioni dettagliate."
 
+#: src/bluetooth/ui/indicator.ui:95
 msgid "Tooltips"
 msgstr "Tooltip"
 
+#: src/bluetooth/ui/indicator.ui:98
 msgid "Enable tooltips"
 msgstr "Abilita tooltip"
 
+#: src/bluetooth/ui/indicator.ui:99
 msgid "Show tooltips when hovering over unlabeled buttons"
 msgstr "Mostra tooltip quando si passa sopra i pulsanti senza etichetta"
 
+#: src/bluetooth/ui/indicator.ui:107
 msgid "Default Behaviour"
 msgstr "Compotamento predefinito"
 
+#: src/bluetooth/ui/indicator.ui:108
 msgid "Hide Always"
 msgstr "Nascondi sempre"
 
+#: src/bluetooth/ui/indicator.ui:109
 msgid "Hide Conditionally"
 msgstr "Nascondi condizionalmente"
 
+#: src/bluetooth/ui/indicator.ui:114
 msgid "Off"
 msgstr "Disattivato"
 
+#: src/bluetooth/ui/indicator.ui:115
 msgid "System Tray"
 msgstr "Area di notifica"
 
+#: src/bluetooth/ui/indicator.ui:116
 msgid "Panel Button"
 msgstr "Pulsante nel pannello"
 
-msgid "BudsLink Companion"
-msgstr "BudsLink Companion"
+#: src/bluetooth/ui/quickSettings.ui:9
+msgid "Note!"
+msgstr "Nota!"
 
-msgid "Enable BudsLink integration"
+#: src/bluetooth/ui/quickSettings.ui:17
+msgid "Quick Menu Settings"
+msgstr "Impostazioni del menu rapido"
+
+#: src/bluetooth/ui/quickSettings.ui:20
+msgid "Modify Bluetooth device menu"
+msgstr "Modifica il menu del dispositivo Bluetooth"
+
+#: src/bluetooth/ui/quickSettings.ui:21
+msgid "Add battery information and device controls to the menu"
 msgstr ""
+"Aggiungi informazioni sulla batteria e controlli del dispositivo al menu"
 
+#: src/bluetooth/ui/quickSettings.ui:26
+msgid "Enable popup submenu widget mode"
+msgstr "Abilita la modalità widget del sottomenu a comparsa"
+
+#: src/bluetooth/ui/quickSettings.ui:27
 msgid ""
-"Acts as a Companion with the BudsLink app, which runs in the background to "
-"provide additional features for supported headphones and earbuds"
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
 msgstr ""
+"Aggiunge un sottomenu che visualizza i livelli della batteria e altri "
+"controlli (ANC) se disponibili"
 
-msgid "Hide from Background Apps"
+#: src/bluetooth/ui/quickSettings.ui:32
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Mostra l'icona della batteria per i dispositivi Bluetooth"
+
+#: src/bluetooth/ui/quickSettings.ui:33
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
 msgstr ""
+"Mostra un'icona nel menu a comparsa per il livello della batteria del "
+"dispositivo Bluetooth"
 
-msgid "Hide BudsLink from the GNOME Background Apps list"
-msgstr ""
+#: src/bluetooth/ui/quickSettings.ui:38
+msgid "Show Bluetooth device battery percentage"
+msgstr "Mostra la percentuale della batteria del dispositivo Bluetooth"
 
-msgid "Installation Status"
-msgstr ""
+#: src/bluetooth/ui/quickSettings.ui:39
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "Visualizza la percentuale del livello della batteria in cifre"
 
-msgid "BudsLink Installation Status"
-msgstr ""
+#: src/bluetooth/ui/quickSettings.ui:44
+msgid "Display battery level icon before text"
+msgstr "Visualizza l'icona del livello della batteria prima delle cifre"
 
-msgid "BudsLink on Flathub"
-msgstr ""
+#: src/bluetooth/ui/quickSettings.ui:45
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Scambia la posizione dell'icona del livello e delle cifre percentuali"
 
-msgid "BudsLink Documentation"
-msgstr ""
+#: src/bluetooth/ui/quickSettings.ui:52
+msgid "Sort By History"
+msgstr "Ordina per cronologia"
 
-msgid "Experimental"
-msgstr "Sperimentale"
+#: src/bluetooth/ui/quickSettings.ui:55
+msgid "Sort devices by connection history"
+msgstr "Ordina i dispositivi per cronologia di connessione"
 
-msgid "Battery Service (BAS) Settings"
-msgstr "Impostazioni del servizio batteria (BAS)"
-
-msgid "Enable GATT Battery Service Reporting"
-msgstr "Abilita il rapporto del servizio batteria GATT"
-
+#: src/bluetooth/ui/quickSettings.ui:56
 msgid ""
-"Display battery levels for Bluetooth devices using the GATT Battery Service "
-"(BAS)."
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
 msgstr ""
-"Visualizza i livelli della batteria per i dispositivi Bluetooth utilizzando "
-"il servizio batteria GATT (BAS)."
+"Abilita per ordinare i dispositivi per cronologia di connessione o "
+"disabilita per ordinare per stato di connessione e alias"
 
-msgid "No compatible device paired!"
-msgstr "Nessun dispositivo compatibile accoppiato!"
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
+msgid "UPower"
+msgstr "UPower"
 
-msgid "Sensitivity"
-msgstr "Sensibilità"
+#: src/bluetooth/ui/upowerDevices.ui:9
+msgid "Enable UPower Devices"
+msgstr "Abilita i dispositivi UPower"
 
-msgid "Show panel when mouse approaches edge of the screen"
-msgstr "Mostra il pannello quando il mouse si avvicina al bordo dello schermo"
+#: src/bluetooth/ui/upowerDevices.ui:12
+msgid "Enable indicator for UPower devices"
+msgstr "Abilita l'indicatore per i dispositivi UPower"
 
-msgid "In the above case, also show panel when fullscreen"
-msgstr "Nel caso superiore mostra anche il pannello a schermo interno"
+#: src/bluetooth/ui/upowerDevices.ui:13
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"Alcuni dispositivi UPower, come mouse e tastiere wireless 2.4GHz, possono "
+"segnalare i livelli della batteria se supportati dal kernel o da driver di "
+"terze parti. Abilita questa opzione per visualizzare lo stato della loro "
+"batteria nella barra di sistema GNOME."
 
-msgid "Show panel in overview"
-msgstr "Mostra il pannello nella panoramica"
-
-msgid "Keep hot corner sensitive, even in hidden state"
-msgstr "Mantieni l'hot corner sensibile, anche da nascosto"
-
-msgid "In the above case show overview, too"
-msgstr "Nel caso superiore mostra anche la panoramica"
+#: src/bluetooth/ui/upowerDevices.ui:24
+msgid "No compatible device found!"
+msgstr "Nessun dispositivo compatibile trovato!"
 
 # Machine translation, not reviewed.
-msgid "Keep round corners when top bar is hidden"
-msgstr "Mantieni gli angoli arrotondati quando la barra superiore è nascosta"
-
-msgid "Pressure barrier's threshold:"
-msgstr "Soglia di pressione della barriera:"
-
-msgid "Pressure barrier's timeout:"
-msgstr "Timeout di pressione della barriera:"
-
-msgid "Animation"
-msgstr "Animazione"
-
-msgid "Slide animation time when entering/leaving overview:"
-msgstr "Tempo di animazione quando entri/esci dalla panoramica:"
-
-msgid "Slide animation time when mouse approaches edge of the screen:"
-msgstr ""
-"Tempo di animazione quando il mouse si avvicina al bordo dello schermo."
-
-msgid "Keyboard shortcuts"
-msgstr "Scorciatoie da Tastiera"
-
-msgid ""
-"Key that triggers the bar to be shown (press backspace to deactivate the "
-"shortcut):"
-msgstr "Tasto che rende visibile la barra:"
-
-msgid ""
-"Delay before the bar rehides after key press (a value of 0 disables the "
-"rehiding):"
-msgstr ""
-"Ritardo prima che la barra ritorni nascosta dopo la pressione del tasto."
-
-msgid "Pressing the shortcut again rehides the panel"
-msgstr "Premere la scorciatoia nuovamente ri-nasconde il pannello."
-
-msgid "Intellihide"
-msgstr "Nascondi Automaticamente"
-
-msgid "Only hide panel when a window takes the space"
-msgstr "Nascondi il pannello solo quando una finestra ne occupa lo spazio"
-
-msgid "Only when the active window takes the space"
-msgstr "Solo quando la finestra attiva occupa lo spazio"
-
-# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
 msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
 msgstr ""
 "Icone dell'area di notifica. Di Jonas Kümmerlin, Marco Trevisan e molti "
 "altri autori"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
 msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Livelli della batteria Bluetooth. Di maniacx e collaboratori"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
 msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
 msgstr ""
 "Occultamento della barra. Di Thomas Vogt, Mathieu Lutfy e collaboratori"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
 msgid "The idea of the see-through bar. By Enrico Sorio"
 msgstr "L'idea della barra trasparente. Di Enrico Sorio"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
 msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
 msgstr ""
 "Gli elementi di questa finestra delle impostazioni, tramite Tare Dock. Di "
 "NarkAgni"
 
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "Informazioni"
+
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:79
 msgid "Links"
 msgstr "Collegamenti"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:82
 msgid "GitHub Repository"
 msgstr "Repository GitHub"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:89
 msgid "Credits"
 msgstr "Riconoscimenti"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
 msgid "Tare Topbar joins the work of these projects into one extension"
 msgstr "Tare Topbar unisce il lavoro di questi progetti in una sola estensione"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:98
 msgid "Disclaimer"
 msgstr "Avvertenza"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
 msgid ""
 "Tare Topbar is an independent open-source project. The projects above do not "
 "support it: report problems with Tare Topbar to Tare Topbar."
@@ -785,6 +875,7 @@ msgstr ""
 "non forniscono assistenza: segnala i problemi di Tare Topbar a Tare Topbar."
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
 msgid ""
 "A see-through top bar that hides, with tray icons and Bluetooth battery "
 "levels"
@@ -793,48 +884,59 @@ msgstr ""
 "livelli della batteria Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "Groups"
 msgstr "Gruppi"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "The bar is clear, with a background behind each group of items"
 msgstr "La barra è trasparente, con uno sfondo dietro ogni gruppo di elementi"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "Whole Bar"
 msgstr "Barra intera"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "The bar is tinted from edge to edge"
 msgstr "La barra è colorata da un bordo all'altro"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
 msgid "Look"
 msgstr "Aspetto"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
 msgid "See-Through Top Bar"
 msgstr "Barra superiore trasparente"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
 msgid "The wallpaper shows through, behind the items or behind the whole bar"
 msgstr ""
 "Lo sfondo della scrivania si vede in trasparenza, dietro gli elementi o "
 "dietro tutta la barra"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
 msgid "Background"
 msgstr "Sfondo"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
 msgid "Behind"
 msgstr "Dietro"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
 msgid "Match What Is Behind"
 msgstr "Adatta a ciò che sta dietro"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
 msgid ""
 "The background takes the main colour of the window or wallpaper behind it"
 msgstr ""
@@ -842,175 +944,268 @@ msgstr ""
 "scrivania che sta dietro"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
 msgid "Colour"
 msgstr "Colore"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
 msgid "Black suits most wallpapers"
 msgstr "Il nero si adatta alla maggior parte degli sfondi"
 
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "Opacità"
+
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
 msgid "0% shows only the wallpaper, 100% is a solid colour"
 msgstr "0% mostra solo lo sfondo della scrivania, 100% è un colore pieno"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
 msgid "Corner Radius"
 msgstr "Raggio degli angoli"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
 msgid "Windows"
 msgstr "Finestre"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
 msgid "Fill the Bar Under Windows"
 msgstr "Riempi la barra vicino alle finestre"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
 msgid "When a window reaches the bar, such as a maximized one"
 msgstr "Quando una finestra raggiunge la barra, per esempio una massimizzata"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
 msgid "Opacity Under Windows"
 msgstr "Opacità vicino alle finestre"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
 msgid "Overview"
 msgstr "Panoramica"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
 msgid "Same Look in the Overview"
 msgstr "Stesso aspetto nella panoramica"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
 msgid "Off: the overview shows the bar the way GNOME draws it there"
 msgstr "Disattivato: la panoramica mostra la barra come la disegna GNOME"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
 msgid "Battery levels in the Bluetooth menu of Quick Settings"
 msgstr "Livelli della batteria nel menu Bluetooth delle impostazioni rapide"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
 msgid "Battery levels in the bar"
 msgstr "Livelli della batteria nella barra"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
 msgid "Shape, size and colours of the battery icons"
 msgstr "Forma, dimensione e colori delle icone della batteria"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
 msgid "Choose the icon of each paired device, or leave one out"
 msgstr "Scegli l'icona di ogni dispositivo associato, o escludine uno"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
 msgid "Mice, keyboards and controllers that report their battery to the system"
 msgstr "Mouse, tastiere e controller che comunicano la batteria al sistema"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
 msgid "Devices that report their battery over Bluetooth Low Energy"
 msgstr "Dispositivi che comunicano la batteria tramite Bluetooth Low Energy"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
 msgid "Earbuds with a level for each bud and the case"
 msgstr "Auricolari con un livello per ogni auricolare e per la custodia"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
 msgid "Bluetooth Battery Levels"
 msgstr "Livelli della batteria Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
 msgid "See how much battery your headphones, mouse or keyboard have left"
 msgstr "Guarda quanta batteria resta a cuffie, mouse o tastiera"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
 msgid "Devices"
 msgstr "Dispositivi"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
 msgid "Stays"
 msgstr "Resta visibile"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
 msgid "Hiding"
 msgstr "Nascondi"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
 msgid "Hide the Top Bar"
 msgstr "Nascondi la barra superiore"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
 msgid "The bar slides away and gives its space to your windows"
 msgstr "La barra scorre via e lascia il suo spazio alle finestre"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
 msgid "When the bar steps out of the way"
 msgstr "Quando la barra si fa da parte"
 
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "Nascondi il pannello solo quando una finestra ne occupa lo spazio"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
 msgid "Off: the bar is always hidden"
 msgstr "Disattivato: la barra è sempre nascosta"
 
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "Solo quando la finestra attiva occupa lo spazio"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "Screen Edge"
 msgstr "Bordo dello schermo"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "What brings the bar back"
 msgstr "Che cosa fa tornare la barra"
 
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Mostra il pannello quando il mouse si avvicina al bordo dello schermo"
+
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "Nel caso superiore mostra anche il pannello a schermo interno"
+
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "Nel caso superiore mostra anche la panoramica"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
 msgid "Edge Push"
 msgstr "Spinta sul bordo"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
 msgid "How hard the pointer has to push against the edge"
 msgstr "Con quanta forza il puntatore deve spingere contro il bordo"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
 msgid "Edge Push Time"
 msgstr "Tempo della spinta"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
 msgid "The push has to happen within this time"
 msgstr "La spinta deve avvenire entro questo tempo"
 
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Mantieni l'hot corner sensibile, anche da nascosto"
+
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "Mostra il pannello nella panoramica"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "Mantieni gli angoli arrotondati quando la barra superiore è nascosta"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
 msgid "For themes that draw rounded screen corners under the bar"
 msgstr ""
 "Per i temi che disegnano angoli dello schermo arrotondati sotto la barra"
 
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "Animazione"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
 msgid "Slide at the Screen Edge"
 msgstr "Scorrimento al bordo dello schermo"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
 msgid "Slide for the Overview"
 msgstr "Scorrimento per la panoramica"
 
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "Scorciatoie da Tastiera"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "Show the Bar"
 msgstr "Mostra la barra"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "A key combination that brings the bar back"
 msgstr "Una combinazione di tasti che fa tornare la barra"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
 msgid "Hides Again After"
 msgstr "Si nasconde di nuovo dopo"
 
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Premere la scorciatoia nuovamente ri-nasconde il pannello."
+
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
 msgid "Turn It Off"
 msgstr "Disattiva"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
 msgid "%s is still on"
 msgstr "%s è ancora attiva"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
 msgid ""
 "It does the same job, so this part of Tare Topbar waits until you turn it off"
 msgstr ""
@@ -1018,14 +1213,17 @@ msgstr ""
 "disattivi"
 
 # Machine translation, not reviewed.
+#: src/prefs/ResetButtons.js:45
 msgid "Reset all in this group"
 msgstr "Ripristina tutto in questo gruppo"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:38
 msgid "Set Shortcut"
 msgstr "Imposta scorciatoia"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
 msgid ""
 "Press a key combination, e.g. Super+Alt+T\n"
 "Esc cancels, Backspace clears"
@@ -1034,55 +1232,112 @@ msgstr ""
 "Esc annulla, Backspace cancella"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:92
 msgid "None"
 msgstr "Nessuna"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
 msgid "Remove shortcut"
 msgstr "Rimuovi scorciatoia"
 
+#: src/prefs/TrayPage.js:24
+msgid "Center"
+msgstr "Centro"
+
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
 msgid "Automatic"
 msgstr "Automatica"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
 msgid "Tray"
 msgstr "Notifiche"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
 msgid "Tray Icons"
 msgstr "Icone di notifica"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
 msgid "Apps that keep running in the background show their icon in the bar"
 msgstr ""
 "Le applicazioni che restano attive in background mostrano la loro icona "
 "nella barra"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:44
 msgid "Icons"
 msgstr "Icone"
 
-# Machine translation, not reviewed.
-msgid "Icon Look"
-msgstr "Aspetto delle icone"
+#: src/prefs/TrayPage.js:46
+msgid "Tray Horizontal Alignment"
+msgstr "Allineamento orizzontale"
 
 # Machine translation, not reviewed.
-msgid "100% makes every icon grey"
-msgstr "100% rende grigie tutte le icone"
-
-# Machine translation, not reviewed.
-msgid "Give the tray icon of an app another icon"
-msgstr "Dai un'altra icona a un'applicazione dell'area di notifica"
-
-# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Compact Mode"
 msgstr "Modalità compatta"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Puts tray indicators closer together"
 msgstr "Avvicina tra loro gli indicatori dell'area di notifica"
 
+#: src/prefs/TrayPage.js:50
+msgid "Enable Legacy Tray Icons support"
+msgstr "Abilita il supporto per le icone legacy"
+
+#: src/prefs/TrayPage.js:50
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Aggiunge le icone X11 sul pannello"
+
 # Machine translation, not reviewed.
-msgid "Charging"
-msgstr "In carica"
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "Aspetto delle icone"
+
+#: src/prefs/TrayPage.js:54
+msgid "Icon Size"
+msgstr "Dimensione icona"
+
+#: src/prefs/TrayPage.js:58
+msgid "Desaturation"
+msgstr "Desaturazione"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "100% rende grigie tutte le icone"
+
+#: src/prefs/TrayPage.js:60
+msgid "Brightness"
+msgstr "Luminosità"
+
+#: src/prefs/TrayPage.js:62
+msgid "Contrast"
+msgstr "Contrasto"
+
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
+msgid "Custom Icons"
+msgstr "Icone personalizzate"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "Dai un'altra icona a un'applicazione dell'area di notifica"
+
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "ID indicatore"
+
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "Nome icona"
+
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "Nome icona attiva"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tare-topbar\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-01 20:40-0600\n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
 "PO-Revision-Date: 2026-11-16 15:41+0000\n"
 "Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
 "Language-Team: Romanian <https://hosted.weblate.org/projects/budslink/"
@@ -26,620 +26,966 @@ msgstr ""
 "X-Project-Style: gnome\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
 msgid "Bluetooth Battery Meter"
 msgstr "Procentaj Baterie Bluetooth"
 
-#, javascript-format
-msgid "%d Connected"
-msgid_plural "%d Connected"
-msgstr[0] "%d conectată"
-msgstr[1] "%d conectate"
-msgstr[2] "%d conectate"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "Se încarcă"
 
-#, fuzzy
-msgid "Expand submenu"
-msgstr "Expandează submeniul"
-
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
 msgid "Disconnect"
 msgstr "Deconectează"
 
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
 msgid "Connect"
 msgstr "Conectare"
 
-#, javascript-format
-msgid "Disconnect %s"
-msgstr "Deconectează %s"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
+msgid "Collapse submenu"
+msgstr "Restrânge submeniul"
 
-#, javascript-format
-msgid "Connect to %s"
-msgstr "Conectează la %s"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "Extinde submeniul"
 
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
 msgid "Pin to panel"
 msgstr "Atașează în panou"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
 msgid "Device settings"
-msgstr ""
-
-msgid "Collapse submenu"
-msgstr ""
-
-msgid "Battery Status:"
-msgstr ""
-
-msgid "Reported"
-msgstr ""
-
-msgid "Not Available"
-msgstr ""
-
-msgid "Reported from Battery Service (BAS)"
-msgstr ""
-
-msgid "Reported from BudsLink app"
-msgstr ""
-
-msgid "Icon"
-msgstr "Pictogramă"
-
-msgid "Select Icon"
-msgstr ""
-
-msgid "Select the icon used for the indicator and quick menu"
-msgstr ""
-
-msgid "Icon can be configured in Battery Service (BAS) Settings"
-msgstr ""
-
-msgid "Go to Battery Service (BAS) Settings to change the icon"
-msgstr ""
-
-msgid "Icon can be configured in the BudsLink app"
-msgstr ""
-
-msgid "Open the BudsLink app to change the icon"
-msgstr ""
+msgstr "Configurările dispozitivului"
 
 # Machine translation, not reviewed.
-msgid "Quick Menu"
-msgstr "Meniu rapid"
-
-msgid "Display Battery Level"
-msgstr ""
-
-msgid "Display battery level in the Bluetooth panel quick menu"
-msgstr ""
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Atribuiți o culoare pentru %d – %d%%"
 
 # Machine translation, not reviewed.
-msgid "Indicator"
-msgstr "Indicator"
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Stabiliți culoarea pentru nivelul bateriei între %d – %d%%"
 
-msgid "Configure Indicator"
-msgstr ""
-
-msgid "Choose how the indicator should behave"
-msgstr ""
-
-msgid "Do not show Icon"
-msgstr ""
-
-msgid "Show Icon without Battery level"
-msgstr ""
-
-msgid "Show Icon with Battery Level"
-msgstr ""
-
-msgid "Hide Icon"
-msgstr ""
-
-msgid "Show Icon"
-msgstr ""
-
-msgid "Configure device."
-msgstr ""
-
-msgid ""
-"Delete device information: The button is available after unpairing device"
-msgstr ""
-
-msgid "(Removed)"
-msgstr ""
-
-msgid "(Paired)"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:58
 msgid ""
 "Install BudsLink from Flathub to monitor battery levels for multiple devices "
 "and access advanced controls such as noise control, equalizer, and gestures, "
 "when supported by the device"
 msgstr ""
+"Instalați BudsLink de pe Flathub pentru a urmări bateria mai multor "
+"dispozitive și a avea comenzi avansate, precum controlul zgomotului, "
+"egalizator și gesturi, dacă dispozitivul le acceptă"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:62
 msgid "Currently supported earbuds and headbands are:"
-msgstr ""
+msgstr "Căștile acceptate în prezent sunt:"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:65
 msgid "AirPods"
 msgstr "AirPods"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:66
 msgid "Beats"
 msgstr "Beats"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:67
 msgid "Sony"
 msgstr "Sony"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:68
 msgid "Samsung Galaxy Buds"
 msgstr "Samsung Galaxy Buds"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:69
 msgid "Nothing / CMF"
 msgstr "Nothing / CMF"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:70
 msgid "Bose"
 msgstr "Bose"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:71
 msgid "Sennheiser"
 msgstr "Sennheiser"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:72
 msgid "Redmi / Xiaomi"
 msgstr "Redmi / Xiaomi"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:78
 msgid "Installed"
-msgstr ""
+msgstr "Instalat"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:80
 msgid "Update Extension"
-msgstr ""
+msgstr "Actualizează extensia"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:82
 msgid "Update BudsLink"
-msgstr ""
+msgstr "Actualizează BudsLink"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:84
 msgid "Not Installed"
-msgstr ""
+msgstr "Neinstalat"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:88
 msgid "Refresh"
-msgstr ""
+msgstr "Reîmprospătează"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
+msgid "Battery Status:"
+msgstr "Starea bateriei:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Reported"
+msgstr "Raportat"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Not Available"
+msgstr "Indisponibil"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:55
+msgid "Reported from Battery Service (BAS)"
+msgstr "Raportat de serviciul de baterie (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:57
+msgid "Reported from BudsLink app"
+msgstr "Raportat de aplicația BudsLink"
+
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
+msgid "Icon"
+msgstr "Pictogramă"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
+msgid "Select Icon"
+msgstr "Alegeți pictograma"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "Alegeți pictograma folosită pentru indicator și meniul rapid"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:76
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr ""
+"Pictograma poate fi configurată în configurările serviciului de baterie (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:77
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+"Pentru a schimba pictograma, mergeți la configurările serviciului de baterie "
+"(BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:79
+msgid "Icon can be configured in the BudsLink app"
+msgstr "Pictograma poate fi configurată în aplicația BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:80
+msgid "Open the BudsLink app to change the icon"
+msgstr "Pentru a schimba pictograma, deschideți aplicația BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
+msgid "Quick Menu"
+msgstr "Meniu rapid"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:145
+msgid "Display Battery Level"
+msgstr "Afișează nivelul bateriei"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:146
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "Afișează nivelul bateriei în meniul rapid Bluetooth din panou"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
+msgid "Indicator"
+msgstr "Indicator"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
+msgid "Configure Indicator"
+msgstr "Configurare indicator"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
+msgid "Choose how the indicator should behave"
+msgstr "Alegeți cum să se comporte indicatorul"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:175
+msgid "Do not show Icon"
+msgstr "Nu arăta pictograma"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:176
+msgid "Show Icon without Battery level"
+msgstr "Arată pictograma fără nivelul bateriei"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:177
+msgid "Show Icon with Battery Level"
+msgstr "Arată pictograma cu nivelul bateriei"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
+msgid "Hide Icon"
+msgstr "Ascunde pictograma"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
+msgid "Show Icon"
+msgstr "Arată pictograma"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
+msgid "Configure device."
+msgstr "Configurați dispozitivul."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:243
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+"Ștergerea informațiilor dispozitivului: butonul devine disponibil după "
+"anularea împerecherii"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:275
+msgid "(Removed)"
+msgstr "(Eliminat)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:276
+msgid "(Paired)"
+msgstr "(Împerecheat)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Un singur indicator, buton în panou, meniu rapid, coperta albumului"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Mai mulți indicatori, widgeturi circulare pentru baterie"
+
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "Pictogramă "
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "Pictograma bateriei 1"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "Pictograma bateriei 2"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "Pictograma bateriei 3"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "Serviciul de baterie (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:188
 #, javascript-format
-msgid "Assign color for %d – %d%%"
-msgstr ""
+msgid "The button is available after disabling %s mode"
+msgstr "Butonul devine disponibil după dezactivarea modului %s"
 
-#, javascript-format
-msgid "Set color for the battery level range of %d – %d%%"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/quickSettings.js:78
 #, javascript-format
 msgid ""
 "Certain Bluetooth devices do not report battery level until Bluez's "
 "experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
 "for details."
 msgstr ""
+"Unele dispozitive Bluetooth nu raportează nivelul bateriei până când "
+"funcțiile experimentale BlueZ nu sunt activate în sistem. Consultați <a "
+"href=\"%s\">fișierul Readme</a> pentru detalii."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:101
 msgid "Alias"
-msgstr ""
+msgstr "Alias"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:105
 msgid "Device Alias"
-msgstr ""
+msgstr "Aliasul dispozitivului"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:199
 msgid ""
 "Delete device information: The button is available after upower device are "
 "removed"
 msgstr ""
+"Ștergerea informațiilor dispozitivului: butonul devine disponibil după ce "
+"dispozitivul UPower este eliminat"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:232
 msgid "(Offline)"
-msgstr ""
+msgstr "(Deconectat)"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:233
 msgid "(Online)"
-msgstr ""
-
-msgid "GNU General Public License, version 3 or later"
-msgstr "Licența Publică Generală GNU, versiunea 3 sau mai nouă"
-
-#, javascript-format
-msgid "© %s %s"
-msgstr "© %s %s"
-
-#, javascript-format
-msgid ""
-"This application comes with absolutely no warranty. See the <a "
-"href=\"%s\">%s</a> for details."
-msgstr ""
-"Această aplicație nu vine cu niciun fel de garanție. Vedeți <a "
-"href=\"%s\">%s</a> pentru detalii."
-
-msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
-msgstr ""
-
-msgid "Multiple Indicators, Circular Battery Widgets"
-msgstr ""
-
-msgid "Icon "
-msgstr "Pictogramă "
-
-msgid "Battery 1 Icon"
-msgstr ""
-
-msgid "Battery 2 Icon"
-msgstr ""
-
-msgid "Battery 3 Icon"
-msgstr ""
+msgstr "(Conectat)"
 
 # Machine translation, not reviewed.
-msgid "Battery Service (BAS)"
-msgstr "Serviciul de baterie (BAS)"
-
-#, javascript-format
-msgid "The button is available after disabling %s mode"
-msgstr ""
-
-msgid "UPower"
-msgstr "UPower"
-
-msgid "Enable UPower Devices"
-msgstr ""
-
-msgid "Enable indicator for UPower devices"
-msgstr ""
-
-msgid ""
-"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
-"report battery levels if supported by the kernel or third-party drivers. "
-"Enable this option to display their battery status in the GNOME system tray."
-msgstr ""
-
-msgid "Configuration by Device"
-msgstr ""
-
-msgid "Note: General settings override device-specific settings"
-msgstr ""
-
-msgid "No compatible device found!"
-msgstr ""
-
-# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
 msgid "Battery Widget Settings"
 msgstr "Configurările widgetului de baterie"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
 msgid "Indicator Widget Settings"
-msgstr ""
+msgstr "Configurările widgetului indicator"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
 msgid ""
 "Indicator Battery Widget Settings available only for System Tray mode or "
 "Panel Button mode with multiple indicators"
 msgstr ""
+"Configurările widgetului de baterie al indicatorului sunt disponibile numai "
+"în modul Zonă de sistem sau Buton în panou cu mai mulți indicatori"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
 msgid "Show icon only (Hide Bar/Dots)"
-msgstr ""
+msgstr "Arată numai pictograma (ascunde bara/punctele)"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
 msgid ""
 "Hides the battery level indicator on the icon. Pair with text percentage for "
 "battery information"
 msgstr ""
+"Ascunde indicatorul nivelului bateriei de pe pictogramă. Combinați-l cu "
+"procentul ca text pentru a vedea nivelul"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
 msgid "Display battery percentage as text"
-msgstr ""
+msgstr "Afișează procentul bateriei ca text"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
 msgid "Displays battery percentage beside the Bluetooth device icon"
-msgstr ""
+msgstr "Afișează procentul bateriei lângă pictograma dispozitivului Bluetooth"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
 msgid "Battery Level Indicator Type"
-msgstr ""
+msgstr "Tipul indicatorului de nivel al bateriei"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
 msgid "Dots offer better visibility"
-msgstr ""
+msgstr "Punctele se văd mai bine"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
 msgid "Battery Bar Position"
-msgstr ""
+msgstr "Poziția barei de baterie"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
 msgid "Choose where to display the battery bar relative to the device icon"
 msgstr ""
+"Alegeți unde să fie afișată bara de baterie față de pictograma dispozitivului"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
 msgid "Device Icon Size"
-msgstr ""
+msgstr "Mărimea pictogramei dispozitivului"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
 msgid ""
 "Adjust the size of the device icon displayed above the battery level "
 "indicator"
 msgstr ""
-
-msgid "Battery Indicator Color Scheme"
-msgstr ""
-
-msgid "Choose color scheme for level bar/dots"
-msgstr ""
-
-msgid "Circle Widget Settings"
-msgstr ""
-
-msgid "Circle Widget Color Scheme"
-msgstr ""
-
-msgid "Choose color scheme for battery circle widget"
-msgstr ""
-
-msgid "Battery Level Bar"
-msgstr ""
-
-msgid "Battery Level Dot"
-msgstr ""
+"Ajustați mărimea pictogramei dispozitivului afișate deasupra indicatorului "
+"de nivel al bateriei"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
+msgid "Battery Indicator Color Scheme"
+msgstr "Schema de culori a indicatorului de baterie"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
+msgid "Choose color scheme for level bar/dots"
+msgstr "Alegeți schema de culori pentru bara sau punctele de nivel"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
+msgid "Circle Widget Settings"
+msgstr "Configurările widgetului circular"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
+msgid "Circle Widget Color Scheme"
+msgstr "Schema de culori a widgetului circular"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
+msgid "Choose color scheme for battery circle widget"
+msgstr "Alegeți schema de culori pentru widgetul circular de baterie"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
+msgid "Battery Level Bar"
+msgstr "Bară pentru nivelul bateriei"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
+msgid "Battery Level Dot"
+msgstr "Punct pentru nivelul bateriei"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
 msgid "Left"
 msgstr "Stânga"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
 msgid "Right"
 msgstr "Dreapta"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
 msgid "Below"
-msgstr ""
-
-msgid "Symbolic"
-msgstr ""
-
-msgid "Colored"
-msgstr ""
-
-msgid "Customized"
-msgstr ""
+msgstr "Dedesubt"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
+msgid "Symbolic"
+msgstr "Simbolic"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
+msgid "Colored"
+msgstr "Colorat"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
+msgid "Customized"
+msgstr "Personalizat"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "Activează integrarea cu BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"Funcționează ca însoțitor al aplicației BudsLink, care rulează în fundal și "
+"oferă funcții suplimentare pentru căștile acceptate"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "Dezactivează serviciile Google Fast Pair"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"Unele dispozitive acceptă Google Fast Pair, dar nu raportează nivelul "
+"bateriei. Dezactivați detectarea GFPS pentru a folosi în schimb raportarea "
+"bateriei prin BlueZ."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "Ascunde din aplicațiile din fundal"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "Ascunde BudsLink din lista GNOME a aplicațiilor din fundal"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "Starea instalării"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "Starea instalării BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "BudsLink pe Flathub"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "Documentația BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
 msgid "Device"
 msgstr "Dispozitiv"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "Configurare pe dispozitiv"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr ""
+"Notă: configurările generale au prioritate față de cele specifice "
+"dispozitivului"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:13
 msgid "No Bluetooth device paired!"
-msgstr ""
+msgstr "Niciun dispozitiv Bluetooth împerecheat!"
 
-msgid "About"
-msgstr "Despre"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "Experimental"
 
-msgid "Read me"
-msgstr ""
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "Configurările serviciului de baterie (BAS)"
 
-msgid "Report an Issue"
-msgstr ""
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "Activează raportarea prin serviciul de baterie GATT"
 
-msgid "Translations"
-msgstr ""
-
-msgid "View sources on Github"
-msgstr ""
-
-msgid "Legal"
-msgstr "Legal"
-
-msgid "Weblate"
-msgstr "Weblate"
-
-msgid "Online Tutorials"
-msgstr ""
-
-msgid "Note!"
-msgstr ""
-
-msgid "Quick Menu Settings"
-msgstr ""
-
-msgid "Modify Bluetooth device menu"
-msgstr ""
-
-msgid "Add battery information and device controls to the menu"
-msgstr ""
-
-msgid "Enable popup submenu widget mode"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:23
 msgid ""
-"Adds a submenu that displays battery levels and other controls (ANC) if "
-"available"
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
 msgstr ""
+"Afișează nivelul bateriei dispozitivelor Bluetooth folosind serviciul de "
+"baterie GATT (BAS)."
 
-msgid "Show battery icon for Bluetooth devices"
-msgstr ""
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "Niciun dispozitiv compatibil împerecheat!"
 
-msgid "Displays an icon in the popup menu for Bluetooth device battery level"
-msgstr ""
-
-msgid "Show Bluetooth device battery percentage"
-msgstr ""
-
-msgid "Displays Bluetooth device battery level percentage in text"
-msgstr ""
-
-msgid "Display battery level icon before text"
-msgstr ""
-
-msgid "Swaps position of battery level icon and percentage text"
-msgstr ""
-
-msgid "Sort By History"
-msgstr ""
-
-msgid "Sort devices by connection history"
-msgstr ""
-
-msgid ""
-"Enable to sort devices by connection history, or disable to sort by "
-"connection status and alias"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:9
 msgid "Bluetooth System Indicator Settings"
-msgstr ""
+msgstr "Configurările indicatorului de sistem Bluetooth"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:12
 msgid "Bluetooth Connection Status Indicator"
-msgstr ""
+msgstr "Indicatorul stării conexiunii Bluetooth"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:13
 msgid ""
 "Hide conditionally: Displayed only when no other bluetooth related "
 "indicators are present"
 msgstr ""
+"Ascundere condiționată: se afișează numai când nu există alți indicatori "
+"legați de Bluetooth"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:27
 msgid "Battery Indicator Settings"
-msgstr ""
+msgstr "Configurările indicatorului de baterie"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:30
 msgid "Choose Indicator mode"
-msgstr ""
+msgstr "Alegeți modul indicatorului"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:31
 msgid ""
 "Off: No battery indicator.\n"
 "System Indicator: Battery icon in top bar.\n"
 "Panel Button: Battery icon with menu."
 msgstr ""
+"Oprit: fără indicator de baterie.\n"
+"Indicator de sistem: pictogramă de baterie în bara de sus.\n"
+"Buton în panou: pictogramă de baterie cu meniu."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:45
 msgid "Panel Button Mode"
-msgstr ""
+msgstr "Modul Buton în panou"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:48
 msgid "Panel button indicator mode."
-msgstr ""
+msgstr "Modul indicatorului sub formă de buton în panou."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:49
 msgid "On: Show one selected device. Off: Show all devices"
 msgstr ""
+"Pornit: arată un singur dispozitiv ales. Oprit: arată toate dispozitivele"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:56
 msgid "Indicator Settings"
-msgstr ""
+msgstr "Configurările indicatorului"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:59
 msgid "Show Multiple Battery Indicators per Device"
-msgstr ""
+msgstr "Arată mai mulți indicatori de baterie pe dispozitiv"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:60
 msgid ""
 "For devices with multiple batteries, when enabled, shows a separate "
 "indicator for each battery. When disabled, shows a single indicator "
 "representing the most critical (lowest) battery level of the device."
 msgstr ""
+"Pentru dispozitivele cu mai multe baterii: dacă este activat, fiecare "
+"baterie are un indicator separat. Dacă este dezactivat, un singur indicator "
+"arată cel mai critic (cel mai scăzut) nivel al bateriei dispozitivului."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:67
 msgid "Show Popup on Hover"
-msgstr ""
+msgstr "Arată fereastra la trecerea cu mausul"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:70
 msgid "Show Detailed Info on Hover"
-msgstr ""
+msgstr "Arată informații detaliate la trecerea cu mausul"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:71
 msgid ""
 "Displays a popup with battery info and controls when the mouse pointer "
 "hovers over the indicator for a custom delay"
 msgstr ""
+"Afișează o fereastră cu informații despre baterie și comenzi când cursorul "
+"mausului stă deasupra indicatorului pentru intervalul ales"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:76
 msgid "Hover Activation Delay"
-msgstr ""
+msgstr "Întârzierea la trecerea cu mausul"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:77
 msgid ""
 "Specify the number of seconds the mouse must hover over the indicator before "
 "detailed information is displayed."
 msgstr ""
+"Precizați câte secunde trebuie să stea mausul deasupra indicatorului înainte "
+"de afișarea informațiilor detaliate."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:95
 msgid "Tooltips"
-msgstr ""
+msgstr "Indicii"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:98
 msgid "Enable tooltips"
-msgstr ""
+msgstr "Activează indiciile"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:99
 msgid "Show tooltips when hovering over unlabeled buttons"
-msgstr ""
+msgstr "Arată indicii la trecerea peste butoanele fără etichetă"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:107
 msgid "Default Behaviour"
-msgstr ""
+msgstr "Comportament implicit"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:108
 msgid "Hide Always"
-msgstr ""
+msgstr "Ascunde mereu"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:109
 msgid "Hide Conditionally"
-msgstr ""
+msgstr "Ascunde condiționat"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:114
 msgid "Off"
-msgstr ""
+msgstr "Oprit"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:115
 msgid "System Tray"
-msgstr ""
+msgstr "Zona de sistem"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:116
 msgid "Panel Button"
-msgstr ""
+msgstr "Buton în panou"
 
 # Machine translation, not reviewed.
-msgid "BudsLink Companion"
-msgstr "BudsLink Companion"
-
-msgid "Enable BudsLink integration"
-msgstr ""
-
-msgid ""
-"Acts as a Companion with the BudsLink app, which runs in the background to "
-"provide additional features for supported headphones and earbuds"
-msgstr ""
-
-msgid "Hide from Background Apps"
-msgstr ""
-
-msgid "Hide BudsLink from the GNOME Background Apps list"
-msgstr ""
-
-msgid "Installation Status"
-msgstr ""
-
-msgid "BudsLink Installation Status"
-msgstr ""
-
-msgid "BudsLink on Flathub"
-msgstr ""
-
-msgid "BudsLink Documentation"
-msgstr ""
-
-msgid "Experimental"
-msgstr ""
-
-msgid "Battery Service (BAS) Settings"
-msgstr ""
-
-msgid "Enable GATT Battery Service Reporting"
-msgstr ""
-
-msgid ""
-"Display battery levels for Bluetooth devices using the GATT Battery Service "
-"(BAS)."
-msgstr ""
-
-msgid "No compatible device paired!"
-msgstr ""
+#: src/bluetooth/ui/quickSettings.ui:9
+msgid "Note!"
+msgstr "Notă!"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:17
+msgid "Quick Menu Settings"
+msgstr "Configurările meniului rapid"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:20
+msgid "Modify Bluetooth device menu"
+msgstr "Modifică meniul dispozitivelor Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:21
+msgid "Add battery information and device controls to the menu"
+msgstr "Adaugă în meniu informații despre baterie și comenzi pentru dispozitiv"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:26
+msgid "Enable popup submenu widget mode"
+msgstr "Activează modul widget în submeniu contextual"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:27
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"Adaugă un submeniu care afișează nivelul bateriei și alte comenzi (ANC), "
+"dacă sunt disponibile"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:32
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Arată pictograma bateriei pentru dispozitivele Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:33
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+"Afișează în meniul contextual o pictogramă pentru nivelul bateriei "
+"dispozitivului Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:38
+msgid "Show Bluetooth device battery percentage"
+msgstr "Arată procentul bateriei dispozitivelor Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:39
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "Afișează ca text procentul bateriei dispozitivului Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:44
+msgid "Display battery level icon before text"
+msgstr "Afișează pictograma bateriei înaintea textului"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:45
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Inversează poziția pictogramei bateriei și a procentului"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:52
+msgid "Sort By History"
+msgstr "Sortare după istoric"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:55
+msgid "Sort devices by connection history"
+msgstr "Sortează dispozitivele după istoricul conectărilor"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:56
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"Activați pentru a sorta dispozitivele după istoricul conectărilor sau "
+"dezactivați pentru a le sorta după starea conexiunii și alias"
+
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:9
+msgid "Enable UPower Devices"
+msgstr "Activează dispozitivele UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:12
+msgid "Enable indicator for UPower devices"
+msgstr "Activează indicatorul pentru dispozitivele UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:13
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"Unele dispozitive UPower, precum mausurile și tastaturile fără fir pe 2,4 "
+"GHz, pot raporta nivelul bateriei dacă nucleul sau driverele terțe permit "
+"acest lucru. Activați această opțiune pentru a le vedea starea bateriei în "
+"zona de sistem GNOME."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:24
+msgid "No compatible device found!"
+msgstr "Niciun dispozitiv compatibil găsit!"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
 msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
 msgstr ""
 "Pictograme de notificare. De Jonas Kümmerlin, Marco Trevisan și mulți alți "
 "autori"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
 msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Niveluri ale bateriei Bluetooth. De maniacx și contribuitori"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
 msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
 msgstr "Ascunderea barei. De Thomas Vogt, Mathieu Lutfy și contribuitori"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
 msgid "The idea of the see-through bar. By Enrico Sorio"
 msgstr "Ideea barei transparente. De Enrico Sorio"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
 msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
 msgstr ""
 "Elementele acestei ferestre de configurare, prin Tare Dock. De NarkAgni"
 
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "Despre"
+
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:79
 msgid "Links"
 msgstr "Legături"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:82
 msgid "GitHub Repository"
 msgstr "Depozit GitHub"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:89
 msgid "Credits"
 msgstr "Mulțumiri"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
 msgid "Tare Topbar joins the work of these projects into one extension"
 msgstr "Tare Topbar reunește munca acestor proiecte într-o singură extensie"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:98
 msgid "Disclaimer"
 msgstr "Declinarea responsabilității"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
 msgid ""
 "Tare Topbar is an independent open-source project. The projects above do not "
 "support it: report problems with Tare Topbar to Tare Topbar."
@@ -649,6 +995,7 @@ msgstr ""
 "Tare Topbar."
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
 msgid ""
 "A see-through top bar that hides, with tray icons and Bluetooth battery "
 "levels"
@@ -657,223 +1004,338 @@ msgstr ""
 "și niveluri ale bateriei Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "Groups"
 msgstr "Grupuri"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "The bar is clear, with a background behind each group of items"
 msgstr ""
 "Bara este transparentă, cu un fundal în spatele fiecărui grup de elemente"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "Whole Bar"
 msgstr "Întreaga bară"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "The bar is tinted from edge to edge"
 msgstr "Bara este colorată de la o margine la alta"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
 msgid "Look"
 msgstr "Aspect"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
 msgid "See-Through Top Bar"
 msgstr "Bară superioară transparentă"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
 msgid "The wallpaper shows through, behind the items or behind the whole bar"
 msgstr ""
 "Tapetul se vede prin bară, în spatele elementelor sau în spatele întregii "
 "bare"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
 msgid "Background"
 msgstr "Fundal"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
 msgid "Behind"
 msgstr "În spate"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
 msgid "Match What Is Behind"
 msgstr "Potrivește cu ce este în spate"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
 msgid ""
 "The background takes the main colour of the window or wallpaper behind it"
 msgstr ""
 "Fundalul preia culoarea principală a ferestrei sau a tapetului din spate"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
 msgid "Colour"
 msgstr "Culoare"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
 msgid "Black suits most wallpapers"
 msgstr "Negrul se potrivește cu majoritatea tapetelor"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "Opacitate"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
 msgid "0% shows only the wallpaper, 100% is a solid colour"
 msgstr "0% arată doar tapetul, 100% este o culoare solidă"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
 msgid "Corner Radius"
 msgstr "Raza colțurilor"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
 msgid "Windows"
 msgstr "Ferestre"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
 msgid "Fill the Bar Under Windows"
 msgstr "Umple bara lângă ferestre"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
 msgid "When a window reaches the bar, such as a maximized one"
 msgstr "Când o fereastră ajunge la bară, de exemplu una maximizată"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
 msgid "Opacity Under Windows"
 msgstr "Opacitate lângă ferestre"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
 msgid "Overview"
 msgstr "Vedere de ansamblu"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
 msgid "Same Look in the Overview"
 msgstr "Același aspect în vederea de ansamblu"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
 msgid "Off: the overview shows the bar the way GNOME draws it there"
 msgstr "Oprit: vederea de ansamblu arată bara așa cum o desenează GNOME acolo"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
 msgid "Battery levels in the Bluetooth menu of Quick Settings"
 msgstr "Niveluri ale bateriei în meniul Bluetooth din configurările rapide"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
 msgid "Battery levels in the bar"
 msgstr "Niveluri ale bateriei în bară"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
 msgid "Shape, size and colours of the battery icons"
 msgstr "Forma, dimensiunea și culorile pictogramelor bateriei"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
 msgid "Choose the icon of each paired device, or leave one out"
 msgstr "Alegeți pictograma fiecărui dispozitiv asociat sau omiteți unul"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
 msgid "Mice, keyboards and controllers that report their battery to the system"
 msgstr "Mausuri, tastaturi și controlere care raportează bateria către sistem"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
 msgid "Devices that report their battery over Bluetooth Low Energy"
 msgstr "Dispozitive care raportează bateria prin Bluetooth Low Energy"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
 msgid "Earbuds with a level for each bud and the case"
 msgstr "Căști cu un nivel pentru fiecare cască și pentru carcasă"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
 msgid "Bluetooth Battery Levels"
 msgstr "Niveluri ale bateriei Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
 msgid "See how much battery your headphones, mouse or keyboard have left"
 msgstr "Vedeți câtă baterie mai au căștile, mausul sau tastatura"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
 msgid "Devices"
 msgstr "Dispozitive"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
 msgid "Stays"
 msgstr "Rămâne"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
 msgid "Hiding"
 msgstr "Ascundere"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
 msgid "Hide the Top Bar"
 msgstr "Ascunde bara superioară"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
 msgid "The bar slides away and gives its space to your windows"
 msgstr "Bara alunecă în afară și își cedează spațiul ferestrelor"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
 msgid "When the bar steps out of the way"
 msgstr "Când se dă bara la o parte"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "Ascunde bara doar când o fereastră îi ocupă spațiul"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
 msgid "Off: the bar is always hidden"
 msgstr "Oprit: bara este mereu ascunsă"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "Doar când fereastra activă ocupă spațiul"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "Screen Edge"
 msgstr "Marginea ecranului"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "What brings the bar back"
 msgstr "Ce aduce bara înapoi"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Arată bara când mausul se apropie de marginea ecranului"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "În cazul de mai sus, arată bara și pe tot ecranul"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "În cazul de mai sus, arată și vederea de ansamblu"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
 msgid "Edge Push"
 msgstr "Apăsare pe margine"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
 msgid "How hard the pointer has to push against the edge"
 msgstr "Cât de tare trebuie să împingă cursorul în margine"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
 msgid "Edge Push Time"
 msgstr "Durata apăsării"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
 msgid "The push has to happen within this time"
 msgstr "Apăsarea trebuie să aibă loc în acest interval"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Păstrează colțul activ sensibil, chiar și când bara este ascunsă"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "Arată bara în vederea de ansamblu"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "Păstrează colțurile rotunjite când bara superioară este ascunsă"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
 msgid "For themes that draw rounded screen corners under the bar"
 msgstr "Pentru teme care desenează colțuri de ecran rotunjite sub bară"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "Animație"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
 msgid "Slide at the Screen Edge"
 msgstr "Alunecare la marginea ecranului"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
 msgid "Slide for the Overview"
 msgstr "Alunecare pentru vederea de ansamblu"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "Scurtături de tastatură"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "Show the Bar"
 msgstr "Arată bara"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "A key combination that brings the bar back"
 msgstr "O combinație de taste care aduce bara înapoi"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
 msgid "Hides Again After"
 msgstr "Se ascunde din nou după"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Apăsarea din nou a scurtăturii ascunde bara"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
 msgid "Turn It Off"
 msgstr "Oprește"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
 msgid "%s is still on"
 msgstr "%s este încă pornită"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
 msgid ""
 "It does the same job, so this part of Tare Topbar waits until you turn it off"
 msgstr ""
@@ -881,14 +1343,17 @@ msgstr ""
 "opriți"
 
 # Machine translation, not reviewed.
+#: src/prefs/ResetButtons.js:45
 msgid "Reset all in this group"
 msgstr "Resetează tot în acest grup"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:38
 msgid "Set Shortcut"
 msgstr "Stabilește scurtătura"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
 msgid ""
 "Press a key combination, e.g. Super+Alt+T\n"
 "Esc cancels, Backspace clears"
@@ -897,138 +1362,123 @@ msgstr ""
 "Esc anulează, Backspace șterge"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:92
 msgid "None"
 msgstr "Niciuna"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
 msgid "Remove shortcut"
 msgstr "Elimină scurtătura"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:24
+msgid "Center"
+msgstr "Centru"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
 msgid "Automatic"
 msgstr "Automată"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
 msgid "Tray"
 msgstr "Notificare"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
 msgid "Tray Icons"
 msgstr "Pictograme de notificare"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
 msgid "Apps that keep running in the background show their icon in the bar"
 msgstr ""
 "Aplicațiile care rulează în continuare în fundal își arată pictograma în bară"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:44
 msgid "Icons"
 msgstr "Pictograme"
 
 # Machine translation, not reviewed.
-msgid "Icon Look"
-msgstr "Aspectul pictogramelor"
-
-# Machine translation, not reviewed.
-msgid "100% makes every icon grey"
-msgstr "100% face gri toate pictogramele"
-
-# Machine translation, not reviewed.
-msgid "Give the tray icon of an app another icon"
-msgstr "Dați altă pictogramă unei aplicații din zona de notificare"
-
-# Machine translation, not reviewed.
-msgid "Opacity"
-msgstr "Opacitate"
-
-# Machine translation, not reviewed.
-msgid "Only hide panel when a window takes the space"
-msgstr "Ascunde bara doar când o fereastră îi ocupă spațiul"
-
-# Machine translation, not reviewed.
-msgid "Only when the active window takes the space"
-msgstr "Doar când fereastra activă ocupă spațiul"
-
-# Machine translation, not reviewed.
-msgid "Show panel when mouse approaches edge of the screen"
-msgstr "Arată bara când mausul se apropie de marginea ecranului"
-
-# Machine translation, not reviewed.
-msgid "In the above case, also show panel when fullscreen"
-msgstr "În cazul de mai sus, arată bara și pe tot ecranul"
-
-# Machine translation, not reviewed.
-msgid "In the above case show overview, too"
-msgstr "În cazul de mai sus, arată și vederea de ansamblu"
-
-# Machine translation, not reviewed.
-msgid "Keep hot corner sensitive, even in hidden state"
-msgstr "Păstrează colțul activ sensibil, chiar și când bara este ascunsă"
-
-# Machine translation, not reviewed.
-msgid "Show panel in overview"
-msgstr "Arată bara în vederea de ansamblu"
-
-# Machine translation, not reviewed.
-msgid "Keep round corners when top bar is hidden"
-msgstr "Păstrează colțurile rotunjite când bara superioară este ascunsă"
-
-# Machine translation, not reviewed.
-msgid "Animation"
-msgstr "Animație"
-
-# Machine translation, not reviewed.
-msgid "Keyboard shortcuts"
-msgstr "Scurtături de tastatură"
-
-# Machine translation, not reviewed.
-msgid "Pressing the shortcut again rehides the panel"
-msgstr "Apăsarea din nou a scurtăturii ascunde bara"
-
-# Machine translation, not reviewed.
-msgid "Center"
-msgstr "Centru"
-
-# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:46
 msgid "Tray Horizontal Alignment"
 msgstr "Alinierea orizontală a zonei de notificare"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Compact Mode"
 msgstr "Mod compact"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Puts tray indicators closer together"
 msgstr "Apropie indicatorii din zona de notificare"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Enable Legacy Tray Icons support"
 msgstr "Activează suportul pentru pictogramele de notificare vechi"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Add X11 legacy tray icons to the panel area"
 msgstr "Adaugă în bară pictogramele de notificare vechi X11"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "Aspectul pictogramelor"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:54
 msgid "Icon Size"
 msgstr "Dimensiunea pictogramelor"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:58
 msgid "Desaturation"
 msgstr "Desaturare"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "100% face gri toate pictogramele"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:60
 msgid "Brightness"
 msgstr "Luminozitate"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:62
 msgid "Contrast"
 msgstr "Contrast"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
 msgid "Custom Icons"
 msgstr "Pictograme personalizate"
 
 # Machine translation, not reviewed.
-msgid "Charging"
-msgstr "Se încarcă"
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "Dați altă pictogramă unei aplicații din zona de notificare"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "ID-ul indicatorului"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "Numele pictogramei"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "Numele pictogramei de atenționare"

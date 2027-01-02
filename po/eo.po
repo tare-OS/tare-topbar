@@ -1,0 +1,1481 @@
+# eo translation of tare-topbar.
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
+"PO-Revision-Date: 2027-01-02 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
+msgid "Bluetooth Battery Meter"
+msgstr "Mezurilo de Bludentaj baterioj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "Ŝargante"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
+msgid "Disconnect"
+msgstr "Malkonekti"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+msgid "Connect"
+msgstr "Konekti"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
+msgid "Collapse submenu"
+msgstr "Maletendi submenuon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "Etendi submenuon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
+msgid "Pin to panel"
+msgstr "Alpingli al la panelo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
+msgid "Device settings"
+msgstr "Agordoj de aparato"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Asigni koloron por %d – %d%%"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Agordi koloron por la bateria nivelo inter %d – %d%%"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:58
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+"Instalu BudsLink de Flathub por kontroli bateriajn nivelojn de pluraj "
+"aparatoj kaj uzi specialajn regilojn kiel bruoregadon, glatigilon kaj "
+"gestojn, se la aparato subtenas ilin"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:62
+msgid "Currently supported earbuds and headbands are:"
+msgstr "Nuntempe subtenataj aŭskultiloj estas:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:65
+msgid "AirPods"
+msgstr "AirPods"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:66
+msgid "Beats"
+msgstr "Beats"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:67
+msgid "Sony"
+msgstr "Sony"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:68
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:69
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:70
+msgid "Bose"
+msgstr "Bose"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:71
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:72
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:78
+msgid "Installed"
+msgstr "Instalita"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:80
+msgid "Update Extension"
+msgstr "Ĝisdatigi etendaĵon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:82
+msgid "Update BudsLink"
+msgstr "Ĝisdatigi BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:84
+msgid "Not Installed"
+msgstr "Ne instalita"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:88
+msgid "Refresh"
+msgstr "Aktualigi"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
+msgid "Battery Status:"
+msgstr "Stato de baterio:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Reported"
+msgstr "Raportata"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Not Available"
+msgstr "Ne disponebla"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:55
+msgid "Reported from Battery Service (BAS)"
+msgstr "Raportata de Bateria servo (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:57
+msgid "Reported from BudsLink app"
+msgstr "Raportata de la aplikaĵo BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
+msgid "Icon"
+msgstr "Piktogramo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
+msgid "Select Icon"
+msgstr "Elekti piktogramon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "Elektu la piktogramon uzatan por la indikilo kaj la rapida menuo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:76
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr "La piktogramo estas agordebla en la agordoj de Bateria servo (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:77
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr "Iru al la agordoj de Bateria servo (BAS) por ŝanĝi la piktogramon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:79
+msgid "Icon can be configured in the BudsLink app"
+msgstr "La piktogramo estas agordebla en la aplikaĵo BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:80
+msgid "Open the BudsLink app to change the icon"
+msgstr "Malfermu la aplikaĵon BudsLink por ŝanĝi la piktogramon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
+msgid "Quick Menu"
+msgstr "Rapida menuo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:145
+msgid "Display Battery Level"
+msgstr "Montri baterian nivelon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:146
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "Montri baterian nivelon en la rapida menuo de la Bludenta panelo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
+msgid "Indicator"
+msgstr "Indikilo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
+msgid "Configure Indicator"
+msgstr "Agordi indikilon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
+msgid "Choose how the indicator should behave"
+msgstr "Elektu kiel la indikilo kondutu"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:175
+msgid "Do not show Icon"
+msgstr "Ne montri piktogramon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:176
+msgid "Show Icon without Battery level"
+msgstr "Montri piktogramon sen bateria nivelo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:177
+msgid "Show Icon with Battery Level"
+msgstr "Montri piktogramon kun bateria nivelo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
+msgid "Hide Icon"
+msgstr "Kaŝi piktogramon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
+msgid "Show Icon"
+msgstr "Montri piktogramon"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
+msgid "Configure device."
+msgstr "Agordi aparaton."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:243
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+"Forigi informojn pri aparato: la butono disponeblas post malparigo de la "
+"aparato"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:275
+msgid "(Removed)"
+msgstr "(Forigita)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:276
+msgid "(Paired)"
+msgstr "(Parigita)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Unu indikilo, panela butono, rapida menuo, albuma bildo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Pluraj indikiloj, cirklaj bateriaj fenestraĵoj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "Piktogramo "
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "Piktogramo de baterio 1"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "Piktogramo de baterio 2"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "Piktogramo de baterio 3"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "Bateria servo (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:188
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr "La butono disponeblas post malebligo de la reĝimo %s"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/quickSettings.js:78
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"Iuj Bludentaj aparatoj ne raportas baterian nivelon ĝis la eksperimentaj "
+"funkcioj de Bluez estas ebligitaj en la sistemo. Vidu la <a "
+"href=\"%s\">Legumin</a> por detaloj."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:101
+msgid "Alias"
+msgstr "Kromnomo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:105
+msgid "Device Alias"
+msgstr "Kromnomo de aparato"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:199
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr ""
+"Forigi informojn pri aparato: la butono disponeblas post forigo de la UPower-"
+"aparato"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:232
+msgid "(Offline)"
+msgstr "(Malkonektita)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:233
+msgid "(Online)"
+msgstr "(Konektita)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
+msgid "Battery Widget Settings"
+msgstr "Agordoj de bateria fenestraĵo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
+msgid "Indicator Widget Settings"
+msgstr "Agordoj de indikila fenestraĵo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+"La agordoj de la indikila bateria fenestraĵo disponeblas nur por la reĝimo "
+"de sistempleto aŭ de panela butono kun pluraj indikiloj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr "Montri nur piktogramon (kaŝi strion/punktojn)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+"Kaŝas la indikilon de bateria nivelo sur la piktogramo. Kombinu kun teksta "
+"elcento por vidi informojn pri la baterio"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
+msgid "Display battery percentage as text"
+msgstr "Montri baterian elcenton kiel tekston"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr "Montras baterian elcenton apud la piktogramo de la Bludenta aparato"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
+msgid "Battery Level Indicator Type"
+msgstr "Speco de indikilo de bateria nivelo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
+msgid "Dots offer better visibility"
+msgstr "Punktoj estas pli bone videblaj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
+msgid "Battery Bar Position"
+msgstr "Pozicio de bateria strio"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr ""
+"Elektu kie montri la baterian strion rilate al la piktogramo de la aparato"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
+msgid "Device Icon Size"
+msgstr "Grando de aparata piktogramo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+"Ĝustigi la grandon de la aparata piktogramo montrata super la indikilo de "
+"bateria nivelo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
+msgid "Battery Indicator Color Scheme"
+msgstr "Kolorskemo de bateria indikilo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
+msgid "Choose color scheme for level bar/dots"
+msgstr "Elektu kolorskemon por la nivela strio/punktoj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
+msgid "Circle Widget Settings"
+msgstr "Agordoj de cirkla fenestraĵo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
+msgid "Circle Widget Color Scheme"
+msgstr "Kolorskemo de cirkla fenestraĵo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
+msgid "Choose color scheme for battery circle widget"
+msgstr "Elektu kolorskemon por la cirkla bateria fenestraĵo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
+msgid "Battery Level Bar"
+msgstr "Strio de bateria nivelo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
+msgid "Battery Level Dot"
+msgstr "Punkto de bateria nivelo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
+msgid "Left"
+msgstr "Maldekstre"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
+msgid "Right"
+msgstr "Dekstre"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
+msgid "Below"
+msgstr "Malsupre"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
+msgid "Symbolic"
+msgstr "Simbola"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
+msgid "Colored"
+msgstr "Kolora"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
+msgid "Customized"
+msgstr "Propra"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "Kunulo de BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "Ebligi integriĝon kun BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"Funkcias kiel kunulo de la aplikaĵo BudsLink, kiu ruliĝas fone por provizi "
+"pliajn funkciojn al subtenataj kapaŭskultiloj kaj aŭskultiloj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "Malebligi servojn de Google Fast Pair"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"Iuj aparatoj subtenas Google Fast Pair sed ne raportas baterian nivelon. "
+"Malebligu la detekton de GFPS por anstataŭe uzi la bateriajn informojn de "
+"BlueZ."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "Kaŝi el fonaj aplikaĵoj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "Kaŝi BudsLink el la listo de fonaj aplikaĵoj de GNOME"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "Stato de instalo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "Stato de instalo de BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "BudsLink ĉe Flathub"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "Dokumentaro de BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
+msgid "Device"
+msgstr "Aparato"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "Agordado laŭ aparato"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr "Noto: ĝeneralaj agordoj superregas la aparatajn agordojn"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:13
+msgid "No Bluetooth device paired!"
+msgstr "Neniu Bludenta aparato parigita!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "Eksperimenta"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "Agordoj de Bateria servo (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "Ebligi raportadon per GATT-bateria servo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:23
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+"Montri baterian nivelon de Bludentaj aparatoj per la GATT-bateria servo "
+"(BAS)."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "Neniu kongrua aparato parigita!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:9
+msgid "Bluetooth System Indicator Settings"
+msgstr "Agordoj de la Bludenta sistemindikilo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:12
+msgid "Bluetooth Connection Status Indicator"
+msgstr "Indikilo de stato de Bludenta konekto"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:13
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+"Kaŝi kondiĉe: montrata nur kiam ne estas aliaj indikiloj rilataj al Bludento"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:27
+msgid "Battery Indicator Settings"
+msgstr "Agordoj de bateria indikilo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:30
+msgid "Choose Indicator mode"
+msgstr "Elektu la reĝimon de la indikilo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:31
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+"Malŝaltite: neniu bateria indikilo.\n"
+"Sistema indikilo: bateria piktogramo en la supra breto.\n"
+"Panela butono: bateria piktogramo kun menuo."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:45
+msgid "Panel Button Mode"
+msgstr "Reĝimo de panela butono"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:48
+msgid "Panel button indicator mode."
+msgstr "Reĝimo de la panelbutona indikilo."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:49
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+"Ŝaltite: montri unu elektitan aparaton. Malŝaltite: montri ĉiujn aparatojn"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:56
+msgid "Indicator Settings"
+msgstr "Agordoj de indikilo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:59
+msgid "Show Multiple Battery Indicators per Device"
+msgstr "Montri plurajn bateriajn indikilojn por ĉiu aparato"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:60
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+"Por aparatoj kun pluraj baterioj: se ebligite, montras apartan indikilon por "
+"ĉiu baterio. Se malebligite, montras unu indikilon kun la plej kritika (plej "
+"malalta) bateria nivelo de la aparato."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:67
+msgid "Show Popup on Hover"
+msgstr "Montri ŝprucfenestron dum ŝvebado"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:70
+msgid "Show Detailed Info on Hover"
+msgstr "Montri detalajn informojn dum ŝvebado"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:71
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+"Montras ŝprucfenestron kun bateriaj informoj kaj regiloj kiam la musmontrilo "
+"ŝvebas super la indikilo dum agordita prokrasto"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:76
+msgid "Hover Activation Delay"
+msgstr "Prokrasto de aktivigo per ŝvebado"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:77
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+"Indiku la nombron de sekundoj, dum kiuj la muso devas ŝvebi super la "
+"indikilo antaŭ ol montriĝas detalaj informoj."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:95
+msgid "Tooltips"
+msgstr "Ŝpruchelpiloj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:98
+msgid "Enable tooltips"
+msgstr "Ebligi ŝpruchelpilojn"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:99
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr "Montri ŝpruchelpilojn dum ŝvebado super butonoj sen etikedo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:107
+msgid "Default Behaviour"
+msgstr "Implicita konduto"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:108
+msgid "Hide Always"
+msgstr "Ĉiam kaŝi"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:109
+msgid "Hide Conditionally"
+msgstr "Kaŝi kondiĉe"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:114
+msgid "Off"
+msgstr "Malŝaltite"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:115
+msgid "System Tray"
+msgstr "Sistempleto"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:116
+msgid "Panel Button"
+msgstr "Panela butono"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:9
+msgid "Note!"
+msgstr "Atentu!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:17
+msgid "Quick Menu Settings"
+msgstr "Agordoj de rapida menuo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:20
+msgid "Modify Bluetooth device menu"
+msgstr "Modifi la menuon de Bludentaj aparatoj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:21
+msgid "Add battery information and device controls to the menu"
+msgstr "Aldoni bateriajn informojn kaj aparatajn regilojn al la menuo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:26
+msgid "Enable popup submenu widget mode"
+msgstr "Ebligi reĝimon de ŝprucsubmenua fenestraĵo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:27
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"Aldonas submenuon, kiu montras bateriajn nivelojn kaj aliajn regilojn (ANC), "
+"se disponeblaj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:32
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Montri baterian piktogramon por Bludentaj aparatoj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:33
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+"Montras piktogramon en la ŝprucmenuo por la bateria nivelo de Bludentaj "
+"aparatoj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:38
+msgid "Show Bluetooth device battery percentage"
+msgstr "Montri baterian elcenton de Bludentaj aparatoj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:39
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr ""
+"Montras la baterian nivelon de Bludentaj aparatoj kiel elcenton en teksto"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:44
+msgid "Display battery level icon before text"
+msgstr "Montri la piktogramon de bateria nivelo antaŭ la teksto"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:45
+msgid "Swaps position of battery level icon and percentage text"
+msgstr ""
+"Interŝanĝas la poziciojn de la piktogramo de bateria nivelo kaj la elcenta "
+"teksto"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:52
+msgid "Sort By History"
+msgstr "Ordigi laŭ historio"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:55
+msgid "Sort devices by connection history"
+msgstr "Ordigi aparatojn laŭ konekta historio"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:56
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"Ebligu por ordigi aparatojn laŭ konekta historio, aŭ malebligu por ordigi "
+"laŭ konekta stato kaj kromnomo"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:9
+msgid "Enable UPower Devices"
+msgstr "Ebligi UPower-aparatojn"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:12
+msgid "Enable indicator for UPower devices"
+msgstr "Ebligi indikilon por UPower-aparatoj"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:13
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"Iuj UPower-aparatoj, kiel sendrataj musoj, klavaroj ktp. de 2,4 GHz, povas "
+"raporti bateriajn nivelojn se subtenate de la kerno aŭ de ekstera pelilo. "
+"Ebligu ĉi tiun opcion por montri ilian baterian staton en la sistempleto de "
+"GNOME."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:24
+msgid "No compatible device found!"
+msgstr "Neniu kongrua aparato trovita!"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr ""
+"Pletaj piktogramoj. De Jonas Kümmerlin, Marco Trevisan kaj multaj aliaj "
+"aŭtoroj"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "Bateriaj niveloj de Bludentaj aparatoj. De maniacx kaj kontribuantoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
+msgstr "Kaŝado de la breto. De Thomas Vogt, Mathieu Lutfy kaj kontribuantoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "La ideo de la travidebla breto. De Enrico Sorio"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr ""
+"La fenestraĵoj de ĉi tiu agorda fenestro, pere de Tare Dock. De NarkAgni"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "Pri"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:79
+msgid "Links"
+msgstr "Ligiloj"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:82
+msgid "GitHub Repository"
+msgstr "Deponejo ĉe GitHub"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:89
+msgid "Credits"
+msgstr "Dankoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar kunigas la laboron de ĉi tiuj projektoj en unu etendaĵon"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:98
+msgid "Disclaimer"
+msgstr "Averto"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar estas sendependa malfermitkoda projekto. La supraj projektoj ne "
+"subtenas ĝin: raportu problemojn de Tare Topbar al Tare Topbar."
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr ""
+"Travidebla supra breto, kiu kaŝiĝas, kun pletaj piktogramoj kaj bateriaj "
+"niveloj de Bludentaj aparatoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
+msgid "Groups"
+msgstr "Grupoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "La breto estas klara, kun fono malantaŭ ĉiu grupo de elementoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
+msgid "Whole Bar"
+msgstr "Tuta breto"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
+msgid "The bar is tinted from edge to edge"
+msgstr "La breto estas nuancita de rando al rando"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
+msgid "Look"
+msgstr "Aspekto"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
+msgid "See-Through Top Bar"
+msgstr "Travidebla supra breto"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr ""
+"La ekranfono videblas tra ĝi, malantaŭ la elementoj aŭ malantaŭ la tuta breto"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
+msgid "Background"
+msgstr "Fono"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
+msgid "Behind"
+msgstr "Malantaŭ"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
+msgid "Match What Is Behind"
+msgstr "Kongrui kun tio, kio estas malantaŭe"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr ""
+"La fono prenas la ĉefan koloron de la fenestro aŭ ekranfono malantaŭ ĝi"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
+msgid "Colour"
+msgstr "Koloro"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
+msgid "Black suits most wallpapers"
+msgstr "Nigro taŭgas por la plej multaj ekranfonoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "Maldiafaneco"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0% montras nur la ekranfonon, 100% estas plena koloro"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
+msgid "Corner Radius"
+msgstr "Angula radiuso"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
+msgid "Windows"
+msgstr "Fenestroj"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
+msgid "Fill the Bar Under Windows"
+msgstr "Plenigi la breton sub fenestroj"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "Kiam fenestro atingas la breton, ekzemple maksimumigita"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
+msgid "Opacity Under Windows"
+msgstr "Maldiafaneco sub fenestroj"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
+msgid "Overview"
+msgstr "Superrigardo"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
+msgid "Same Look in the Overview"
+msgstr "Sama aspekto en la superrigardo"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr ""
+"Malŝaltite: la superrigardo montras la breton tiel, kiel GNOME desegnas ĝin "
+"tie"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "Bateriaj niveloj en la Bludenta menuo de la Rapidaj agordoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
+msgid "Battery levels in the bar"
+msgstr "Bateriaj niveloj en la breto"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
+msgid "Shape, size and colours of the battery icons"
+msgstr "Formo, grando kaj koloroj de la bateriaj piktogramoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "Elektu la piktogramon de ĉiu parigita aparato, aŭ preterlasu iun"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr ""
+"Musoj, klavaroj kaj ludregiloj, kiuj raportas sian baterion al la sistemo"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "Aparatoj, kiuj raportas sian baterion per Bludento de malalta energio"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
+msgid "Earbuds with a level for each bud and the case"
+msgstr "Aŭskultiloj kun nivelo por ĉiu aŭskultilo kaj la ujo"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
+msgid "Bluetooth"
+msgstr "Bludento"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
+msgid "Bluetooth Battery Levels"
+msgstr "Bateriaj niveloj de Bludentaj aparatoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "Vidu kiom da baterio restas en via kapaŭskultilo, muso aŭ klavaro"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
+msgid "Devices"
+msgstr "Aparatoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
+msgid "Stays"
+msgstr "Restas"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
+msgid "Hiding"
+msgstr "Kaŝado"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
+msgid "Hide the Top Bar"
+msgstr "Kaŝi la supran breton"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
+msgid "The bar slides away and gives its space to your windows"
+msgstr "La breto forglitas kaj donas sian spacon al viaj fenestroj"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
+msgid "When the bar steps out of the way"
+msgstr "Kiam la breto cedas la lokon"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "Kaŝi la panelon nur kiam fenestro okupas la spacon"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
+msgid "Off: the bar is always hidden"
+msgstr "Malŝaltite: la breto estas ĉiam kaŝita"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "Nur kiam la aktiva fenestro okupas la spacon"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
+msgid "Screen Edge"
+msgstr "Ekrana rando"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
+msgid "What brings the bar back"
+msgstr "Kio revenigas la breton"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Montri la panelon kiam la muso alproksimiĝas al la ekrana rando"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "En la supra kazo, montri la panelon ankaŭ dum plenekrano"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "En la supra kazo montri ankaŭ la superrigardon"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
+msgid "Edge Push"
+msgstr "Premo al rando"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
+msgid "How hard the pointer has to push against the edge"
+msgstr "Kiom forte la montrilo devas premi al la rando"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
+msgid "Edge Push Time"
+msgstr "Daŭro de premo al rando"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
+msgid "The push has to happen within this time"
+msgstr "La premo devas okazi ene de ĉi tiu tempo"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Teni la varman angulon sentema, eĉ en kaŝita stato"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "Montri la panelon en la superrigardo"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "Teni rondajn angulojn kiam la supra breto estas kaŝita"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "Por etosoj, kiuj desegnas rondajn ekranajn angulojn sub la breto"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "Animacio"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
+msgid "Slide at the Screen Edge"
+msgstr "Gliti ĉe la ekrana rando"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
+msgid "Slide for the Overview"
+msgstr "Gliti por la superrigardo"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "Klavkombinoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
+msgid "Show the Bar"
+msgstr "Montri la breton"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
+msgid "A key combination that brings the bar back"
+msgstr "Klavkombino, kiu revenigas la breton"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
+msgid "Hides Again After"
+msgstr "Rekaŝiĝas post"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Repremo de la klavkombino rekaŝas la panelon"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
+msgid "Turn It Off"
+msgstr "Malŝalti ĝin"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
+msgid "%s is still on"
+msgstr "%s ankoraŭ estas ŝaltita"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"Ĝi faras la saman taskon, do ĉi tiu parto de Tare Topbar atendas ĝis vi "
+"malŝaltos ĝin"
+
+# Machine translation, not reviewed.
+#: src/prefs/ResetButtons.js:45
+msgid "Reset all in this group"
+msgstr "Restarigi ĉion en ĉi tiu grupo"
+
+# Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:38
+msgid "Set Shortcut"
+msgstr "Agordi klavkombinon"
+
+# Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"Premu klavkombinon, ekz. Super+Alt+T\n"
+"Esk nuligas, Retropaŝo viŝas"
+
+#: src/prefs/ShortcutRow.js:92
+msgid "None"
+msgstr "Nenio"
+
+# Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
+msgid "Remove shortcut"
+msgstr "Forigi klavkombinon"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:24
+msgid "Center"
+msgstr "Centro"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
+msgid "Automatic"
+msgstr "Aŭtomate"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
+msgid "Tray"
+msgstr "Pleto"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
+msgid "Tray Icons"
+msgstr "Pletaj piktogramoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "Aplikaĵoj, kiuj plu ruliĝas fone, montras sian piktogramon en la breto"
+
+#: src/prefs/TrayPage.js:44
+msgid "Icons"
+msgstr "Piktogramoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:46
+msgid "Tray Horizontal Alignment"
+msgstr "Horizontala ĝisrandigo de la pleto"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
+msgid "Compact Mode"
+msgstr "Kompakta reĝimo"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
+msgid "Puts tray indicators closer together"
+msgstr "Metas pletajn indikilojn pli proksime unu al la alia"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
+msgid "Enable Legacy Tray Icons support"
+msgstr "Ebligi subtenon de malnovspecaj pletaj piktogramoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "Aldoni malnovspecajn X11-pletajn piktogramojn al la panela areo"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "Aspekto de piktogramoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:54
+msgid "Icon Size"
+msgstr "Grando de piktogramoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:58
+msgid "Desaturation"
+msgstr "Sensaturigo"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "100% grizigas ĉiujn piktogramojn"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:60
+msgid "Brightness"
+msgstr "Heleco"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:62
+msgid "Contrast"
+msgstr "Kontrasto"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
+msgid "Custom Icons"
+msgstr "Propraj piktogramoj"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "Doni alian piktogramon al la pleta piktogramo de aplikaĵo"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "Identigilo de indikilo"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "Nomo de piktogramo"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "Nomo de atentiga piktogramo"

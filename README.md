@@ -165,6 +165,7 @@ Everything is done with `make` from the project folder:
 | `make test` | Run the unit tests |
 | `make try` | Run the extension and the scenarios of `tools/try/` in a GNOME Shell of their own |
 | `make pack` | Run the checks and the tests, then build the extension zip in `build/` |
+| `make mergepo` | Write the translation template from the source, then update the translations |
 | `make uninstall` | Remove the local install |
 | `make clean` | Remove build files |
 | `make help` | List these commands |
@@ -234,11 +235,17 @@ The script copies the files, writes the project's schema under Tare Topbar's pat
 
 To fix something in upstream's code, change it in `src/`, mark the change with a comment that starts with `Tare Topbar:` and save it as a patch: `git diff src/hide/intellihide.js > tools/patches/hide/0004-what-it-fixes.patch`. Put a note on what it is for above the first `diff --git` line of the patch, and the same note under "Local changes" in the folder's `UPSTREAM.md`. `make test` fails while a marked change has no patch, or a patch has no note in `UPSTREAM.md`. When upstream takes a fix, delete its patch. Run `make test` and `tools/try.sh` afterwards: the tests tell you when a default in `10_tare-topbar.gschema.override` or a key on a settings page no longer exists.
 
-`tools/merge-translations.sh` merges the three projects' translations into `po/`. Text that only Tare Topbar has is translated there too. Those translations were made by a machine and carry the comment `Machine translation, not reviewed.`: when you correct one, remove its comment.
+`tools/merge-translations.sh` merges the three projects' translations into the languages that `po/` has. It adds no language: Tare Topbar does not ship all of theirs. Run `make mergepo` after it. What the three projects' translators have not translated, and the text that only Tare Topbar has, is translated there too. Those translations were made by a machine and carry the comment `Machine translation, not reviewed.`: when you correct one, remove its comment.
+
+### Translating
+
+`po/tare-topbar@tare-os.pot` is the template: every text that Tare Topbar translates, the copied projects' included, and the line it comes from. To add a language, copy it to `po/<language>.po` and fill it in. `make check` checks the result.
+
+After you change a text in the source, run `make mergepo`. It needs `xgettext` and `msgmerge`, both in the `gettext` package. It writes the template again and brings every `po/<language>.po` in line with it. A text that changed has to be translated again.
 
 ## Use of AI
 
-AI tools are used to develop Tare Topbar. They help write its code, tests and documentation, and they made the translations of the text that only Tare Topbar has. Those translations carry the comment `Machine translation, not reviewed.` in `po/` until a person corrects them.
+AI tools are used to develop Tare Topbar. They help write its code, tests and documentation, and they made the translations that the projects it joins did not have. Those translations carry the comment `Machine translation, not reviewed.` in `po/` until a person corrects them.
 
 Some projects do not accept work made with AI. So please don't take Tare Topbar's code, its fixes or its analysis to the projects under <a href="#credits">Credits</a> as they are. If something here is useful to one of them, check it yourself and write it up in your own words.
 
