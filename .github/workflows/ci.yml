@@ -1,7 +1,7 @@
-# Runs make pack: the checks, the tests and the zip. The main ruleset requires this job's check,
-# reported as "check", so keep the job id and add no job name.
+# Runs make pack (the checks, the tests and the zip) and ESLint. The main ruleset requires the check
+# called "check", which is the first job, so keep its id and give it no name.
 
-name: Check
+name: CI
 
 on:
   push:
@@ -33,3 +33,19 @@ jobs:
         run: .github/scripts/stamp-version.sh "${RELEASE_BRANCH#dev/}"
       - name: Run the checks and the tests and pack the extension
         run: make pack
+
+  eslint:
+    name: ESLint
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: lts/*
+      - name: Install ESLint
+        run: npm ci
+      - name: Lint
+        run: npx eslint .

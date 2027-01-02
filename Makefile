@@ -1,6 +1,6 @@
 # Checks, tests, installs and packs Tare Topbar. Run "make" to list the targets.
 # Needs: glib-compile-schemas and msgfmt (check, build, install, pack), shellcheck, shfmt, appstreamcli and desktop-file-validate (check),
-#        gjs (test), zip (pack), gnome-shell (try)
+#        gjs (check, test), zip (pack), gnome-shell (try)
 
 SHELL := bash
 .SHELLFLAGS := -euo pipefail -c
@@ -63,8 +63,10 @@ need-%:
 help: ## List the targets
 	@awk -F ':.*## ' '/^[a-z]+:.*## / { printf "  make %-10s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
 
-check: need-glib-compile-schemas need-msgfmt need-shellcheck need-shfmt need-appstreamcli need-desktop-file-validate ## Check the schemas, the translations, the scripts and what the store reads
+check: need-glib-compile-schemas need-msgfmt need-shellcheck need-shfmt need-appstreamcli need-desktop-file-validate need-gjs ## Check the imports, the schemas, the translations, the scripts and what the store reads
 	@$(SAY) "$(CYAN)🔎 Checking...$(RESET)"
+	$(call step,Library check,gjs -m tests/lint-libraries.js)
+	$(call step,Import boundaries,gjs -m tests/lint-imports.js)
 	$(call step,Schemas,glib-compile-schemas --strict --dry-run schemas)
 	$(call step,Translations,for po in po/*.po; do msgfmt --check-format -o /dev/null "$$po"; done)
 	$(call step,Scripts,shellcheck $(SCRIPTS) && shfmt -d $(SCRIPTS))

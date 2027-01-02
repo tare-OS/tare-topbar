@@ -6,6 +6,8 @@
 import Gio from 'gi://Gio';
 import GLib from 'gi://GLib';
 
+import { parseImports } from './importRules.js';
+
 const root = Gio.File.new_for_uri(import.meta.url).get_parent().get_parent().get_parent();
 
 export function readText(...parts) {
@@ -37,6 +39,16 @@ export function listFilesDeep(folder, suffix) {
         else if (path.endsWith(suffix)) paths.push(path);
     }
     return paths.sort();
+}
+
+// What a file imports. A relative import is given as a path from the project's root.
+export function readImports(path) {
+    const folder = root.resolve_relative_path(path).get_parent();
+    return parseImports(readText(path)).map(target => {
+        if (!target.startsWith('.')) return target;
+        const file = folder.resolve_relative_path(target);
+        return root.get_relative_path(file) ?? file.get_path();
+    });
 }
 
 // A Map of key name to type, for the schema with this id.
