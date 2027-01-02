@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // A tray item (StatusNotifierItem) for the tests: one themed icon and an empty menu. The tray
 // only counts an item as ready once it has a menu.
 //

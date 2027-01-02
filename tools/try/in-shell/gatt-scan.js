@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // Destroys a GATT scan while it waits for BlueZ. global._gattScan: what it still did.
 (async () => {
     const { Gio, GLib } = imports.gi;

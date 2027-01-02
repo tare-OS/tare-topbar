@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // Prints the main colour of the top row of a screenshot, in the form the transparency part
 // keeps what it read: for the first range given, which is the monitor with the bar, and for
 // each of the others, which are the groups of items.

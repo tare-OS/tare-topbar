@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // Gives the Bluetooth part a mouse that BlueZ reports a level for and helpers/upower-service.js
 // a state. global._charging: whether the bar, the hover menu and Quick Settings say it charges, step by step.
 // The mouse and the monitor it listens to are left in global._chargingMouse and

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // Sets the scale of the monitor through Mutter, to the scale it supports that is nearest:
 //   gjs -m monitor-scale.js 1.5
 import Gio from 'gi://Gio';
