@@ -160,7 +160,7 @@ Everything is done with `make` from the project folder:
 | --- | --- |
 | `make build` | Collect the files that ship in `build/` and compile the translations |
 | `make install` | Install your local copy into GNOME Shell |
-| `make check` | Check the schemas, the translations and the scripts |
+| `make check` | Check the schemas, the translations, the scripts, and the store's description and launcher |
 | `make test` | Run the unit tests |
 | `make try` | Run the extension and the scenarios of `tools/try/` in a GNOME Shell of their own |
 | `make pack` | Run the checks and the tests, then build the extension zip in `build/` |
@@ -169,6 +169,8 @@ Everything is done with `make` from the project folder:
 | `make help` | List these commands |
 
 Each command prints a `✓` or `✗` for every step it runs. Add `V=1` to also see the commands and the name of every test, as in `make V=1 test`.
+
+`data` has what Tare Store shows about the top bar and a launcher that opens its settings, and `icons/logo.svg` is its icon. They ship in the zip, and Tare's package installs them.
 
 Releases are not made from here: merging a `dev/vX.Y.Z` pull request into `main` builds the zip and publishes the release on GitHub.
 

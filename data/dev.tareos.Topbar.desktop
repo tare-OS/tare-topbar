@@ -1,0 +1,11 @@
+# Opens the extension's settings. Tare Store needs a launcher to list the extension; the app grid does not show it.
+[Desktop Entry]
+Type=Application
+Name=Tare Topbar
+Comment=Change the settings of the top bar
+Keywords=panel;tray;indicator;bluetooth;battery;extension;
+Exec=gnome-extensions prefs tare-topbar@tare-os
+Icon=dev.tareos.Topbar
+Terminal=false
+NoDisplay=true
+Categories=GNOME;GTK;Settings;DesktopSettings;

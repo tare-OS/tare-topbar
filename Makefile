@@ -1,5 +1,5 @@
 # Checks, tests, installs and packs Tare Topbar. Run "make" to list the targets.
-# Needs: glib-compile-schemas and msgfmt (check, build, install, pack), shellcheck and shfmt (check),
+# Needs: glib-compile-schemas and msgfmt (check, build, install, pack), shellcheck, shfmt, appstreamcli and desktop-file-validate (check),
 #        gjs (test), zip (pack), gnome-shell (try)
 
 SHELL := bash
@@ -13,7 +13,7 @@ STAGE := build/$(UUID)
 ZIP := build/$(UUID).zip
 
 # Everything that ships, besides the stylesheet, the schemas and the compiled translations.
-SHIPPED := metadata.json extension.js prefs.js src icons LICENSE NOTICE
+SHIPPED := metadata.json extension.js prefs.js src icons data LICENSE NOTICE
 
 # The shell loads one stylesheet. The Bluetooth part brings its own, which the build adds to ours.
 STYLESHEETS := stylesheet.css src/bluetooth/stylesheet.css
@@ -52,6 +52,8 @@ step = trap 'printf "%b\n" "   $(RED)✗$(RESET) $(1)" >&2' ERR; \
 # The package that has a tool, where the two are not named alike.
 package_msgfmt := gettext
 package_glib-compile-schemas := libglib2.0-bin
+package_appstreamcli := appstream
+package_desktop-file-validate := desktop-file-utils
 
 # need-<tool> stops with the package to install when the tool is missing.
 # A target lists these first, so that a missing tool is reported before any work is done.
@@ -61,11 +63,13 @@ need-%:
 help: ## List the targets
 	@awk -F ':.*## ' '/^[a-z]+:.*## / { printf "  make %-10s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
 
-check: need-glib-compile-schemas need-msgfmt need-shellcheck need-shfmt ## Check the schemas, the translations and the scripts
+check: need-glib-compile-schemas need-msgfmt need-shellcheck need-shfmt need-appstreamcli need-desktop-file-validate ## Check the schemas, the translations, the scripts and what the store reads
 	@$(SAY) "$(CYAN)🔎 Checking...$(RESET)"
 	$(call step,Schemas,glib-compile-schemas --strict --dry-run schemas)
 	$(call step,Translations,for po in po/*.po; do msgfmt --check-format -o /dev/null "$$po"; done)
 	$(call step,Scripts,shellcheck $(SCRIPTS) && shfmt -d $(SCRIPTS))
+	$(call step,Store description,appstreamcli validate --no-net data/*.metainfo.xml)
+	$(call step,Launcher,desktop-file-validate data/*.desktop)
 
 test: need-gjs ## Run the unit tests
 	@$(SAY) "$(CYAN)🧪 Running the unit tests...$(RESET)"
