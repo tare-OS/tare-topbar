@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // A stand-in for UPower, on the session bus: one mouse that charges, and a Test interface to
 // set its state, to take it away and to bring it back.
 //   gjs -m upower-service.js

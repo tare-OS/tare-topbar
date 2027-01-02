@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // Counts the cancellables of the tray that are tied to a longer-lived one. One is made for each
 // thing the tray waits for, and one that is done has to let go, or it stays until the item
 // leaves the tray. global._trayTied(): how many more are tied now than when this ran.

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // A stand-in for the BudsLink service on the session bus: three devices, and a Test
 // interface to take them away again.
 //   gjs -m budslink-service.js <repository>

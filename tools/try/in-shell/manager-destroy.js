@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // Destroys a device manager that has a connected Bluetooth LE device and a connected BudsLink
 // device, as the toggle does when one of their settings changes. global._managerDestroy: what
 // the manager made while it was being destroyed, which nothing would ever destroy.

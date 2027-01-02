@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // Compares the BlueZ proxies the device manager keeps with fresh ones. global._dbus: the result.
 (async () => {
     const ext = Main.extensionManager.lookup('tare-topbar@tare-os');

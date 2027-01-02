@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // Makes and destroys 10 GATT battery devices. global._gattRefs: weak references to them;
 // global._gattDone: how many D-Bus helpers were not shut down.
 (async () => {

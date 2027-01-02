@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // Makes and destroys 20 hover menus. global._hoverRefs: weak references to them.
 (async () => {
     const ext = Main.extensionManager.lookup('tare-topbar@tare-os');

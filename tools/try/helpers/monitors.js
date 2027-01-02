@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // Lays the monitors out through Mutter, left to right:
 //   gjs -m monitors.js <scale> [<number of the primary monitor, from 0>]
 // The scale is the one the monitors support that is nearest to the one asked for.

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Part of Tare Topbar. Copyright (C) 2026 Miguel Mariz.
+
 // Runs the BudsLink client against helpers/budslink-service.js. global._buds: what happened;
 // global._budsRemoved and global._budsDestroyed: weak references to the devices.
 (async () => {
