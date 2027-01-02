@@ -1,0 +1,1449 @@
+# bn translation of tare-topbar.
+msgid ""
+msgstr ""
+"Project-Id-Version: tare-topbar\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
+"PO-Revision-Date: 2027-01-02 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: bn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
+msgid "Bluetooth Battery Meter"
+msgstr "ব্লুটুথ ব্যাটারি মিটার"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "চার্জ হচ্ছে"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
+msgid "Disconnect"
+msgstr "সংযোগ বিচ্ছিন্ন করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+msgid "Connect"
+msgstr "সংযোগ করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
+msgid "Collapse submenu"
+msgstr "সাবমেনু গুটিয়ে ফেলুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "সাবমেনু প্রসারিত করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
+msgid "Pin to panel"
+msgstr "প্যানেলে পিন করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
+msgid "Device settings"
+msgstr "ডিভাইস সেটিংস"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "%d – %d%%-এর জন্য রঙ নির্ধারণ করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "%d – %d%% ব্যাটারি স্তরের সীমার রঙ ঠিক করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:58
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+"একাধিক ডিভাইসের ব্যাটারি স্তর পর্যবেক্ষণ করতে এবং ডিভাইস সমর্থন করলে নয়েজ "
+"নিয়ন্ত্রণ, ইকুয়ালাইজার ও জেসচারের মতো উন্নত নিয়ন্ত্রণ পেতে Flathub থেকে BudsLink "
+"ইনস্টল করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:62
+msgid "Currently supported earbuds and headbands are:"
+msgstr "বর্তমানে সমর্থিত ইয়ারবাড ও হেডব্যান্ডগুলো হলো:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:65
+msgid "AirPods"
+msgstr "AirPods"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:66
+msgid "Beats"
+msgstr "Beats"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:67
+msgid "Sony"
+msgstr "Sony"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:68
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:69
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:70
+msgid "Bose"
+msgstr "Bose"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:71
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:72
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:78
+msgid "Installed"
+msgstr "ইনস্টল করা আছে"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:80
+msgid "Update Extension"
+msgstr "এক্সটেনশন হালনাগাদ করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:82
+msgid "Update BudsLink"
+msgstr "BudsLink হালনাগাদ করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:84
+msgid "Not Installed"
+msgstr "ইনস্টল করা নেই"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:88
+msgid "Refresh"
+msgstr "রিফ্রেশ করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
+msgid "Battery Status:"
+msgstr "ব্যাটারির অবস্থা:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Reported"
+msgstr "জানানো হয়েছে"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Not Available"
+msgstr "উপলব্ধ নয়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:55
+msgid "Reported from Battery Service (BAS)"
+msgstr "ব্যাটারি সার্ভিস (BAS) থেকে জানানো"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:57
+msgid "Reported from BudsLink app"
+msgstr "BudsLink অ্যাপ থেকে জানানো"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
+msgid "Icon"
+msgstr "আইকন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
+msgid "Select Icon"
+msgstr "আইকন বেছে নিন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "নির্দেশক ও কুইক মেনুতে ব্যবহারের আইকন বেছে নিন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:76
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr "ব্যাটারি সার্ভিস (BAS) সেটিংসে আইকন কনফিগার করা যায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:77
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr "আইকন বদলাতে ব্যাটারি সার্ভিস (BAS) সেটিংসে যান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:79
+msgid "Icon can be configured in the BudsLink app"
+msgstr "BudsLink অ্যাপে আইকন কনফিগার করা যায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:80
+msgid "Open the BudsLink app to change the icon"
+msgstr "আইকন বদলাতে BudsLink অ্যাপ খুলুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
+msgid "Quick Menu"
+msgstr "কুইক মেনু"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:145
+msgid "Display Battery Level"
+msgstr "ব্যাটারি স্তর দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:146
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "ব্লুটুথ প্যানেলের কুইক মেনুতে ব্যাটারি স্তর দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
+msgid "Indicator"
+msgstr "নির্দেশক"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
+msgid "Configure Indicator"
+msgstr "নির্দেশক কনফিগার করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
+msgid "Choose how the indicator should behave"
+msgstr "নির্দেশক কেমন আচরণ করবে তা বেছে নিন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:175
+msgid "Do not show Icon"
+msgstr "আইকন দেখাবেন না"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:176
+msgid "Show Icon without Battery level"
+msgstr "ব্যাটারি স্তর ছাড়া আইকন দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:177
+msgid "Show Icon with Battery Level"
+msgstr "ব্যাটারি স্তরসহ আইকন দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
+msgid "Hide Icon"
+msgstr "আইকন লুকান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
+msgid "Show Icon"
+msgstr "আইকন দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
+msgid "Configure device."
+msgstr "ডিভাইস কনফিগার করুন।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:243
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr "ডিভাইসের তথ্য মুছুন: ডিভাইস আনপেয়ার করার পরে বোতামটি পাওয়া যায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:275
+msgid "(Removed)"
+msgstr "(সরানো হয়েছে)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:276
+msgid "(Paired)"
+msgstr "(পেয়ার করা)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "একটি নির্দেশক, প্যানেল বোতাম, কুইক মেনু, অ্যালবাম আর্ট"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "একাধিক নির্দেশক, বৃত্তাকার ব্যাটারি উইজেট"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "আইকন "
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "ব্যাটারি 1-এর আইকন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "ব্যাটারি 2-এর আইকন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "ব্যাটারি 3-এর আইকন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "ব্যাটারি সার্ভিস (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:188
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr "%s মোড নিষ্ক্রিয় করার পরে বোতামটি পাওয়া যায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/quickSettings.js:78
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"সিস্টেমে Bluez-এর পরীক্ষামূলক সুবিধা সক্রিয় না করা পর্যন্ত কিছু ব্লুটুথ ডিভাইস ব্যাটারি "
+"স্তর জানায় না। বিস্তারিত জানতে <a href=\"%s\">Readme</a> দেখুন।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:101
+msgid "Alias"
+msgstr "উপনাম"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:105
+msgid "Device Alias"
+msgstr "ডিভাইসের উপনাম"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:199
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr "ডিভাইসের তথ্য মুছুন: upower ডিভাইস সরানোর পরে বোতামটি পাওয়া যায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:232
+msgid "(Offline)"
+msgstr "(অফলাইন)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:233
+msgid "(Online)"
+msgstr "(অনলাইন)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
+msgid "Battery Widget Settings"
+msgstr "ব্যাটারি উইজেট সেটিংস"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
+msgid "Indicator Widget Settings"
+msgstr "নির্দেশক উইজেট সেটিংস"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+"নির্দেশক ব্যাটারি উইজেট সেটিংস শুধু সিস্টেম ট্রে মোডে বা একাধিক নির্দেশকসহ প্যানেল "
+"বোতাম মোডে পাওয়া যায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr "শুধু আইকন দেখান (বার/বিন্দু লুকান)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+"আইকনের উপরের ব্যাটারি স্তর নির্দেশক লুকায়। ব্যাটারির তথ্যের জন্য লেখা আকারে শতাংশের "
+"সাথে ব্যবহার করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
+msgid "Display battery percentage as text"
+msgstr "ব্যাটারির শতাংশ লেখা আকারে দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr "ব্লুটুথ ডিভাইস আইকনের পাশে ব্যাটারির শতাংশ দেখায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
+msgid "Battery Level Indicator Type"
+msgstr "ব্যাটারি স্তর নির্দেশকের ধরণ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
+msgid "Dots offer better visibility"
+msgstr "বিন্দু বেশি ভালো দেখা যায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
+msgid "Battery Bar Position"
+msgstr "ব্যাটারি বারের অবস্থান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr "ডিভাইস আইকনের সাপেক্ষে ব্যাটারি বার কোথায় দেখানো হবে তা বেছে নিন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
+msgid "Device Icon Size"
+msgstr "ডিভাইস আইকনের আকার"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr "ব্যাটারি স্তর নির্দেশকের উপরে দেখানো ডিভাইস আইকনের আকার ঠিক করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
+msgid "Battery Indicator Color Scheme"
+msgstr "ব্যাটারি নির্দেশকের রঙবিন্যাস"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
+msgid "Choose color scheme for level bar/dots"
+msgstr "স্তর বার/বিন্দুর রঙবিন্যাস বেছে নিন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
+msgid "Circle Widget Settings"
+msgstr "বৃত্ত উইজেট সেটিংস"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
+msgid "Circle Widget Color Scheme"
+msgstr "বৃত্ত উইজেটের রঙবিন্যাস"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
+msgid "Choose color scheme for battery circle widget"
+msgstr "ব্যাটারি বৃত্ত উইজেটের রঙবিন্যাস বেছে নিন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
+msgid "Battery Level Bar"
+msgstr "ব্যাটারি স্তর বার"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
+msgid "Battery Level Dot"
+msgstr "ব্যাটারি স্তর বিন্দু"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
+msgid "Left"
+msgstr "বামে"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
+msgid "Right"
+msgstr "ডানে"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
+msgid "Below"
+msgstr "নিচে"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
+msgid "Symbolic"
+msgstr "প্রতীকী"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
+msgid "Colored"
+msgstr "রঙিন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
+msgid "Customized"
+msgstr "স্বনির্ধারিত"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "BudsLink সঙ্গী"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "BudsLink ইন্টিগ্রেশন সক্রিয় করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"BudsLink অ্যাপের সঙ্গী হিসেবে কাজ করে, যেটি সমর্থিত হেডফোন ও ইয়ারবাডে বাড়তি "
+"সুবিধা দিতে পটভূমিতে চলে"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "Google Fast Pair সার্ভিস নিষ্ক্রিয় করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"কিছু ডিভাইস Google Fast Pair সমর্থন করে কিন্তু ব্যাটারি স্তর জানায় না। এর বদলে "
+"BlueZ-এর ব্যাটারি তথ্য ব্যবহার করতে GFPS শনাক্তকরণ নিষ্ক্রিয় করুন।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "পটভূমির অ্যাপ থেকে লুকান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "GNOME-এর পটভূমির অ্যাপ তালিকা থেকে BudsLink লুকান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "ইনস্টলেশনের অবস্থা"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "BudsLink ইনস্টলেশনের অবস্থা"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "Flathub-এ BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "BudsLink নথিপত্র"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
+msgid "Device"
+msgstr "ডিভাইস"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "ডিভাইস অনুযায়ী কনফিগারেশন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr "দ্রষ্টব্য: সাধারণ সেটিংস ডিভাইস-নির্দিষ্ট সেটিংসের উপর প্রাধান্য পায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:13
+msgid "No Bluetooth device paired!"
+msgstr "কোনো ব্লুটুথ ডিভাইস পেয়ার করা নেই!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "পরীক্ষামূলক"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "ব্যাটারি সার্ভিস (BAS) সেটিংস"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "GATT ব্যাটারি সার্ভিস রিপোর্টিং সক্রিয় করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:23
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr "GATT ব্যাটারি সার্ভিস (BAS) ব্যবহার করে ব্লুটুথ ডিভাইসের ব্যাটারি স্তর দেখান।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "কোনো সামঞ্জস্যপূর্ণ ডিভাইস পেয়ার করা নেই!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:9
+msgid "Bluetooth System Indicator Settings"
+msgstr "ব্লুটুথ সিস্টেম নির্দেশক সেটিংস"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:12
+msgid "Bluetooth Connection Status Indicator"
+msgstr "ব্লুটুথ সংযোগ অবস্থার নির্দেশক"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:13
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr "শর্তসাপেক্ষে লুকান: ব্লুটুথ-সংশ্লিষ্ট অন্য কোনো নির্দেশক না থাকলেই শুধু দেখানো হয়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:27
+msgid "Battery Indicator Settings"
+msgstr "ব্যাটারি নির্দেশক সেটিংস"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:30
+msgid "Choose Indicator mode"
+msgstr "নির্দেশক মোড বেছে নিন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:31
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+"বন্ধ: কোনো ব্যাটারি নির্দেশক নেই।\n"
+"সিস্টেম নির্দেশক: উপরের বারে ব্যাটারি আইকন।\n"
+"প্যানেল বোতাম: মেনুসহ ব্যাটারি আইকন।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:45
+msgid "Panel Button Mode"
+msgstr "প্যানেল বোতাম মোড"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:48
+msgid "Panel button indicator mode."
+msgstr "প্যানেল বোতাম নির্দেশক মোড।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:49
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr "চালু: বেছে নেওয়া একটি ডিভাইস দেখান। বন্ধ: সব ডিভাইস দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:56
+msgid "Indicator Settings"
+msgstr "নির্দেশক সেটিংস"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:59
+msgid "Show Multiple Battery Indicators per Device"
+msgstr "প্রতি ডিভাইসে একাধিক ব্যাটারি নির্দেশক দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:60
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+"একাধিক ব্যাটারিযুক্ত ডিভাইসের ক্ষেত্রে, সক্রিয় থাকলে প্রতিটি ব্যাটারির আলাদা নির্দেশক "
+"দেখায়। নিষ্ক্রিয় থাকলে একটিই নির্দেশক দেখায়, যা ডিভাইসের সবচেয়ে সংকটজনক (সবচেয়ে "
+"কম) ব্যাটারি স্তর বোঝায়।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:67
+msgid "Show Popup on Hover"
+msgstr "পয়েন্টার রাখলে পপআপ দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:70
+msgid "Show Detailed Info on Hover"
+msgstr "পয়েন্টার রাখলে বিস্তারিত তথ্য দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:71
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+"মাউস পয়েন্টার নির্ধারিত সময় ধরে নির্দেশকের উপর রাখলে ব্যাটারির তথ্য ও নিয়ন্ত্রণসহ "
+"একটি পপআপ দেখায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:76
+msgid "Hover Activation Delay"
+msgstr "পয়েন্টার রেখে সক্রিয় করার বিলম্ব"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:77
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+"বিস্তারিত তথ্য দেখানোর আগে মাউস কত সেকেন্ড নির্দেশকের উপর রাখতে হবে তা নির্ধারণ "
+"করুন।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:95
+msgid "Tooltips"
+msgstr "টুলটিপ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:98
+msgid "Enable tooltips"
+msgstr "টুলটিপ সক্রিয় করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:99
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr "লেবেলবিহীন বোতামের উপর পয়েন্টার রাখলে টুলটিপ দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:107
+msgid "Default Behaviour"
+msgstr "ডিফল্ট আচরণ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:108
+msgid "Hide Always"
+msgstr "সবসময় লুকান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:109
+msgid "Hide Conditionally"
+msgstr "শর্তসাপেক্ষে লুকান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:114
+msgid "Off"
+msgstr "বন্ধ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:115
+msgid "System Tray"
+msgstr "সিস্টেম ট্রে"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:116
+msgid "Panel Button"
+msgstr "প্যানেল বোতাম"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:9
+msgid "Note!"
+msgstr "দ্রষ্টব্য!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:17
+msgid "Quick Menu Settings"
+msgstr "কুইক মেনু সেটিংস"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:20
+msgid "Modify Bluetooth device menu"
+msgstr "ব্লুটুথ ডিভাইস মেনু পরিবর্তন করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:21
+msgid "Add battery information and device controls to the menu"
+msgstr "মেনুতে ব্যাটারির তথ্য ও ডিভাইস নিয়ন্ত্রণ যোগ করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:26
+msgid "Enable popup submenu widget mode"
+msgstr "পপআপ সাবমেনু উইজেট মোড সক্রিয় করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:27
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"একটি সাবমেনু যোগ করে, যা ব্যাটারি স্তর ও উপলব্ধ থাকলে অন্যান্য নিয়ন্ত্রণ (ANC) দেখায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:32
+msgid "Show battery icon for Bluetooth devices"
+msgstr "ব্লুটুথ ডিভাইসের ব্যাটারি আইকন দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:33
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr "পপআপ মেনুতে ব্লুটুথ ডিভাইসের ব্যাটারি স্তরের আইকন দেখায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:38
+msgid "Show Bluetooth device battery percentage"
+msgstr "ব্লুটুথ ডিভাইসের ব্যাটারি শতাংশ দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:39
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "ব্লুটুথ ডিভাইসের ব্যাটারি স্তরের শতাংশ লেখা আকারে দেখায়"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:44
+msgid "Display battery level icon before text"
+msgstr "লেখার আগে ব্যাটারি স্তরের আইকন দেখান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:45
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "ব্যাটারি স্তরের আইকন ও শতাংশ লেখার অবস্থান অদলবদল করে"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:52
+msgid "Sort By History"
+msgstr "ইতিহাস অনুযায়ী সাজান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:55
+msgid "Sort devices by connection history"
+msgstr "সংযোগের ইতিহাস অনুযায়ী ডিভাইস সাজান"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:56
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"সংযোগের ইতিহাস অনুযায়ী ডিভাইস সাজাতে সক্রিয় করুন, অথবা সংযোগের অবস্থা ও উপনাম "
+"অনুযায়ী সাজাতে নিষ্ক্রিয় করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:9
+msgid "Enable UPower Devices"
+msgstr "UPower ডিভাইস সক্রিয় করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:12
+msgid "Enable indicator for UPower devices"
+msgstr "UPower ডিভাইসের জন্য নির্দেশক সক্রিয় করুন"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:13
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"কার্নেল বা তৃতীয় পক্ষের ড্রাইভার সমর্থন করলে কিছু UPower ডিভাইস, যেমন 2.4GHz "
+"তারবিহীন মাউস, কীবোর্ড ইত্যাদি, ব্যাটারি স্তর জানাতে পারে। GNOME সিস্টেম ট্রেতে "
+"এদের ব্যাটারির অবস্থা দেখাতে এই বিকল্পটি সক্রিয় করুন।"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:24
+msgid "No compatible device found!"
+msgstr "কোনো সামঞ্জস্যপূর্ণ ডিভাইস পাওয়া যায়নি!"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
+msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
+msgstr "ট্রে আইকন। Jonas Kümmerlin, Marco Trevisan ও আরও অনেক লেখকের তৈরি"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
+msgid "Bluetooth battery levels. By maniacx and contributors"
+msgstr "ব্লুটুথ ব্যাটারি স্তর। maniacx ও অবদানকারীদের তৈরি"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
+msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
+msgstr "বার লুকানো। Thomas Vogt, Mathieu Lutfy ও অবদানকারীদের তৈরি"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
+msgid "The idea of the see-through bar. By Enrico Sorio"
+msgstr "স্বচ্ছ বারের ধারণা। Enrico Sorio-র"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
+msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
+msgstr "এই সেটিংস উইন্ডোর উইজেটগুলো, Tare Dock হয়ে এসেছে। NarkAgni-র তৈরি"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "পরিচিতি"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:79
+msgid "Links"
+msgstr "লিঙ্ক"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:82
+msgid "GitHub Repository"
+msgstr "GitHub রিপোজিটরি"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:89
+msgid "Credits"
+msgstr "কৃতিত্ব"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
+msgid "Tare Topbar joins the work of these projects into one extension"
+msgstr "Tare Topbar এই প্রকল্পগুলোর কাজকে একটি এক্সটেনশনে একত্র করেছে"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:98
+msgid "Disclaimer"
+msgstr "দায়বর্জন"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
+msgid ""
+"Tare Topbar is an independent open-source project. The projects above do not "
+"support it: report problems with Tare Topbar to Tare Topbar."
+msgstr ""
+"Tare Topbar একটি স্বাধীন ওপেন-সোর্স প্রকল্প। উপরের প্রকল্পগুলো এটিকে সহায়তা দেয় না: "
+"Tare Topbar-এর সমস্যা Tare Topbar-কেই জানান।"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
+msgid ""
+"A see-through top bar that hides, with tray icons and Bluetooth battery "
+"levels"
+msgstr "লুকিয়ে যেতে পারে এমন স্বচ্ছ উপরের বার, ট্রে আইকন ও ব্লুটুথ ব্যাটারি স্তরসহ"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
+msgid "Groups"
+msgstr "গ্রুপ"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
+msgid "The bar is clear, with a background behind each group of items"
+msgstr "বারটি স্বচ্ছ থাকে, আর প্রতিটি আইটেম গ্রুপের পেছনে একটি পটভূমি থাকে"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
+msgid "Whole Bar"
+msgstr "পুরো বার"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
+msgid "The bar is tinted from edge to edge"
+msgstr "বারের এক প্রান্ত থেকে অন্য প্রান্ত পর্যন্ত রঙের আভা থাকে"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
+msgid "Look"
+msgstr "চেহারা"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
+msgid "See-Through Top Bar"
+msgstr "স্বচ্ছ উপরের বার"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
+msgid "The wallpaper shows through, behind the items or behind the whole bar"
+msgstr "আইটেমগুলোর পেছনে বা পুরো বারের পেছনে ওয়ালপেপার দেখা যায়"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
+msgid "Background"
+msgstr "পটভূমি"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
+msgid "Behind"
+msgstr "পেছনে"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
+msgid "Match What Is Behind"
+msgstr "পেছনের রঙের সাথে মেলান"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
+msgid ""
+"The background takes the main colour of the window or wallpaper behind it"
+msgstr "পটভূমি তার পেছনের উইন্ডো বা ওয়ালপেপারের প্রধান রঙটি নেয়"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
+msgid "Colour"
+msgstr "রঙ"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
+msgid "Black suits most wallpapers"
+msgstr "বেশিরভাগ ওয়ালপেপারের সাথে কালো মানায়"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "অস্বচ্ছতা"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
+msgid "0% shows only the wallpaper, 100% is a solid colour"
+msgstr "0%-এ শুধু ওয়ালপেপার দেখা যায়, 100%-এ নিরেট রঙ"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
+msgid "Corner Radius"
+msgstr "কোণের ব্যাসার্ধ"
+
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
+msgid "Windows"
+msgstr "উইন্ডোগুলি"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
+msgid "Fill the Bar Under Windows"
+msgstr "উইন্ডোর নিচে বার ভরাট করুন"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
+msgid "When a window reaches the bar, such as a maximized one"
+msgstr "যখন কোনো উইন্ডো বার পর্যন্ত পৌঁছায়, যেমন ম্যাক্সিমাইজ করা উইন্ডো"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
+msgid "Opacity Under Windows"
+msgstr "উইন্ডোর নিচে অস্বচ্ছতা"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
+msgid "Overview"
+msgstr "ওভারভিউ"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
+msgid "Same Look in the Overview"
+msgstr "ওভারভিউতেও একই চেহারা"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
+msgid "Off: the overview shows the bar the way GNOME draws it there"
+msgstr "বন্ধ: GNOME ওভারভিউতে বারটি যেভাবে আঁকে, সেভাবেই দেখায়"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
+msgid "Battery levels in the Bluetooth menu of Quick Settings"
+msgstr "কুইক সেটিংসের ব্লুটুথ মেনুতে ব্যাটারি স্তর"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
+msgid "Battery levels in the bar"
+msgstr "বারে ব্যাটারি স্তর"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
+msgid "Shape, size and colours of the battery icons"
+msgstr "ব্যাটারি আইকনের গড়ন, আকার ও রঙ"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
+msgid "Choose the icon of each paired device, or leave one out"
+msgstr "প্রতিটি পেয়ার করা ডিভাইসের আইকন বেছে নিন, বা কোনোটি বাদ দিন"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
+msgid "Mice, keyboards and controllers that report their battery to the system"
+msgstr "যেসব মাউস, কীবোর্ড ও কন্ট্রোলার সিস্টেমকে তাদের ব্যাটারির তথ্য জানায়"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
+msgid "Devices that report their battery over Bluetooth Low Energy"
+msgstr "যেসব ডিভাইস Bluetooth Low Energy-র মাধ্যমে ব্যাটারির তথ্য জানায়"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
+msgid "Earbuds with a level for each bud and the case"
+msgstr "প্রতিটি বাড ও কেসের আলাদা স্তরসহ ইয়ারবাড"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
+msgid "Bluetooth"
+msgstr "ব্লুটুথ"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
+msgid "Bluetooth Battery Levels"
+msgstr "ব্লুটুথ ব্যাটারি স্তর"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
+msgid "See how much battery your headphones, mouse or keyboard have left"
+msgstr "আপনার হেডফোন, মাউস বা কীবোর্ডে কতটা ব্যাটারি বাকি তা দেখুন"
+
+# Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
+msgid "Devices"
+msgstr "ডিভাইস"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
+msgid "Stays"
+msgstr "থেকে যায়"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
+msgid "Hiding"
+msgstr "লুকানো"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
+msgid "Hide the Top Bar"
+msgstr "উপরের বার লুকান"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
+msgid "The bar slides away and gives its space to your windows"
+msgstr "বারটি সরে যায় এবং তার জায়গাটি আপনার উইন্ডোগুলোকে দেয়"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
+msgid "When the bar steps out of the way"
+msgstr "বার কখন পথ ছেড়ে সরে যাবে"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "কোনো উইন্ডো জায়গাটি নিলেই শুধু প্যানেল লুকান"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
+msgid "Off: the bar is always hidden"
+msgstr "বন্ধ: বারটি সবসময় লুকানো থাকে"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "শুধু সক্রিয় উইন্ডো জায়গাটি নিলে"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
+msgid "Screen Edge"
+msgstr "পর্দার প্রান্ত"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
+msgid "What brings the bar back"
+msgstr "যা বারটিকে ফিরিয়ে আনে"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "মাউস পর্দার প্রান্তের কাছে গেলে প্যানেল দেখান"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "উপরের ক্ষেত্রে, পূর্ণ পর্দায়ও প্যানেল দেখান"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "উপরের ক্ষেত্রে ওভারভিউও দেখান"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
+msgid "Edge Push"
+msgstr "প্রান্তে চাপ"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
+msgid "How hard the pointer has to push against the edge"
+msgstr "পয়েন্টারকে প্রান্তে কতটা জোরে ঠেলতে হবে"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
+msgid "Edge Push Time"
+msgstr "প্রান্তে চাপের সময়"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
+msgid "The push has to happen within this time"
+msgstr "এই সময়ের মধ্যে চাপ দিতে হবে"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "লুকানো অবস্থাতেও হট কর্নার সংবেদনশীল রাখুন"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "ওভারভিউতে প্যানেল দেখান"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "উপরের বার লুকানো থাকলেও গোল কোণ রাখুন"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
+msgid "For themes that draw rounded screen corners under the bar"
+msgstr "যেসব থিম বারের নিচে পর্দার গোল কোণ আঁকে তাদের জন্য"
+
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "অ্যানিমেশন"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
+msgid "Slide at the Screen Edge"
+msgstr "পর্দার প্রান্তে স্লাইড"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
+msgid "Slide for the Overview"
+msgstr "ওভারভিউয়ের জন্য স্লাইড"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "কীবোর্ড শর্টকাট"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
+msgid "Show the Bar"
+msgstr "বার দেখান"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
+msgid "A key combination that brings the bar back"
+msgstr "বার ফিরিয়ে আনার কী সমন্বয়"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
+msgid "Hides Again After"
+msgstr "যতক্ষণ পরে আবার লুকায়"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "শর্টকাটটি আবার চাপলে প্যানেল আবার লুকিয়ে যায়"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
+msgid "Turn It Off"
+msgstr "এটি বন্ধ করুন"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
+msgid "%s is still on"
+msgstr "%s এখনও চালু আছে"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
+msgid ""
+"It does the same job, so this part of Tare Topbar waits until you turn it off"
+msgstr ""
+"এটি একই কাজ করে, তাই আপনি এটি বন্ধ না করা পর্যন্ত Tare Topbar-এর এই অংশটি "
+"অপেক্ষা করবে"
+
+# Machine translation, not reviewed.
+#: src/prefs/ResetButtons.js:45
+msgid "Reset all in this group"
+msgstr "এই গ্রুপের সব রিসেট করুন"
+
+# Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:38
+msgid "Set Shortcut"
+msgstr "শর্টকাট নির্ধারণ করুন"
+
+# Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
+msgid ""
+"Press a key combination, e.g. Super+Alt+T\n"
+"Esc cancels, Backspace clears"
+msgstr ""
+"একটি কী সমন্বয় চাপুন, যেমন Super+Alt+T\n"
+"Esc বাতিল করে, Backspace মুছে ফেলে"
+
+#: src/prefs/ShortcutRow.js:92
+msgid "None"
+msgstr "কিছু না"
+
+# Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
+msgid "Remove shortcut"
+msgstr "শর্টকাট সরান"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:24
+msgid "Center"
+msgstr "মাঝখানে"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
+msgid "Automatic"
+msgstr "স্বয়ংক্রিয়"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
+msgid "Tray"
+msgstr "ট্রে"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
+msgid "Tray Icons"
+msgstr "ট্রে আইকন"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "পটভূমিতে চলতে থাকা অ্যাপগুলো বারে তাদের আইকন দেখায়"
+
+#: src/prefs/TrayPage.js:44
+msgid "Icons"
+msgstr "আইকনসমূহ"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:46
+msgid "Tray Horizontal Alignment"
+msgstr "ট্রের অনুভূমিক সারিবদ্ধতা"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
+msgid "Compact Mode"
+msgstr "কমপ্যাক্ট মোড"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
+msgid "Puts tray indicators closer together"
+msgstr "ট্রে নির্দেশকগুলোকে কাছাকাছি রাখে"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
+msgid "Enable Legacy Tray Icons support"
+msgstr "পুরোনো ধাঁচের ট্রে আইকন সমর্থন সক্রিয় করুন"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
+msgid "Add X11 legacy tray icons to the panel area"
+msgstr "প্যানেল এলাকায় X11-এর পুরোনো ধাঁচের ট্রে আইকন যোগ করুন"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "আইকনের চেহারা"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:54
+msgid "Icon Size"
+msgstr "আইকনের আকার"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:58
+msgid "Desaturation"
+msgstr "রঙ ফিকে করা"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "100% দিলে প্রতিটি আইকন ধূসর হয়ে যায়"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:60
+msgid "Brightness"
+msgstr "উজ্জ্বলতা"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:62
+msgid "Contrast"
+msgstr "কনট্রাস্ট"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
+msgid "Custom Icons"
+msgstr "নিজস্ব আইকন"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "কোনো অ্যাপের ট্রে আইকনের বদলে অন্য আইকন দিন"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "নির্দেশক ID"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "আইকনের নাম"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "মনোযোগ আইকনের নাম"

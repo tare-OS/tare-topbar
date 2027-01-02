@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tare-topbar\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2021-09-27 20:43+0200\n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
 "PO-Revision-Date: 2019-09-16 18:21+0200\n"
 "Last-Translator: Heimen Stoffels <vistausss@outlook.com>\n"
 "Language-Team: Dutch <kde-i18n-doc@kde.org>\n"
@@ -18,765 +18,962 @@ msgstr ""
 "X-Generator: Lokalize 19.11.70\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "Opacity (min: 0, max: 255)"
-msgstr "Doorzichtigheid (min: 0, max: 255)"
-
-msgid "Desaturation (min: 0.0, max: 1.0)"
-msgstr "Verzadiging (min: 0.0, max: 1.0)"
-
-msgid "Brightness (min: -1.0, max: 1.0)"
-msgstr "Helderheid (min: -1.0, max: 1.0)"
-
-msgid "Contrast (min: -1.0, max: 1.0)"
-msgstr "Contrast (min: -1.0, max: 1.0)"
-
-msgid "Icon size (min: 0, max: 96)"
-msgstr "Pictogramgrootte (min: 0, max: 96)"
-
-msgid "Tray horizontal alignment"
-msgstr "Horizontale systeemvakindeling"
-
-msgid "Center"
-msgstr "Gecentreerd"
-
-msgid "Left"
-msgstr "Links"
-
-msgid "Right"
-msgstr "Rechts"
-
-msgid "Indicator ID"
-msgstr ""
-
-msgid "Icon Name"
-msgstr ""
-
-msgid "Attention Icon Name"
-msgstr ""
-
-msgid "Preferences"
-msgstr ""
-
 # Machine translation, not reviewed.
-msgid "Custom Icons"
-msgstr "Aangepaste pictogrammen"
-
-msgid "Saturation"
-msgstr ""
-
-# Machine translation, not reviewed.
-msgid "Brightness"
-msgstr "Helderheid"
-
-# Machine translation, not reviewed.
-msgid "Contrast"
-msgstr "Contrast"
-
-# Machine translation, not reviewed.
-msgid "Opacity"
-msgstr "Dekking"
-
-msgid "Icon size"
-msgstr ""
-
-#, fuzzy
-msgid "Icon size in pixel"
-msgstr "Pictogramgrootte (min: 0, max: 96)"
-
-msgid "Icon spacing"
-msgstr ""
-
-msgid "Icon spacing within the tray"
-msgstr ""
-
-msgid "Position in tray"
-msgstr ""
-
-msgid "Set where the Icon tray should appear in Gnome tray"
-msgstr ""
-
-msgid "Order in tray"
-msgstr ""
-
-msgid "Set where the Icon tray should appear among other trays"
-msgstr ""
-
-msgid "Custom icons"
-msgstr ""
-
-msgid "Replace any icons with custom icons from themes"
-msgstr ""
-
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
 msgid "Bluetooth Battery Meter"
-msgstr ""
+msgstr "Bluetooth-batterijmeter"
 
-#, javascript-format
-msgid "%d Connected"
-msgid_plural "%d Connected"
-msgstr[0] "%d verbonden apparaat"
-msgstr[1] "%d verbonden apparaten"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "Laadt op"
 
-msgid "Expand submenu"
-msgstr ""
-
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
 msgid "Disconnect"
 msgstr "Verbinding verbreken"
 
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
 msgid "Connect"
 msgstr "Verbinden"
 
-#, javascript-format
-msgid "Disconnect %s"
-msgstr "Verbinding verbreken met %s"
-
-#, javascript-format
-msgid "Connect to %s"
-msgstr "Verbinden met %s"
-
-msgid "Pin to panel"
-msgstr ""
-
-msgid "Device settings"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
 msgid "Collapse submenu"
-msgstr ""
-
-msgid "Battery Status:"
-msgstr ""
-
-msgid "Reported"
-msgstr ""
-
-msgid "Not Available"
-msgstr ""
-
-msgid "Reported from Battery Service (BAS)"
-msgstr ""
-
-msgid "Reported from BudsLink app"
-msgstr ""
-
-msgid "Icon"
-msgstr "Icoon"
-
-msgid "Select Icon"
-msgstr "Icoon selecteren"
-
-msgid "Select the icon used for the indicator and quick menu"
-msgstr ""
-"Selecteer het icoon dat wordt gebruikt voor de indicator en het snelle menu"
-
-msgid "Icon can be configured in Battery Service (BAS) Settings"
-msgstr ""
-
-msgid "Go to Battery Service (BAS) Settings to change the icon"
-msgstr ""
-
-msgid "Icon can be configured in the BudsLink app"
-msgstr ""
-
-msgid "Open the BudsLink app to change the icon"
-msgstr ""
+msgstr "Submenu inklappen"
 
 # Machine translation, not reviewed.
-msgid "Quick Menu"
-msgstr "Snelmenu"
-
-msgid "Display Battery Level"
-msgstr ""
-
-msgid "Display battery level in the Bluetooth panel quick menu"
-msgstr ""
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "Submenu uitklappen"
 
 # Machine translation, not reviewed.
-msgid "Indicator"
-msgstr "Indicator"
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
+msgid "Pin to panel"
+msgstr "Aan paneel vastmaken"
 
-msgid "Configure Indicator"
-msgstr ""
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
+msgid "Device settings"
+msgstr "Apparaatinstellingen"
 
-msgid "Choose how the indicator should behave"
-msgstr ""
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Kleur toewijzen voor %d – %d%%"
 
-msgid "Do not show Icon"
-msgstr ""
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Kleur instellen voor het accuniveau van %d – %d%%"
 
-msgid "Show Icon without Battery level"
-msgstr ""
-
-msgid "Show Icon with Battery Level"
-msgstr ""
-
-msgid "Hide Icon"
-msgstr ""
-
-msgid "Show Icon"
-msgstr ""
-
-msgid "Configure device."
-msgstr ""
-
-msgid ""
-"Delete device information: The button is available after unpairing device"
-msgstr ""
-
-msgid "(Removed)"
-msgstr ""
-
-msgid "(Paired)"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:58
 msgid ""
 "Install BudsLink from Flathub to monitor battery levels for multiple devices "
 "and access advanced controls such as noise control, equalizer, and gestures, "
 "when supported by the device"
 msgstr ""
+"Installeer BudsLink via Flathub om het accuniveau van meerdere apparaten te "
+"volgen en geavanceerde functies zoals ruisonderdrukking, equalizer en "
+"gebaren te gebruiken, als het apparaat dit ondersteunt"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:62
 msgid "Currently supported earbuds and headbands are:"
-msgstr ""
+msgstr "Momenteel ondersteunde oordopjes en hoofdtelefoons:"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:65
 msgid "AirPods"
 msgstr "AirPods"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:66
 msgid "Beats"
 msgstr "Beats"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:67
 msgid "Sony"
 msgstr "Sony"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:68
 msgid "Samsung Galaxy Buds"
 msgstr "Samsung Galaxy Buds"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:69
 msgid "Nothing / CMF"
 msgstr "Nothing / CMF"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:70
 msgid "Bose"
 msgstr "Bose"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:71
 msgid "Sennheiser"
 msgstr "Sennheiser"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:72
 msgid "Redmi / Xiaomi"
 msgstr "Redmi / Xiaomi"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:78
 msgid "Installed"
-msgstr ""
+msgstr "Geïnstalleerd"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:80
 msgid "Update Extension"
-msgstr ""
+msgstr "Uitbreiding bijwerken"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:82
 msgid "Update BudsLink"
-msgstr ""
+msgstr "BudsLink bijwerken"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:84
 msgid "Not Installed"
-msgstr ""
+msgstr "Niet geïnstalleerd"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:88
 msgid "Refresh"
-msgstr ""
+msgstr "Vernieuwen"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
+msgid "Battery Status:"
+msgstr "Accustatus:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Reported"
+msgstr "Gemeld"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Not Available"
+msgstr "Niet beschikbaar"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:55
+msgid "Reported from Battery Service (BAS)"
+msgstr "Gemeld door de batterijdienst (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:57
+msgid "Reported from BudsLink app"
+msgstr "Gemeld door de app BudsLink"
+
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
+msgid "Icon"
+msgstr "Icoon"
+
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
+msgid "Select Icon"
+msgstr "Icoon selecteren"
+
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
+msgid "Select the icon used for the indicator and quick menu"
+msgstr ""
+"Selecteer het icoon dat wordt gebruikt voor de indicator en het snelle menu"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:76
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr ""
+"Het pictogram kan worden ingesteld in de instellingen van de batterijdienst "
+"(BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:77
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+"Ga naar de instellingen van de batterijdienst (BAS) om het pictogram te "
+"wijzigen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:79
+msgid "Icon can be configured in the BudsLink app"
+msgstr "Het pictogram kan worden ingesteld in de app BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:80
+msgid "Open the BudsLink app to change the icon"
+msgstr "Open de app BudsLink om het pictogram te wijzigen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
+msgid "Quick Menu"
+msgstr "Snelmenu"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:145
+msgid "Display Battery Level"
+msgstr "Accuniveau tonen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:146
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "Accuniveau tonen in het Bluetooth-snelmenu van het paneel"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
+msgid "Indicator"
+msgstr "Indicator"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
+msgid "Configure Indicator"
+msgstr "Indicator instellen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
+msgid "Choose how the indicator should behave"
+msgstr "Kies hoe de indicator zich moet gedragen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:175
+msgid "Do not show Icon"
+msgstr "Pictogram niet tonen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:176
+msgid "Show Icon without Battery level"
+msgstr "Pictogram zonder accuniveau tonen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:177
+msgid "Show Icon with Battery Level"
+msgstr "Pictogram met accuniveau tonen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
+msgid "Hide Icon"
+msgstr "Pictogram verbergen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
+msgid "Show Icon"
+msgstr "Pictogram tonen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
+msgid "Configure device."
+msgstr "Apparaat instellen."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:243
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+"Apparaatgegevens wissen: de knop is beschikbaar nadat het apparaat is "
+"ontkoppeld"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:275
+msgid "(Removed)"
+msgstr "(Verwijderd)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:276
+msgid "(Paired)"
+msgstr "(Gekoppeld)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Enkele indicator, paneelknop, snelmenu, albumhoes"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Meerdere indicatoren, ronde batterijwidgets"
+
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "Icoon "
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "Pictogram accu 1"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "Pictogram accu 2"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "Pictogram accu 3"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "Accudienst (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:188
 #, javascript-format
-msgid "Assign color for %d – %d%%"
-msgstr ""
+msgid "The button is available after disabling %s mode"
+msgstr "De knop is beschikbaar nadat de %s-modus is uitgeschakeld"
 
-#, javascript-format
-msgid "Set color for the battery level range of %d – %d%%"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/quickSettings.js:78
 #, javascript-format
 msgid ""
 "Certain Bluetooth devices do not report battery level until Bluez's "
 "experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
 "for details."
 msgstr ""
+"Sommige Bluetooth-apparaten melden het accuniveau pas als de experimentele "
+"functies van BlueZ op het systeem zijn ingeschakeld. Zie <a "
+"href=\"%s\">Readme</a> voor meer informatie."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:101
 msgid "Alias"
-msgstr ""
+msgstr "Alias"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:105
 msgid "Device Alias"
-msgstr ""
+msgstr "Apparaatalias"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:199
 msgid ""
 "Delete device information: The button is available after upower device are "
 "removed"
 msgstr ""
+"Apparaatgegevens wissen: de knop is beschikbaar nadat het UPower-apparaat is "
+"verwijderd"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:232
 msgid "(Offline)"
-msgstr ""
+msgstr "(Offline)"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:233
 msgid "(Online)"
-msgstr ""
-
-msgid "GNU General Public License, version 3 or later"
-msgstr "GNU General Public License, versie 3 of later"
-
-#, javascript-format
-msgid "© %s %s"
-msgstr "© %s %s"
-
-#, javascript-format
-msgid ""
-"This application comes with absolutely no warranty. See the <a "
-"href=\"%s\">%s</a> for details."
-msgstr ""
-"Deze toepassing wordt geleverd zonder enige vorm van garantie. Zie de <a "
-"href=\"%s\">%s</a> voor details."
-
-msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
-msgstr ""
-
-msgid "Multiple Indicators, Circular Battery Widgets"
-msgstr ""
-
-msgid "Icon "
-msgstr "Icoon "
-
-msgid "Battery 1 Icon"
-msgstr ""
-
-msgid "Battery 2 Icon"
-msgstr ""
-
-msgid "Battery 3 Icon"
-msgstr ""
+msgstr "(Online)"
 
 # Machine translation, not reviewed.
-msgid "Battery Service (BAS)"
-msgstr "Accudienst (BAS)"
-
-#, javascript-format
-msgid "The button is available after disabling %s mode"
-msgstr ""
-
-msgid "UPower"
-msgstr "UPower"
-
-msgid "Enable UPower Devices"
-msgstr ""
-
-msgid "Enable indicator for UPower devices"
-msgstr ""
-
-msgid ""
-"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
-"report battery levels if supported by the kernel or third-party drivers. "
-"Enable this option to display their battery status in the GNOME system tray."
-msgstr ""
-
-msgid "Configuration by Device"
-msgstr ""
-
-msgid "Note: General settings override device-specific settings"
-msgstr ""
-
-msgid "No compatible device found!"
-msgstr ""
-
-# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
 msgid "Battery Widget Settings"
 msgstr "Instellingen van de accuwidget"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
 msgid "Indicator Widget Settings"
-msgstr ""
+msgstr "Instellingen van de indicatorwidget"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
 msgid ""
 "Indicator Battery Widget Settings available only for System Tray mode or "
 "Panel Button mode with multiple indicators"
 msgstr ""
+"Instellingen voor de batterijwidget van de indicator zijn alleen beschikbaar "
+"in de systeemvakmodus of de paneelknopmodus met meerdere indicatoren"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
 msgid "Show icon only (Hide Bar/Dots)"
-msgstr ""
+msgstr "Alleen pictogram tonen (balk/stippen verbergen)"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
 msgid ""
 "Hides the battery level indicator on the icon. Pair with text percentage for "
 "battery information"
 msgstr ""
+"Verbergt de accuniveau-indicator op het pictogram. Combineer met het "
+"percentage als tekst om de accu-informatie te zien"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
 msgid "Display battery percentage as text"
-msgstr ""
+msgstr "Accupercentage als tekst tonen"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
 msgid "Displays battery percentage beside the Bluetooth device icon"
 msgstr ""
+"Toont het accupercentage naast het pictogram van het Bluetooth-apparaat"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
 msgid "Battery Level Indicator Type"
-msgstr ""
+msgstr "Soort accuniveau-indicator"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
 msgid "Dots offer better visibility"
-msgstr ""
+msgstr "Stippen zijn beter zichtbaar"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
 msgid "Battery Bar Position"
-msgstr ""
+msgstr "Positie van de batterijbalk"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
 msgid "Choose where to display the battery bar relative to the device icon"
-msgstr ""
+msgstr "Kies waar de batterijbalk staat ten opzichte van het apparaatpictogram"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
 msgid "Device Icon Size"
-msgstr ""
+msgstr "Grootte van apparaatpictogram"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
 msgid ""
 "Adjust the size of the device icon displayed above the battery level "
 "indicator"
 msgstr ""
-
-msgid "Battery Indicator Color Scheme"
-msgstr ""
-
-msgid "Choose color scheme for level bar/dots"
-msgstr ""
-
-msgid "Circle Widget Settings"
-msgstr ""
-
-msgid "Circle Widget Color Scheme"
-msgstr ""
-
-msgid "Choose color scheme for battery circle widget"
-msgstr ""
-
-msgid "Battery Level Bar"
-msgstr ""
-
-msgid "Battery Level Dot"
-msgstr ""
-
-msgid "Below"
-msgstr ""
-
-msgid "Symbolic"
-msgstr ""
-
-msgid "Colored"
-msgstr ""
-
-msgid "Customized"
-msgstr ""
+"De grootte aanpassen van het apparaatpictogram boven de accuniveau-indicator"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
+msgid "Battery Indicator Color Scheme"
+msgstr "Kleurenschema van de batterij-indicator"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
+msgid "Choose color scheme for level bar/dots"
+msgstr "Kies het kleurenschema voor de niveaubalk/stippen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
+msgid "Circle Widget Settings"
+msgstr "Instellingen van de cirkelwidget"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
+msgid "Circle Widget Color Scheme"
+msgstr "Kleurenschema van de cirkelwidget"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
+msgid "Choose color scheme for battery circle widget"
+msgstr "Kies het kleurenschema voor de ronde batterijwidget"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
+msgid "Battery Level Bar"
+msgstr "Accuniveaubalk"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
+msgid "Battery Level Dot"
+msgstr "Accuniveaustippen"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
+msgid "Left"
+msgstr "Links"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
+msgid "Right"
+msgstr "Rechts"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
+msgid "Below"
+msgstr "Eronder"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
+msgid "Symbolic"
+msgstr "Symbolisch"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
+msgid "Colored"
+msgstr "Gekleurd"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
+msgid "Customized"
+msgstr "Aangepast"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "BudsLink-integratie inschakelen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"Werkt samen met de app BudsLink, die op de achtergrond draait en extra "
+"functies biedt voor ondersteunde hoofdtelefoons en oordopjes"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "Google Fast Pair-diensten uitschakelen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"Sommige apparaten ondersteunen Google Fast Pair, maar melden geen "
+"accuniveau. Schakel GFPS-detectie uit om in plaats daarvan de accumelding "
+"van BlueZ te gebruiken."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "Verbergen bij achtergrond-apps"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "BudsLink verbergen in de GNOME-lijst met achtergrond-apps"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "Installatiestatus"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "Installatiestatus van BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "BudsLink op Flathub"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "Documentatie van BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
 msgid "Device"
 msgstr "Apparaat"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "Instellingen per apparaat"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr ""
+"Let op: algemene instellingen gaan boven apparaatspecifieke instellingen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:13
 msgid "No Bluetooth device paired!"
-msgstr ""
+msgstr "Geen Bluetooth-apparaat gekoppeld!"
 
-msgid "About"
-msgstr "Over"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "Experimenteel"
 
-msgid "Read me"
-msgstr "Lees mij"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "Instellingen van de batterijdienst (BAS)"
 
-msgid "Report an Issue"
-msgstr "Probleem melden"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "Rapportage via de GATT-batterijdienst inschakelen"
 
-msgid "Translations"
-msgstr "Vertalingen"
-
-msgid "View sources on Github"
-msgstr "Bekijk de broncode"
-
-msgid "Legal"
-msgstr "Juridisch"
-
-msgid "Weblate"
-msgstr "Weblate"
-
-msgid "Online Tutorials"
-msgstr "Online-documentatie"
-
-msgid "Note!"
-msgstr ""
-
-msgid "Quick Menu Settings"
-msgstr ""
-
-msgid "Modify Bluetooth device menu"
-msgstr ""
-
-msgid "Add battery information and device controls to the menu"
-msgstr ""
-
-msgid "Enable popup submenu widget mode"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:23
 msgid ""
-"Adds a submenu that displays battery levels and other controls (ANC) if "
-"available"
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
 msgstr ""
+"Accuniveaus van Bluetooth-apparaten tonen via de GATT-batterijdienst (BAS)."
 
-msgid "Show battery icon for Bluetooth devices"
-msgstr ""
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "Geen compatibel apparaat gekoppeld!"
 
-msgid "Displays an icon in the popup menu for Bluetooth device battery level"
-msgstr ""
-
-msgid "Show Bluetooth device battery percentage"
-msgstr ""
-
-msgid "Displays Bluetooth device battery level percentage in text"
-msgstr ""
-
-msgid "Display battery level icon before text"
-msgstr ""
-
-msgid "Swaps position of battery level icon and percentage text"
-msgstr ""
-
-msgid "Sort By History"
-msgstr ""
-
-msgid "Sort devices by connection history"
-msgstr ""
-
-msgid ""
-"Enable to sort devices by connection history, or disable to sort by "
-"connection status and alias"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:9
 msgid "Bluetooth System Indicator Settings"
-msgstr ""
+msgstr "Instellingen van de Bluetooth-systeemindicator"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:12
 msgid "Bluetooth Connection Status Indicator"
-msgstr ""
+msgstr "Indicator voor Bluetooth-verbinding"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:13
 msgid ""
 "Hide conditionally: Displayed only when no other bluetooth related "
 "indicators are present"
 msgstr ""
+"Voorwaardelijk verbergen: alleen getoond als er geen andere Bluetooth-"
+"indicatoren zijn"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:27
 msgid "Battery Indicator Settings"
-msgstr ""
+msgstr "Instellingen van de batterij-indicator"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:30
 msgid "Choose Indicator mode"
-msgstr ""
+msgstr "Kies de indicatormodus"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:31
 msgid ""
 "Off: No battery indicator.\n"
 "System Indicator: Battery icon in top bar.\n"
 "Panel Button: Battery icon with menu."
 msgstr ""
+"Uit: geen batterij-indicator.\n"
+"Systeemindicator: batterijpictogram in de bovenbalk.\n"
+"Paneelknop: batterijpictogram met menu."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:45
 msgid "Panel Button Mode"
-msgstr ""
+msgstr "Paneelknopmodus"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:48
 msgid "Panel button indicator mode."
-msgstr ""
+msgstr "Indicatormodus van de paneelknop."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:49
 msgid "On: Show one selected device. Off: Show all devices"
-msgstr ""
+msgstr "Aan: één gekozen apparaat tonen. Uit: alle apparaten tonen"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:56
 msgid "Indicator Settings"
-msgstr ""
+msgstr "Indicatorinstellingen"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:59
 msgid "Show Multiple Battery Indicators per Device"
-msgstr ""
+msgstr "Meerdere batterij-indicatoren per apparaat tonen"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:60
 msgid ""
 "For devices with multiple batteries, when enabled, shows a separate "
 "indicator for each battery. When disabled, shows a single indicator "
 "representing the most critical (lowest) battery level of the device."
 msgstr ""
+"Bij apparaten met meerdere accu's: indien ingeschakeld wordt voor elke accu "
+"een aparte indicator getoond. Indien uitgeschakeld geeft één indicator het "
+"kritiekste (laagste) accuniveau van het apparaat weer."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:67
 msgid "Show Popup on Hover"
-msgstr ""
+msgstr "Pop-up tonen bij aanwijzen"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:70
 msgid "Show Detailed Info on Hover"
-msgstr ""
+msgstr "Gedetailleerde informatie tonen bij aanwijzen"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:71
 msgid ""
 "Displays a popup with battery info and controls when the mouse pointer "
 "hovers over the indicator for a custom delay"
 msgstr ""
+"Toont een pop-up met accu-informatie en bediening wanneer de muisaanwijzer "
+"een ingestelde tijd boven de indicator blijft"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:76
 msgid "Hover Activation Delay"
-msgstr ""
+msgstr "Vertraging bij aanwijzen"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:77
 msgid ""
 "Specify the number of seconds the mouse must hover over the indicator before "
 "detailed information is displayed."
 msgstr ""
+"Geef op hoeveel seconden de muis boven de indicator moet blijven voordat de "
+"gedetailleerde informatie verschijnt."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:95
 msgid "Tooltips"
-msgstr ""
+msgstr "Tooltips"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:98
 msgid "Enable tooltips"
-msgstr ""
+msgstr "Tooltips inschakelen"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:99
 msgid "Show tooltips when hovering over unlabeled buttons"
-msgstr ""
+msgstr "Tooltips tonen bij het aanwijzen van knoppen zonder label"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:107
 msgid "Default Behaviour"
-msgstr ""
+msgstr "Standaardgedrag"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:108
 msgid "Hide Always"
-msgstr ""
+msgstr "Altijd verbergen"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:109
 msgid "Hide Conditionally"
-msgstr ""
+msgstr "Voorwaardelijk verbergen"
 
+#: src/bluetooth/ui/indicator.ui:114
 msgid "Off"
 msgstr "Uit"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:115
 msgid "System Tray"
-msgstr ""
+msgstr "Systeemvak"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:116
 msgid "Panel Button"
-msgstr ""
+msgstr "Paneelknop"
 
 # Machine translation, not reviewed.
-msgid "BudsLink Companion"
-msgstr "BudsLink Companion"
-
-msgid "Enable BudsLink integration"
-msgstr ""
-
-msgid ""
-"Acts as a Companion with the BudsLink app, which runs in the background to "
-"provide additional features for supported headphones and earbuds"
-msgstr ""
-
-msgid "Hide from Background Apps"
-msgstr ""
-
-msgid "Hide BudsLink from the GNOME Background Apps list"
-msgstr ""
-
-msgid "Installation Status"
-msgstr ""
-
-msgid "BudsLink Installation Status"
-msgstr ""
-
-msgid "BudsLink on Flathub"
-msgstr ""
-
-msgid "BudsLink Documentation"
-msgstr ""
-
-msgid "Experimental"
-msgstr ""
-
-msgid "Battery Service (BAS) Settings"
-msgstr ""
-
-msgid "Enable GATT Battery Service Reporting"
-msgstr ""
-
-msgid ""
-"Display battery levels for Bluetooth devices using the GATT Battery Service "
-"(BAS)."
-msgstr ""
-
-msgid "No compatible device paired!"
-msgstr ""
-
-msgid "Sensitivity"
-msgstr "Gevoeligheid"
-
-msgid "Show panel when mouse approaches edge of the screen"
-msgstr "Bovenbalk tonen als de muisaanwijzer de rand van het scherm raakt"
-
-msgid "In the above case, also show panel when fullscreen"
-msgstr "Bovenstaande optie ook hanteren in beeldvullende modus"
-
-msgid "Show panel in overview"
-msgstr "Bovenbalk tonen op overzicht"
-
-msgid "Keep hot corner sensitive, even in hidden state"
-msgstr "Snelhoek-gevoeligheid behouden, ook indien verborgen"
-
-msgid "In the above case show overview, too"
-msgstr "Bovenstaande optie ook gebruiken om overzicht te tonen"
-
-msgid "Keep round corners when top bar is hidden"
-msgstr "Ronde hoeken behouden, ook indien verborgen"
-
-msgid "Pressure barrier's threshold:"
-msgstr "Gevoeligheid van rand:"
-
-msgid "Pressure barrier's timeout:"
-msgstr "Gevoeligheid van rand (time-out):"
-
-msgid "Animation"
-msgstr "Animatie"
-
-msgid "Slide animation time when entering/leaving overview:"
-msgstr "Duur van verschuifanimatie bij openen/sluiten van overzicht:"
-
-msgid "Slide animation time when mouse approaches edge of the screen:"
-msgstr "Duur van verschuifanimatie bij aanraken van schermrand:"
-
-msgid "Keyboard shortcuts"
-msgstr "Sneltoetsen"
-
-msgid ""
-"Key that triggers the bar to be shown (press backspace to deactivate the "
-"shortcut):"
-msgstr ""
-"De toets waarmee de balk kan worden getoond (druk op backspace om uit te "
-"schakelen):"
-
-msgid ""
-"Delay before the bar rehides after key press (a value of 0 disables the "
-"rehiding):"
-msgstr ""
-"Wachttijd alvorens de balk wordt verborgen na gebruik van de sneltoets (0 = "
-"uitschakelen):"
-
-msgid "Pressing the shortcut again rehides the panel"
-msgstr "Sneltoets opnieuw indrukken om bovenbalk te verbergen"
-
-msgid "Intellihide"
-msgstr "Intelligent verbergen"
-
-msgid "Only hide panel when a window takes the space"
-msgstr "Bovenbalk alleen verbergen als een venster de ruimte opeist"
-
-msgid "Only when the active window takes the space"
-msgstr "Bovenbalk alleen verbergen als het huidige venster de ruimte opeist"
+#: src/bluetooth/ui/quickSettings.ui:9
+msgid "Note!"
+msgstr "Let op!"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:17
+msgid "Quick Menu Settings"
+msgstr "Instellingen van het snelmenu"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:20
+msgid "Modify Bluetooth device menu"
+msgstr "Menu van Bluetooth-apparaten aanpassen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:21
+msgid "Add battery information and device controls to the menu"
+msgstr "Accu-informatie en apparaatbediening aan het menu toevoegen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:26
+msgid "Enable popup submenu widget mode"
+msgstr "Widgetmodus met pop-upsubmenu inschakelen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:27
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"Voegt een submenu toe met accuniveaus en andere bedieningen (ANC), indien "
+"beschikbaar"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:32
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Accupictogram voor Bluetooth-apparaten tonen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:33
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+"Toont in het pop-upmenu een pictogram voor het accuniveau van het Bluetooth-"
+"apparaat"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:38
+msgid "Show Bluetooth device battery percentage"
+msgstr "Accupercentage van Bluetooth-apparaten tonen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:39
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr ""
+"Toont het accuniveau van het Bluetooth-apparaat als percentage in tekst"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:44
+msgid "Display battery level icon before text"
+msgstr "Pictogram van accuniveau vóór de tekst tonen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:45
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Wisselt de positie van het accupictogram en het percentage"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:52
+msgid "Sort By History"
+msgstr "Op geschiedenis sorteren"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:55
+msgid "Sort devices by connection history"
+msgstr "Apparaten sorteren op verbindingsgeschiedenis"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:56
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"Schakel in om apparaten op verbindingsgeschiedenis te sorteren, of uit om op "
+"verbindingsstatus en alias te sorteren"
+
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:9
+msgid "Enable UPower Devices"
+msgstr "UPower-apparaten inschakelen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:12
+msgid "Enable indicator for UPower devices"
+msgstr "Indicator voor UPower-apparaten inschakelen"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:13
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"Sommige UPower-apparaten, zoals een draadloze 2,4GHz-muis of -toetsenbord, "
+"kunnen het accuniveau melden als de kernel of stuurprogramma's van derden "
+"dit ondersteunen. Schakel deze optie in om hun accustatus in het systeemvak "
+"van GNOME te tonen."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:24
+msgid "No compatible device found!"
+msgstr "Geen compatibel apparaat gevonden!"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
 msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
 msgstr ""
 "Systeemvakpictogrammen. Door Jonas Kümmerlin, Marco Trevisan en vele andere "
 "auteurs"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
 msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Bluetooth-accuniveaus. Door maniacx en bijdragers"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
 msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
 msgstr "Verbergen van de balk. Door Thomas Vogt, Mathieu Lutfy en bijdragers"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
 msgid "The idea of the see-through bar. By Enrico Sorio"
 msgstr "Het idee van de doorzichtige balk. Door Enrico Sorio"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
 msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
 msgstr ""
 "De onderdelen van dit instellingenvenster, via Tare Dock. Door NarkAgni"
 
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "Over"
+
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:79
 msgid "Links"
 msgstr "Links"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:82
 msgid "GitHub Repository"
 msgstr "GitHub-repository"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:89
 msgid "Credits"
 msgstr "Dankbetuigingen"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
 msgid "Tare Topbar joins the work of these projects into one extension"
 msgstr "Tare Topbar voegt het werk van deze projecten samen in één uitbreiding"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:98
 msgid "Disclaimer"
 msgstr "Disclaimer"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
 msgid ""
 "Tare Topbar is an independent open-source project. The projects above do not "
 "support it: report problems with Tare Topbar to Tare Topbar."
@@ -786,6 +983,7 @@ msgstr ""
 "bij Tare Topbar."
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
 msgid ""
 "A see-through top bar that hides, with tray icons and Bluetooth battery "
 "levels"
@@ -794,47 +992,58 @@ msgstr ""
 "Bluetooth-accuniveaus"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "Groups"
 msgstr "Groepen"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "The bar is clear, with a background behind each group of items"
 msgstr "De balk is doorzichtig, met een achtergrond achter elke groep items"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "Whole Bar"
 msgstr "Hele balk"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "The bar is tinted from edge to edge"
 msgstr "De balk is van rand tot rand getint"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
 msgid "Look"
 msgstr "Uiterlijk"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
 msgid "See-Through Top Bar"
 msgstr "Doorzichtige bovenbalk"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
 msgid "The wallpaper shows through, behind the items or behind the whole bar"
 msgstr ""
 "De bureaubladachtergrond schijnt door, achter de items of achter de hele balk"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
 msgid "Background"
 msgstr "Achtergrond"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
 msgid "Behind"
 msgstr "Achter"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
 msgid "Match What Is Behind"
 msgstr "Aanpassen aan wat erachter zit"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
 msgid ""
 "The background takes the main colour of the window or wallpaper behind it"
 msgstr ""
@@ -842,175 +1051,268 @@ msgstr ""
 "bureaubladachtergrond erachter"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
 msgid "Colour"
 msgstr "Kleur"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
 msgid "Black suits most wallpapers"
 msgstr "Zwart past bij de meeste bureaubladachtergronden"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "Dekking"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
 msgid "0% shows only the wallpaper, 100% is a solid colour"
 msgstr "0% toont alleen de bureaubladachtergrond, 100% is een effen kleur"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
 msgid "Corner Radius"
 msgstr "Hoekstraal"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
 msgid "Windows"
 msgstr "Vensters"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
 msgid "Fill the Bar Under Windows"
 msgstr "Balk vullen bij vensters"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
 msgid "When a window reaches the bar, such as a maximized one"
 msgstr "Wanneer een venster de balk raakt, zoals een gemaximaliseerd venster"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
 msgid "Opacity Under Windows"
 msgstr "Dekking bij vensters"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
 msgid "Overview"
 msgstr "Overzicht"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
 msgid "Same Look in the Overview"
 msgstr "Zelfde uiterlijk in het overzicht"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
 msgid "Off: the overview shows the bar the way GNOME draws it there"
 msgstr "Uit: het overzicht toont de balk zoals GNOME die daar tekent"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
 msgid "Battery levels in the Bluetooth menu of Quick Settings"
 msgstr "Accuniveaus in het Bluetooth-menu van de snelle instellingen"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
 msgid "Battery levels in the bar"
 msgstr "Accuniveaus in de balk"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
 msgid "Shape, size and colours of the battery icons"
 msgstr "Vorm, grootte en kleuren van de accupictogrammen"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
 msgid "Choose the icon of each paired device, or leave one out"
 msgstr "Kies het pictogram van elk gekoppeld apparaat, of laat er een weg"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
 msgid "Mice, keyboards and controllers that report their battery to the system"
 msgstr ""
 "Muizen, toetsenborden en controllers die hun accu aan het systeem melden"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
 msgid "Devices that report their battery over Bluetooth Low Energy"
 msgstr "Apparaten die hun accu melden via Bluetooth Low Energy"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
 msgid "Earbuds with a level for each bud and the case"
 msgstr "Oordopjes met een niveau voor elk oordopje en het doosje"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
 msgid "Bluetooth Battery Levels"
 msgstr "Bluetooth-accuniveaus"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
 msgid "See how much battery your headphones, mouse or keyboard have left"
 msgstr "Bekijk hoeveel accu je koptelefoon, muis of toetsenbord nog heeft"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
 msgid "Devices"
 msgstr "Apparaten"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
 msgid "Stays"
 msgstr "Blijft staan"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
 msgid "Hiding"
 msgstr "Verbergen"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
 msgid "Hide the Top Bar"
 msgstr "Bovenbalk verbergen"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
 msgid "The bar slides away and gives its space to your windows"
 msgstr "De balk schuift weg en geeft zijn ruimte aan je vensters"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
 msgid "When the bar steps out of the way"
 msgstr "Wanneer de balk plaatsmaakt"
 
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "Bovenbalk alleen verbergen als een venster de ruimte opeist"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
 msgid "Off: the bar is always hidden"
 msgstr "Uit: de balk is altijd verborgen"
 
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "Bovenbalk alleen verbergen als het huidige venster de ruimte opeist"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "Screen Edge"
 msgstr "Schermrand"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "What brings the bar back"
 msgstr "Wat de balk terughaalt"
 
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Bovenbalk tonen als de muisaanwijzer de rand van het scherm raakt"
+
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "Bovenstaande optie ook hanteren in beeldvullende modus"
+
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "Bovenstaande optie ook gebruiken om overzicht te tonen"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
 msgid "Edge Push"
 msgstr "Druk tegen de rand"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
 msgid "How hard the pointer has to push against the edge"
 msgstr "Hoe hard de aanwijzer tegen de rand moet duwen"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
 msgid "Edge Push Time"
 msgstr "Tijd voor de druk"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
 msgid "The push has to happen within this time"
 msgstr "De druk moet binnen deze tijd plaatsvinden"
 
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Snelhoek-gevoeligheid behouden, ook indien verborgen"
+
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "Bovenbalk tonen op overzicht"
+
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "Ronde hoeken behouden, ook indien verborgen"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
 msgid "For themes that draw rounded screen corners under the bar"
 msgstr "Voor thema's die afgeronde schermhoeken onder de balk tekenen"
 
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "Animatie"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
 msgid "Slide at the Screen Edge"
 msgstr "Schuiven aan de schermrand"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
 msgid "Slide for the Overview"
 msgstr "Schuiven voor het overzicht"
 
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "Sneltoetsen"
+
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "Show the Bar"
 msgstr "Balk tonen"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "A key combination that brings the bar back"
 msgstr "Een toetscombinatie die de balk terughaalt"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
 msgid "Hides Again After"
 msgstr "Verbergt zich weer na"
 
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Sneltoets opnieuw indrukken om bovenbalk te verbergen"
+
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
 msgid "Turn It Off"
 msgstr "Uitschakelen"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
 msgid "%s is still on"
 msgstr "%s staat nog aan"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
 msgid ""
 "It does the same job, so this part of Tare Topbar waits until you turn it off"
 msgstr ""
@@ -1018,14 +1320,17 @@ msgstr ""
 "uitschakelt"
 
 # Machine translation, not reviewed.
+#: src/prefs/ResetButtons.js:45
 msgid "Reset all in this group"
 msgstr "Alles in deze groep herstellen"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:38
 msgid "Set Shortcut"
 msgstr "Sneltoets instellen"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
 msgid ""
 "Press a key combination, e.g. Super+Alt+T\n"
 "Esc cancels, Backspace clears"
@@ -1034,77 +1339,125 @@ msgstr ""
 "Esc annuleert, Backspace wist"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:92
 msgid "None"
 msgstr "Geen"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
 msgid "Remove shortcut"
 msgstr "Sneltoets verwijderen"
 
+#: src/prefs/TrayPage.js:24
+msgid "Center"
+msgstr "Gecentreerd"
+
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
 msgid "Automatic"
 msgstr "Automatisch"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
 msgid "Tray"
 msgstr "Tray"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
 msgid "Tray Icons"
 msgstr "Systeemvakpictogrammen"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
 msgid "Apps that keep running in the background show their icon in the bar"
 msgstr ""
 "Apps die op de achtergrond blijven draaien, tonen hun pictogram in de balk"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:44
 msgid "Icons"
 msgstr "Pictogrammen"
 
 # Machine translation, not reviewed.
-msgid "Icon Look"
-msgstr "Uiterlijk van pictogrammen"
-
-# Machine translation, not reviewed.
-msgid "100% makes every icon grey"
-msgstr "100% maakt elk pictogram grijs"
-
-# Machine translation, not reviewed.
-msgid "Give the tray icon of an app another icon"
-msgstr "Geef het systeemvakpictogram van een app een ander pictogram"
-
-# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:46
 msgid "Tray Horizontal Alignment"
 msgstr "Horizontale uitlijning van het systeemvak"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Compact Mode"
 msgstr "Compacte modus"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Puts tray indicators closer together"
 msgstr "Plaatst systeemvakpictogrammen dichter bij elkaar"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Enable Legacy Tray Icons support"
 msgstr "Ondersteuning voor oude systeemvakpictogrammen inschakelen"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Add X11 legacy tray icons to the panel area"
 msgstr "Voegt oude X11-systeemvakpictogrammen toe aan de balk"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "Uiterlijk van pictogrammen"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:54
 msgid "Icon Size"
 msgstr "Pictogramgrootte"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:58
 msgid "Desaturation"
 msgstr "Ontkleuring"
 
 # Machine translation, not reviewed.
-msgid "Charging"
-msgstr "Laadt op"
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "100% maakt elk pictogram grijs"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:60
+msgid "Brightness"
+msgstr "Helderheid"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:62
+msgid "Contrast"
+msgstr "Contrast"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
+msgid "Custom Icons"
+msgstr "Aangepaste pictogrammen"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "Geef het systeemvakpictogram van een app een ander pictogram"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "Indicator-ID"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "Pictogramnaam"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "Naam van het aandachtspictogram"
 
 #~ msgid "Spacing between icons (min: 0, max: 20)"
 #~ msgstr "Afstand tussen pictogrammen (min: 0, max: 20)"

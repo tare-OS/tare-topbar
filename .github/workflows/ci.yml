@@ -1,0 +1,51 @@
+# Runs make pack (the checks, the tests and the zip) and ESLint. The main ruleset requires the check
+# called "check", which is the first job, so keep its id and give it no name.
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the build tools
+        run: .github/scripts/install-build-tools.sh
+      # A release PR is built the way the release workflow builds it, so a broken stamp shows before the merge.
+      - name: Stamp the version of a release branch
+        if: startsWith(github.head_ref, 'dev/v')
+        env:
+          RELEASE_BRANCH: ${{ github.head_ref }}
+        run: .github/scripts/stamp-version.sh "${RELEASE_BRANCH#dev/}"
+      - name: Run the checks and the tests and pack the extension
+        run: make pack
+
+  eslint:
+    name: ESLint
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: lts/*
+      - name: Install ESLint
+        run: npm ci
+      - name: Lint
+        run: npx eslint .

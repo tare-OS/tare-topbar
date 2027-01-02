@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tare-topbar\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-07 02:36+0100\n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
 "PO-Revision-Date: 2025-04-24 23:17+0300\n"
 "Last-Translator: Iliya Iliev <iliq0000@proton.me>\n"
 "Language-Team: Bulgarian\n"
@@ -18,139 +18,977 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Gtranslator 48.0\n"
 
-msgid "Enable Legacy Tray Icons support"
-msgstr "Поддръжка на икони, използващи стар стандарт"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
+msgid "Bluetooth Battery Meter"
+msgstr "Измервател на батерии по Bluetooth"
 
-msgid "Opacity (min: 0, max: 255)"
-msgstr "Плътност (мин: 0, макс: 255)"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "Зареждане"
 
-msgid "Desaturation (min: 0.0, max: 1.0)"
-msgstr "Обезцветяване (мин: 0.0, макс: 1.0)"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
+msgid "Disconnect"
+msgstr "Прекъсване на връзката"
 
-msgid "Brightness (min: -1.0, max: 1.0)"
-msgstr "Яркост (мин: -1,0, макс: 1.0)"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+msgid "Connect"
+msgstr "Свързване"
 
-msgid "Contrast (min: -1.0, max: 1.0)"
-msgstr "Контраст (мин: -1,0, макс: 1.0)"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
+msgid "Collapse submenu"
+msgstr "Свиване на подменюто"
 
-msgid "Icon size (min: 0, max: 96)"
-msgstr "Размер на иконите (мин: 0, макс: 96)"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "Разгъване на подменюто"
 
-msgid "Tray horizontal alignment"
-msgstr "Хоризонтално подравняване на иконите"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
+msgid "Pin to panel"
+msgstr "Закачане на панела"
 
-msgid "Center"
-msgstr "Среда"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
+msgid "Device settings"
+msgstr "Настройки на устройството"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Задаване на цвят за %d – %d%%"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Задаване на цвят за нива на батерията %d – %d%%"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:58
+msgid ""
+"Install BudsLink from Flathub to monitor battery levels for multiple devices "
+"and access advanced controls such as noise control, equalizer, and gestures, "
+"when supported by the device"
+msgstr ""
+"Инсталирайте BudsLink от Flathub, за да следите батериите на няколко "
+"устройства и да имате разширени възможности като шумопотискане, еквалайзер и "
+"жестове, когато устройството ги поддържа"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:62
+msgid "Currently supported earbuds and headbands are:"
+msgstr "Към момента се поддържат следните слушалки:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:65
+msgid "AirPods"
+msgstr "AirPods"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:66
+msgid "Beats"
+msgstr "Beats"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:67
+msgid "Sony"
+msgstr "Sony"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:68
+msgid "Samsung Galaxy Buds"
+msgstr "Samsung Galaxy Buds"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:69
+msgid "Nothing / CMF"
+msgstr "Nothing / CMF"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:70
+msgid "Bose"
+msgstr "Bose"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:71
+msgid "Sennheiser"
+msgstr "Sennheiser"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:72
+msgid "Redmi / Xiaomi"
+msgstr "Redmi / Xiaomi"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:78
+msgid "Installed"
+msgstr "Инсталирано"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:80
+msgid "Update Extension"
+msgstr "Обновяване на разширението"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:82
+msgid "Update BudsLink"
+msgstr "Обновяване на BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:84
+msgid "Not Installed"
+msgstr "Не е инсталирано"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:88
+msgid "Refresh"
+msgstr "Опресняване"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
+msgid "Battery Status:"
+msgstr "Състояние на батерията:"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Reported"
+msgstr "Отчетено"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Not Available"
+msgstr "Няма данни"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:55
+msgid "Reported from Battery Service (BAS)"
+msgstr "Отчетено от услугата за батерия (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:57
+msgid "Reported from BudsLink app"
+msgstr "Отчетено от програмата BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
+msgid "Icon"
+msgstr "Икона"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
+msgid "Select Icon"
+msgstr "Избор на икона"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "Изберете икона за индикатора и бързото меню"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:76
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr "Иконата се задава в настройките на услугата за батерия (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:77
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr ""
+"За да смените иконата, отидете в настройките на услугата за батерия (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:79
+msgid "Icon can be configured in the BudsLink app"
+msgstr "Иконата се задава в програмата BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:80
+msgid "Open the BudsLink app to change the icon"
+msgstr "За да смените иконата, отворете програмата BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
+msgid "Quick Menu"
+msgstr "Бързо меню"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:145
+msgid "Display Battery Level"
+msgstr "Показване на нивото на батерията"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:146
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "Показване на нивото на батерията в бързото меню за Bluetooth на панела"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
+msgid "Indicator"
+msgstr "Индикатор"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
+msgid "Configure Indicator"
+msgstr "Настройване на индикатора"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
+msgid "Choose how the indicator should behave"
+msgstr "Изберете как да се държи индикаторът"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:175
+msgid "Do not show Icon"
+msgstr "Без показване на икона"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:176
+msgid "Show Icon without Battery level"
+msgstr "Икона без ниво на батерията"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:177
+msgid "Show Icon with Battery Level"
+msgstr "Икона с ниво на батерията"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
+msgid "Hide Icon"
+msgstr "Скриване на иконата"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
+msgid "Show Icon"
+msgstr "Показване на иконата"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
+msgid "Configure device."
+msgstr "Настройване на устройството."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:243
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+"Изтриване на данните за устройството: бутонът е наличен след отмяна на "
+"сдвояването"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:275
+msgid "(Removed)"
+msgstr "(премахнато)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:276
+msgid "(Paired)"
+msgstr "(сдвоено)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Един индикатор, бутон на панела, бързо меню, обложка на албум"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Няколко индикатора, кръгови джаджи за батерии"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "Икона "
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "Икона за батерия 1"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "Икона за батерия 2"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "Икона за батерия 3"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "Услуга за батерия (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:188
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr "Бутонът е наличен след изключване на режима „%s“"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/quickSettings.js:78
+#, javascript-format
+msgid ""
+"Certain Bluetooth devices do not report battery level until Bluez's "
+"experimental features are enabled in system. Check <a href=\"%s\">Readme</a> "
+"for details."
+msgstr ""
+"Някои устройства по Bluetooth не съобщават нивото на батерията, докато в "
+"системата не са включени експерименталните възможности на BlueZ. За "
+"подробности вижте <a href=\"%s\">файла Readme</a>."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:101
+msgid "Alias"
+msgstr "Псевдоним"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:105
+msgid "Device Alias"
+msgstr "Псевдоним на устройството"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:199
+msgid ""
+"Delete device information: The button is available after upower device are "
+"removed"
+msgstr ""
+"Изтриване на данните за устройството: бутонът е наличен, след като "
+"устройството на UPower бъде премахнато"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:232
+msgid "(Offline)"
+msgstr "(извън линия)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:233
+msgid "(Online)"
+msgstr "(на линия)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
+msgid "Battery Widget Settings"
+msgstr "Настройки на приспособлението за батерия"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
+msgid "Indicator Widget Settings"
+msgstr "Настройки на джаджата на индикатора"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
+msgid ""
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
+msgstr ""
+"Настройките на джаджата за батерия на индикатора са налични само в режим на "
+"системна област или бутон на панела с няколко индикатора"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr "Само икона (скриване на лентата/точките)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+"Скрива индикатора за нивото на батерията върху иконата. Съчетайте с проценти "
+"в текст, за да виждате заряда"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
+msgid "Display battery percentage as text"
+msgstr "Процент на батерията като текст"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr "Показва процента на батерията до иконата на устройството по Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
+msgid "Battery Level Indicator Type"
+msgstr "Вид на индикатора за нивото на батерията"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
+msgid "Dots offer better visibility"
+msgstr "Точките се виждат по-добре"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
+msgid "Battery Bar Position"
+msgstr "Местоположение на лентата за батерията"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr "Изберете къде да е лентата за батерията спрямо иконата на устройството"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
+msgid "Device Icon Size"
+msgstr "Размер на иконата на устройството"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+"Нагласяне на размера на иконата на устройството над индикатора за нивото на "
+"батерията"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
+msgid "Battery Indicator Color Scheme"
+msgstr "Цветова схема на индикатора за батерията"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
+msgid "Choose color scheme for level bar/dots"
+msgstr "Изберете цветова схема за лентата или точките"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
+msgid "Circle Widget Settings"
+msgstr "Настройки на кръговата джаджа"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
+msgid "Circle Widget Color Scheme"
+msgstr "Цветова схема на кръговата джаджа"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
+msgid "Choose color scheme for battery circle widget"
+msgstr "Изберете цветова схема за кръговата джаджа за батерия"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
+msgid "Battery Level Bar"
+msgstr "Лента за нивото на батерията"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
+msgid "Battery Level Dot"
+msgstr "Точка за нивото на батерията"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
 msgid "Left"
 msgstr "Ляво"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
 msgid "Right"
 msgstr "Дясно"
 
-msgid "Indicator ID"
-msgstr "ID на индикатора"
-
-msgid "Icon Name"
-msgstr "Име на иконата"
-
-msgid "Attention Icon Name"
-msgstr "Име на иконата при известие"
-
-msgid "Preferences"
-msgstr "Настройки"
-
-msgid "Custom Icons"
-msgstr "Персонализирани икони"
-
-msgid "Enable legacy tray icons support"
-msgstr "Поддръжка на икони, използващи стар стандарт"
-
-msgid "Saturation"
-msgstr "Наситеност"
-
-msgid "Brightness"
-msgstr "Яркост"
-
-msgid "Contrast"
-msgstr "Контраст"
-
-msgid "Opacity"
-msgstr "Плътност"
-
-msgid "Icon size"
-msgstr "Размер на иконите"
-
-msgid "Icon size in pixel"
-msgstr "Размер на иконите в пиксели"
-
-msgid "Icon spacing"
-msgstr "Разстояние между иконите"
-
-msgid "Icon spacing within the tray"
-msgstr "Разстояние между иконите в системната област"
-
-msgid "Position in tray"
-msgstr ""
-
-msgid "Set where the Icon tray should appear in Gnome tray"
-msgstr ""
-
-msgid "Order in tray"
-msgstr ""
-
-msgid "Set where the Icon tray should appear among other trays"
-msgstr ""
-
-msgid "Custom icons"
-msgstr "Персонализирани икони"
-
-msgid "Replace any icons with custom icons from themes"
-msgstr "Замяна на иконите с персонализирани такива"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
+msgid "Below"
+msgstr "Отдолу"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
+msgid "Symbolic"
+msgstr "Символни"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
+msgid "Colored"
+msgstr "Цветни"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
+msgid "Customized"
+msgstr "Персонализирани"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "Включване на интеграцията с BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"Работи съвместно с програмата BudsLink, която действа на заден фон и добавя "
+"възможности за поддържаните слушалки"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "Изключване на услугите на Google Fast Pair"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"Някои устройства поддържат Google Fast Pair, но не съобщават нивото на "
+"батерията. Изключете засичането на GFPS, за да се ползват данните за "
+"батерията от BlueZ."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "Скриване от фоновите програми"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "Скриване на BudsLink от списъка с фонови програми на GNOME"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "Състояние на инсталацията"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "Състояние на инсталацията на BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "BudsLink във Flathub"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "Документация на BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
+msgid "Device"
+msgstr "Устройство"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "Настройки по устройства"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr ""
+"Забележка: общите настройки имат превес над тези за отделните устройства"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:13
+msgid "No Bluetooth device paired!"
+msgstr "Няма сдвоено устройство по Bluetooth!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "Експериментални"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "Настройки на услугата за батерия (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "Включване на отчитането чрез услугата за батерия на GATT"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:23
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+"Показване на нивата на батериите на устройства по Bluetooth чрез услугата за "
+"батерия на GATT (BAS)."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "Няма сдвоено съвместимо устройство!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:9
+msgid "Bluetooth System Indicator Settings"
+msgstr "Настройки на системния индикатор за Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:12
+msgid "Bluetooth Connection Status Indicator"
+msgstr "Индикатор за връзката по Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:13
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+"Скриване при условие: показва се само когато няма други индикатори за "
+"Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:27
+msgid "Battery Indicator Settings"
+msgstr "Настройки на индикатора за батерията"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:30
+msgid "Choose Indicator mode"
+msgstr "Изберете режим на индикатора"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:31
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+"Изключен: без индикатор за батерията.\n"
+"Системен индикатор: икона на батерия на горния панел.\n"
+"Бутон на панела: икона на батерия с меню."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:45
+msgid "Panel Button Mode"
+msgstr "Режим „Бутон на панела“"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:48
+msgid "Panel button indicator mode."
+msgstr "Режим на индикатора като бутон на панела."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:49
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+"Включено: показва се едно избрано устройство. Изключено: показват се всички "
+"устройства"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:56
+msgid "Indicator Settings"
+msgstr "Настройки на индикатора"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:59
+msgid "Show Multiple Battery Indicators per Device"
+msgstr "Няколко индикатора за батерия на устройство"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:60
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+"За устройства с няколко батерии: когато е включено, има отделен индикатор за "
+"всяка батерия. Когато е изключено, един индикатор показва най-критичното "
+"(най-ниското) ниво на батерия в устройството."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:67
+msgid "Show Popup on Hover"
+msgstr "Изскачащ прозорец при посочване"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:70
+msgid "Show Detailed Info on Hover"
+msgstr "Подробни сведения при посочване"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:71
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+"Показва изскачащ прозорец с данни за батерията и управление, когато "
+"показалецът на мишката остане над индикатора за зададеното време"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:76
+msgid "Hover Activation Delay"
+msgstr "Забавяне при посочване"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:77
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+"Колко секунди мишката да стои над индикатора, преди да се покажат подробните "
+"сведения."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:95
+msgid "Tooltips"
+msgstr "Подсказки"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:98
+msgid "Enable tooltips"
+msgstr "Включване на подсказките"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:99
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr "Показване на подсказки при посочване на бутони без етикет"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:107
+msgid "Default Behaviour"
+msgstr "Стандартно поведение"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:108
+msgid "Hide Always"
+msgstr "Да се скрива винаги"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:109
+msgid "Hide Conditionally"
+msgstr "Да се скрива при условие"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:114
+msgid "Off"
+msgstr "Изключен"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:115
+msgid "System Tray"
+msgstr "Системна област"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:116
+msgid "Panel Button"
+msgstr "Бутон на панела"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:9
+msgid "Note!"
+msgstr "Забележка!"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:17
+msgid "Quick Menu Settings"
+msgstr "Настройки на бързото меню"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:20
+msgid "Modify Bluetooth device menu"
+msgstr "Промяна на менюто за устройства по Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:21
+msgid "Add battery information and device controls to the menu"
+msgstr ""
+"Добавяне на сведения за батерията и управление на устройствата в менюто"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:26
+msgid "Enable popup submenu widget mode"
+msgstr "Режим с джаджа в изскачащо подменю"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:27
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"Добавя подменю с нивата на батерията и други средства за управление (ANC), "
+"ако са налични"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:32
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Икона на батерия за устройствата по Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:33
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+"Показва в изскачащото меню икона за нивото на батерията на устройството по "
+"Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:38
+msgid "Show Bluetooth device battery percentage"
+msgstr "Процент на батерията на устройствата по Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:39
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "Показва като текст процента на батерията на устройството по Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:44
+msgid "Display battery level icon before text"
+msgstr "Иконата за батерията да е преди текста"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:45
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Разменя местата на иконата за батерията и текста с процента"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:52
+msgid "Sort By History"
+msgstr "Подреждане по история"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:55
+msgid "Sort devices by connection history"
+msgstr "Подреждане на устройствата по история на свързването"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:56
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"Когато е включено, устройствата се подреждат по история на свързването, а "
+"когато е изключено — по състояние на връзката и псевдоним"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
+msgid "UPower"
+msgstr "UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:9
+msgid "Enable UPower Devices"
+msgstr "Включване на устройствата на UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:12
+msgid "Enable indicator for UPower devices"
+msgstr "Включване на индикатор за устройствата на UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:13
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"Някои устройства на UPower, например безжични мишки и клавиатури на 2,4 GHz, "
+"могат да съобщават нивото на батерията, ако това се поддържа от ядрото или "
+"от външни драйвери. Включете настройката, за да виждате състоянието им в "
+"системната област на GNOME."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:24
+msgid "No compatible device found!"
+msgstr "Не е открито съвместимо устройство!"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
 msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
 msgstr ""
 "Икони в областта за уведомяване. От Jonas Kümmerlin, Marco Trevisan и много "
 "други автори"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
 msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Нива на батерията по Bluetooth. От maniacx и сътрудници"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
 msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
 msgstr "Скриване на лентата. От Thomas Vogt, Mathieu Lutfy и сътрудници"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
 msgid "The idea of the see-through bar. By Enrico Sorio"
 msgstr "Идеята за прозрачната лента. От Enrico Sorio"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
 msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
 msgstr "Елементите на този прозорец с настройки, чрез Tare Dock. От NarkAgni"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "Относно"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:79
 msgid "Links"
 msgstr "Връзки"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:82
 msgid "GitHub Repository"
 msgstr "Хранилище в GitHub"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:89
 msgid "Credits"
 msgstr "Благодарности"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
 msgid "Tare Topbar joins the work of these projects into one extension"
 msgstr "Tare Topbar обединява работата на тези проекти в едно разширение"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:98
 msgid "Disclaimer"
 msgstr "Отказ от отговорност"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
 msgid ""
 "Tare Topbar is an independent open-source project. The projects above do not "
 "support it: report problems with Tare Topbar to Tare Topbar."
@@ -159,6 +997,7 @@ msgstr ""
 "поддържат: съобщавайте за проблеми с Tare Topbar на Tare Topbar."
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
 msgid ""
 "A see-through top bar that hides, with tray icons and Bluetooth battery "
 "levels"
@@ -167,220 +1006,334 @@ msgstr ""
 "нива на батерията по Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "Groups"
 msgstr "Групи"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "The bar is clear, with a background behind each group of items"
 msgstr "Лентата е прозрачна, с фон зад всяка група елементи"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "Whole Bar"
 msgstr "Цялата лента"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "The bar is tinted from edge to edge"
 msgstr "Лентата е оцветена от край до край"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
 msgid "Look"
 msgstr "Изглед"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
 msgid "See-Through Top Bar"
 msgstr "Прозрачна горна лента"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
 msgid "The wallpaper shows through, behind the items or behind the whole bar"
 msgstr "Тапетът прозира зад елементите или зад цялата лента"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
 msgid "Background"
 msgstr "Фон"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
 msgid "Behind"
 msgstr "Зад какво"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
 msgid "Match What Is Behind"
 msgstr "Съобразяване с това, което е отзад"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
 msgid ""
 "The background takes the main colour of the window or wallpaper behind it"
 msgstr "Фонът взема основния цвят на прозореца или тапета зад него"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
 msgid "Colour"
 msgstr "Цвят"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
 msgid "Black suits most wallpapers"
 msgstr "Черното подхожда на повечето тапети"
 
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "Плътност"
+
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
 msgid "0% shows only the wallpaper, 100% is a solid colour"
 msgstr "0% показва само тапета, 100% е плътен цвят"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
 msgid "Corner Radius"
 msgstr "Радиус на ъглите"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
 msgid "Windows"
 msgstr "Прозорци"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
 msgid "Fill the Bar Under Windows"
 msgstr "Запълване на лентата при прозорци"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
 msgid "When a window reaches the bar, such as a maximized one"
 msgstr "Когато прозорец достигне лентата, например максимизиран"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
 msgid "Opacity Under Windows"
 msgstr "Плътност при прозорци"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
 msgid "Overview"
 msgstr "Преглед"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
 msgid "Same Look in the Overview"
 msgstr "Същият изглед в прегледа"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
 msgid "Off: the overview shows the bar the way GNOME draws it there"
 msgstr "Изключено: прегледът показва лентата така, както GNOME я рисува там"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
 msgid "Battery levels in the Bluetooth menu of Quick Settings"
 msgstr "Нива на батерията в менюто за Bluetooth в бързите настройки"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
 msgid "Battery levels in the bar"
 msgstr "Нива на батерията в лентата"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
 msgid "Shape, size and colours of the battery icons"
 msgstr "Форма, размер и цветове на иконите за батерия"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
 msgid "Choose the icon of each paired device, or leave one out"
 msgstr "Изберете иконата на всяко сдвоено устройство или пропуснете някое"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
 msgid "Mice, keyboards and controllers that report their battery to the system"
 msgstr ""
 "Мишки, клавиатури и контролери, които съобщават батерията си на системата"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
 msgid "Devices that report their battery over Bluetooth Low Energy"
 msgstr "Устройства, които съобщават батерията си чрез Bluetooth Low Energy"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
 msgid "Earbuds with a level for each bud and the case"
 msgstr "Слушалки с отделно ниво за всяка слушалка и за кутията"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
 msgid "Bluetooth Battery Levels"
 msgstr "Нива на батерията по Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
 msgid "See how much battery your headphones, mouse or keyboard have left"
 msgstr "Вижте колко батерия остава на слушалките, мишката или клавиатурата"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
 msgid "Devices"
 msgstr "Устройства"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
 msgid "Stays"
 msgstr "Остава"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
 msgid "Hiding"
 msgstr "Скриване"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
 msgid "Hide the Top Bar"
 msgstr "Скриване на горната лента"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
 msgid "The bar slides away and gives its space to your windows"
 msgstr "Лентата се плъзга встрани и отстъпва мястото си на прозорците"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
 msgid "When the bar steps out of the way"
 msgstr "Кога лентата се отдръпва"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "Скриване на лентата само когато прозорец заема мястото"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
 msgid "Off: the bar is always hidden"
 msgstr "Изключено: лентата е винаги скрита"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "Само когато активният прозорец заема мястото"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "Screen Edge"
 msgstr "Край на екрана"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "What brings the bar back"
 msgstr "Какво връща лентата"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Показване на лентата, когато мишката доближи края на екрана"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "В този случай показване на лентата и на цял екран"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "В този случай показване и на прегледа"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
 msgid "Edge Push"
 msgstr "Натиск върху края"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
 msgid "How hard the pointer has to push against the edge"
 msgstr "Колко силно показалецът трябва да натиска края"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
 msgid "Edge Push Time"
 msgstr "Време за натиска"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
 msgid "The push has to happen within this time"
 msgstr "Натискът трябва да се случи в рамките на това време"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Запазване на чувствителния ъгъл дори при скрита лента"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "Показване на лентата в прегледа"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "Запазване на заоблените ъгли, когато горната лента е скрита"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
 msgid "For themes that draw rounded screen corners under the bar"
 msgstr "За теми, които рисуват заоблени ъгли на екрана под лентата"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "Анимация"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
 msgid "Slide at the Screen Edge"
 msgstr "Плъзгане при края на екрана"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
 msgid "Slide for the Overview"
 msgstr "Плъзгане за прегледа"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "Клавишни комбинации"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "Show the Bar"
 msgstr "Показване на лентата"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "A key combination that brings the bar back"
 msgstr "Клавишна комбинация, която връща лентата"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
 msgid "Hides Again After"
 msgstr "Скрива се отново след"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Повторно натискане на комбинацията скрива лентата"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
 msgid "Turn It Off"
 msgstr "Изключване"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
 msgid "%s is still on"
 msgstr "„%s“ все още е включено"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
 msgid ""
 "It does the same job, so this part of Tare Topbar waits until you turn it off"
 msgstr ""
@@ -388,14 +1341,17 @@ msgstr ""
 "изключите"
 
 # Machine translation, not reviewed.
+#: src/prefs/ResetButtons.js:45
 msgid "Reset all in this group"
 msgstr "Нулиране на всичко в тази група"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:38
 msgid "Set Shortcut"
 msgstr "Задаване на клавишна комбинация"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
 msgid ""
 "Press a key combination, e.g. Super+Alt+T\n"
 "Esc cancels, Backspace clears"
@@ -404,147 +1360,116 @@ msgstr ""
 "Esc отказва, Backspace изчиства"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:92
 msgid "None"
 msgstr "Няма"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
 msgid "Remove shortcut"
 msgstr "Премахване на клавишната комбинация"
 
+#: src/prefs/TrayPage.js:24
+msgid "Center"
+msgstr "Среда"
+
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
 msgid "Automatic"
 msgstr "Автоматично"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
 msgid "Tray"
 msgstr "Икони"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
 msgid "Tray Icons"
 msgstr "Икони в областта за уведомяване"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
 msgid "Apps that keep running in the background show their icon in the bar"
 msgstr ""
 "Програмите, които продължават да работят на заден план, показват иконата си "
 "в лентата"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:44
 msgid "Icons"
 msgstr "Икони"
 
 # Machine translation, not reviewed.
-msgid "Icon Look"
-msgstr "Изглед на иконите"
-
-# Machine translation, not reviewed.
-msgid "100% makes every icon grey"
-msgstr "100% прави всички икони сиви"
-
-# Machine translation, not reviewed.
-msgid "Give the tray icon of an app another icon"
-msgstr "Задайте друга икона на програма в областта за уведомяване"
-
-# Machine translation, not reviewed.
-msgid "About"
-msgstr "Относно"
-
-# Machine translation, not reviewed.
-msgid "Quick Menu"
-msgstr "Бързо меню"
-
-# Machine translation, not reviewed.
-msgid "Indicator"
-msgstr "Индикатор"
-
-# Machine translation, not reviewed.
-msgid "Battery Widget Settings"
-msgstr "Настройки на приспособлението за батерия"
-
-# Machine translation, not reviewed.
-msgid "Device"
-msgstr "Устройство"
-
-# Machine translation, not reviewed.
-msgid "UPower"
-msgstr "UPower"
-
-# Machine translation, not reviewed.
-msgid "Battery Service (BAS)"
-msgstr "Услуга за батерия (BAS)"
-
-# Machine translation, not reviewed.
-msgid "BudsLink Companion"
-msgstr "BudsLink Companion"
-
-# Machine translation, not reviewed.
-msgid "Only hide panel when a window takes the space"
-msgstr "Скриване на лентата само когато прозорец заема мястото"
-
-# Machine translation, not reviewed.
-msgid "Only when the active window takes the space"
-msgstr "Само когато активният прозорец заема мястото"
-
-# Machine translation, not reviewed.
-msgid "Show panel when mouse approaches edge of the screen"
-msgstr "Показване на лентата, когато мишката доближи края на екрана"
-
-# Machine translation, not reviewed.
-msgid "In the above case, also show panel when fullscreen"
-msgstr "В този случай показване на лентата и на цял екран"
-
-# Machine translation, not reviewed.
-msgid "In the above case show overview, too"
-msgstr "В този случай показване и на прегледа"
-
-# Machine translation, not reviewed.
-msgid "Keep hot corner sensitive, even in hidden state"
-msgstr "Запазване на чувствителния ъгъл дори при скрита лента"
-
-# Machine translation, not reviewed.
-msgid "Show panel in overview"
-msgstr "Показване на лентата в прегледа"
-
-# Machine translation, not reviewed.
-msgid "Keep round corners when top bar is hidden"
-msgstr "Запазване на заоблените ъгли, когато горната лента е скрита"
-
-# Machine translation, not reviewed.
-msgid "Animation"
-msgstr "Анимация"
-
-# Machine translation, not reviewed.
-msgid "Keyboard shortcuts"
-msgstr "Клавишни комбинации"
-
-# Machine translation, not reviewed.
-msgid "Pressing the shortcut again rehides the panel"
-msgstr "Повторно натискане на комбинацията скрива лентата"
-
-# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:46
 msgid "Tray Horizontal Alignment"
 msgstr "Хоризонтално подравняване на иконите"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Compact Mode"
 msgstr "Компактен режим"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Puts tray indicators closer together"
 msgstr "Поставя иконите за уведомяване по-близо една до друга"
 
+#: src/prefs/TrayPage.js:50
+msgid "Enable Legacy Tray Icons support"
+msgstr "Поддръжка на икони, използващи стар стандарт"
+
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Add X11 legacy tray icons to the panel area"
 msgstr "Добавя в лентата икони за X11, използващи стария стандарт"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "Изглед на иконите"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:54
 msgid "Icon Size"
 msgstr "Размер на иконите"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:58
 msgid "Desaturation"
 msgstr "Намаляване на наситеността"
 
 # Machine translation, not reviewed.
-msgid "Charging"
-msgstr "Зареждане"
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "100% прави всички икони сиви"
+
+#: src/prefs/TrayPage.js:60
+msgid "Brightness"
+msgstr "Яркост"
+
+#: src/prefs/TrayPage.js:62
+msgid "Contrast"
+msgstr "Контраст"
+
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
+msgid "Custom Icons"
+msgstr "Персонализирани икони"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "Задайте друга икона на програма в областта за уведомяване"
+
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "ID на индикатора"
+
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "Име на иконата"
+
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "Име на иконата при известие"

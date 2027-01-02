@@ -7,8 +7,9 @@
 <p>The top bar of tare-OS, for GNOME Shell.<br>
 Four top-bar extensions joined into one, with one settings window.</p>
 
-<a href="https://github.com/tare-OS/tare-topbar/releases"><img src="https://img.shields.io/badge/GNOME_Shell-46_to_51-4A86CF?style=flat-square&logo=gnome&logoColor=white" alt="GNOME Shell 46 to 51"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL_v3-blue.svg?style=flat-square" alt="GPL-3.0 license"></a>
+<a href="https://github.com/tare-OS/tare-topbar/releases"><img src="https://img.shields.io/badge/GNOME_Shell-51-4A86CF?style=flat-square&logo=gnome&logoColor=white" alt="GNOME Shell 51"></a>
+<a href="https://github.com/tare-OS/tare-topbar/releases"><img src="https://img.shields.io/github/v/release/tare-OS/tare-topbar?style=flat-square" alt="Latest release"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL_v3_or_later-blue.svg?style=flat-square" alt="GPL-3.0-or-later license"></a>
 
 <p>
 <a href="#what-it-does"><b>What it does</b></a> &nbsp;·&nbsp;
@@ -63,7 +64,7 @@ Two kinds of test check a change. The unit tests (`make test`) check the code th
 
 ## Installation
 
-Tare Topbar needs GNOME Shell 46 or newer.
+Tare Topbar needs GNOME Shell 51.
 
 ### Before you install
 
@@ -131,7 +132,7 @@ journalctl -b -o cat /usr/bin/gnome-shell
 
 ### Security problems
 
-Please don't report a security problem in a public issue. Use GitHub's <a href="https://github.com/tare-OS/tare-topbar/security/advisories/new">private vulnerability reporting</a>, so that only the maintainer sees the report until a fixed release is out. <a href="SECURITY.md">SECURITY.md</a> says what to put in it.
+Please don't report a security problem in a public issue. Use GitHub's <a href="https://github.com/tare-OS/tare-topbar/security/advisories/new">private vulnerability reporting</a>, so that only the maintainer sees the report until a fixed release is out. <a href="https://github.com/tare-OS/.github/blob/main/SECURITY.md">SECURITY.md</a> says what to put in it.
 
 ## Memory
 
@@ -160,15 +161,29 @@ Everything is done with `make` from the project folder:
 | --- | --- |
 | `make build` | Collect the files that ship in `build/` and compile the translations |
 | `make install` | Install your local copy into GNOME Shell |
-| `make check` | Check the schemas, the translations and the scripts |
+| `make check` | Check the imports, the schemas, the translations, the scripts, and the store's description and launcher |
 | `make test` | Run the unit tests |
 | `make try` | Run the extension and the scenarios of `tools/try/` in a GNOME Shell of their own |
 | `make pack` | Run the checks and the tests, then build the extension zip in `build/` |
+| `make mergepo` | Write the translation template from the source, then update the translations |
 | `make uninstall` | Remove the local install |
 | `make clean` | Remove build files |
 | `make help` | List these commands |
 
 Each command prints a `✓` or `✗` for every step it runs. Add `V=1` to also see the commands and the name of every test, as in `make V=1 test`.
+
+`make check` also looks at which file loads which. The top bar and the settings window are two programs, and a file that loads a library of the other one fails only when it is opened. `tests/lint-imports.js` lists the few files that both may load.
+
+The code is also checked with <a href="https://eslint.org">ESLint</a>, which needs Node.js. GitHub runs it on every pull request:
+
+```bash
+npm ci
+npx eslint .
+```
+
+`eslint.config.js` has rules that find mistakes, and none about layout. The copied projects pass the same rules, except for the few that would mean rewriting their authors' code.
+
+`data` has what Tare Store shows about the top bar and a launcher that opens its settings, and `icons/logo.svg` is its icon. They ship in the zip, and Tare's package installs them.
 
 Releases are not made from here: merging a `dev/vX.Y.Z` pull request into `main` builds the zip and publishes the release on GitHub.
 
@@ -220,11 +235,17 @@ The script copies the files, writes the project's schema under Tare Topbar's pat
 
 To fix something in upstream's code, change it in `src/`, mark the change with a comment that starts with `Tare Topbar:` and save it as a patch: `git diff src/hide/intellihide.js > tools/patches/hide/0004-what-it-fixes.patch`. Put a note on what it is for above the first `diff --git` line of the patch, and the same note under "Local changes" in the folder's `UPSTREAM.md`. `make test` fails while a marked change has no patch, or a patch has no note in `UPSTREAM.md`. When upstream takes a fix, delete its patch. Run `make test` and `tools/try.sh` afterwards: the tests tell you when a default in `10_tare-topbar.gschema.override` or a key on a settings page no longer exists.
 
-`tools/merge-translations.sh` merges the three projects' translations into `po/`. Text that only Tare Topbar has is translated there too. Those translations were made by a machine and carry the comment `Machine translation, not reviewed.`: when you correct one, remove its comment.
+`tools/merge-translations.sh` merges the three projects' translations into the languages that `po/` has. It adds no language: Tare Topbar does not ship all of theirs. Run `make mergepo` after it. What the three projects' translators have not translated, and the text that only Tare Topbar has, is translated there too. Those translations were made by a machine and carry the comment `Machine translation, not reviewed.`: when you correct one, remove its comment.
+
+### Translating
+
+`po/tare-topbar@tare-os.pot` is the template: every text that Tare Topbar translates, the copied projects' included, and the line it comes from. To add a language, copy it to `po/<language>.po` and fill it in. `make check` checks the result.
+
+After you change a text in the source, run `make mergepo`. It needs `xgettext` and `msgmerge`, both in the `gettext` package. It writes the template again and brings every `po/<language>.po` in line with it. A text that changed has to be translated again.
 
 ## Use of AI
 
-AI tools are used to develop Tare Topbar. They help write its code, tests and documentation, and they made the translations of the text that only Tare Topbar has. Those translations carry the comment `Machine translation, not reviewed.` in `po/` until a person corrects them.
+AI tools are used to develop Tare Topbar. They help write its code, tests and documentation, and they made the translations that the projects it joins did not have. Those translations carry the comment `Machine translation, not reviewed.` in `po/` until a person corrects them.
 
 Some projects do not accept work made with AI. So please don't take Tare Topbar's code, its fixes or its analysis to the projects under <a href="#credits">Credits</a> as they are. If something here is useful to one of them, check it yourself and write it up in your own words.
 
@@ -245,5 +266,5 @@ Tare Topbar joins the work of these projects. Their authors keep the copyright o
 <a href="NOTICE">NOTICE</a> has the details.
 
 <div align="center">
-<sub>Released under the <a href="LICENSE">GPL-3.0 license</a></sub>
+<sub>Released under the <a href="LICENSE">GNU General Public License</a>, version 3 or any later version</sub>
 </div>

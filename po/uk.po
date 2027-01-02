@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tare-topbar\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-07 02:36+0100\n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
 "PO-Revision-Date: 2024-01-08 22:43+0200\n"
 "Last-Translator: Yevhen Popok <xalt7x.service@gmail.com>\n"
 "Language-Team: \n"
@@ -16,273 +16,303 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.4\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-msgid "Enable Legacy Tray Icons support"
-msgstr "Увімкнути підтримку застарілих піктограм лотка"
-
-msgid "Opacity (min: 0, max: 255)"
-msgstr "Непрозорість (мін: 0, макс: 255)"
-
-msgid "Desaturation (min: 0.0, max: 1.0)"
-msgstr "Знебарвлення (мін: 0.0, макс: 1.0)"
-
-msgid "Brightness (min: -1.0, max: 1.0)"
-msgstr "Яксравість (мін: -1.0, макс: 1.0)"
-
-msgid "Contrast (min: -1.0, max: 1.0)"
-msgstr "Контраст (мін: -1.0, макс: 1.0)"
-
-msgid "Icon size (min: 0, max: 96)"
-msgstr "Розмір піктограм (мін: 0, макс: 96)"
-
-msgid "Tray horizontal alignment"
-msgstr "Горизонтальне вирівнювання лотка"
-
-msgid "Center"
-msgstr "По центру"
-
-msgid "Left"
-msgstr "Ліворуч"
-
-msgid "Right"
-msgstr "Праворуч"
-
-msgid "Indicator ID"
-msgstr "ID індикатора"
-
-msgid "Icon Name"
-msgstr "Назва піктограми"
-
-msgid "Attention Icon Name"
-msgstr "Назва піктограми уваги"
-
-msgid "Preferences"
-msgstr "Налаштування"
-
-msgid "Custom Icons"
-msgstr "Спец. піктограми"
-
-msgid "Enable legacy tray icons support"
-msgstr "Увімкнути підтримку застарілих піктограм"
-
-msgid "Saturation"
-msgstr "Насиченість"
-
-msgid "Brightness"
-msgstr "Яскравість"
-
-msgid "Contrast"
-msgstr "Контраст"
-
-msgid "Opacity"
-msgstr "Непрозорість"
-
-msgid "Icon size"
-msgstr "Розмір піктограм "
-
-msgid "Icon size in pixel"
-msgstr "Розмір піктограм в пікселях"
-
-msgid "Icon spacing"
-msgstr "Відстань між піктограмами"
-
-msgid "Icon spacing within the tray"
-msgstr "Відстань між піктограмами в межах лотка"
-
-msgid "Position in tray"
-msgstr "Розташування в лотку"
-
-msgid "Set where the Icon tray should appear in Gnome tray"
-msgstr "Вказати, де в лотку Gnome повинен з’являтися лоток піктограм"
-
-msgid "Order in tray"
-msgstr "Порядок в лотку"
-
-msgid "Set where the Icon tray should appear among other trays"
-msgstr "Вказати, де поміж інших лотків повинен з’являтися лоток піктограм"
-
-msgid "Custom icons"
-msgstr "Спец. піктограми"
-
-msgid "Replace any icons with custom icons from themes"
-msgstr "Замінювати будь-які піктограми на спец. піктограми з тем"
-
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
 msgid "Bluetooth Battery Meter"
 msgstr "Рівень заряду Bluetooth"
 
-#, javascript-format
-msgid "%d Connected"
-msgid_plural "%d Connected"
-msgstr[0] "%d Під'єднано"
-msgstr[1] "%d Під'єднано"
-msgstr[2] "%d Під'єднано"
-msgstr[3] "%d Під'єднано"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "Заряджання"
 
-msgid "Expand submenu"
-msgstr ""
-
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
 msgid "Disconnect"
 msgstr "Від'єднатися"
 
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
 msgid "Connect"
 msgstr "З'єднатись"
 
-#, javascript-format
-msgid "Disconnect %s"
-msgstr "Від'єднатися від %s"
-
-#, javascript-format
-msgid "Connect to %s"
-msgstr "З'єднатися з %s"
-
-msgid "Pin to panel"
-msgstr ""
-
-msgid "Device settings"
-msgstr ""
-
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
 msgid "Collapse submenu"
 msgstr "Згорнути підменю"
 
-msgid "Battery Status:"
-msgstr "Рівень заряду:"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "Розгорнути підменю"
 
-msgid "Reported"
-msgstr "Повідомлено"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
+msgid "Pin to panel"
+msgstr "Пришпилити на панель"
 
-msgid "Not Available"
-msgstr "Недоступно"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
+msgid "Device settings"
+msgstr "Налаштування пристрою"
 
-msgid "Reported from Battery Service (BAS)"
-msgstr ""
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Призначити колір %d - %d%%"
 
-msgid "Reported from BudsLink app"
-msgstr ""
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Встановити колір для діапазону заряду батареї %d - %d%%"
 
-msgid "Icon"
-msgstr "Іконка"
-
-msgid "Select Icon"
-msgstr "Оберіть іконку"
-
-msgid "Select the icon used for the indicator and quick menu"
-msgstr "Оберіть іконку для індикатору та швидкого меню"
-
-msgid "Icon can be configured in Battery Service (BAS) Settings"
-msgstr ""
-
-msgid "Go to Battery Service (BAS) Settings to change the icon"
-msgstr ""
-
-msgid "Icon can be configured in the BudsLink app"
-msgstr ""
-
-msgid "Open the BudsLink app to change the icon"
-msgstr ""
-
-msgid "Quick Menu"
-msgstr "Швидке меню"
-
-msgid "Display Battery Level"
-msgstr "Показувати рівень акумулятора"
-
-msgid "Display battery level in the Bluetooth panel quick menu"
-msgstr "Показувати рівень заряду акумулятора в панелі швидкого меню Bluetooth"
-
-msgid "Indicator"
-msgstr "Індикатор"
-
-msgid "Configure Indicator"
-msgstr "Налаштувати індикатор"
-
-msgid "Choose how the indicator should behave"
-msgstr "Оберіть, як повинен поводитися індикатор"
-
-msgid "Do not show Icon"
-msgstr "Не показувати значок"
-
-msgid "Show Icon without Battery level"
-msgstr "Показувати значок без рівня заряду акумулятора"
-
-msgid "Show Icon with Battery Level"
-msgstr "Показувати значок з рівнем заряду акумулятора"
-
-msgid "Hide Icon"
-msgstr "Приховати іконку"
-
-msgid "Show Icon"
-msgstr "Показати іконку"
-
-msgid "Configure device."
-msgstr "Налаштування пристрою."
-
-msgid ""
-"Delete device information: The button is available after unpairing device"
-msgstr ""
-"Видалити інформацію про пристрій: кнопка доступна після від'єднання пристрою"
-
-msgid "(Removed)"
-msgstr "(Видалено)"
-
-msgid "(Paired)"
-msgstr "(З'єднано)"
-
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:58
 msgid ""
 "Install BudsLink from Flathub to monitor battery levels for multiple devices "
 "and access advanced controls such as noise control, equalizer, and gestures, "
 "when supported by the device"
 msgstr ""
+"Установіть BudsLink з Flathub, щоб стежити за зарядом кількох пристроїв і "
+"мати розширене керування: шумозаглушення, еквалайзер і жести, якщо пристрій "
+"це підтримує"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:62
 msgid "Currently supported earbuds and headbands are:"
-msgstr ""
+msgstr "Зараз підтримуються такі навушники та гарнітури:"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:65
 msgid "AirPods"
 msgstr "AirPods"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:66
 msgid "Beats"
 msgstr "Beats"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:67
 msgid "Sony"
 msgstr "Sony"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:68
 msgid "Samsung Galaxy Buds"
 msgstr "Samsung Galaxy Buds"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:69
 msgid "Nothing / CMF"
 msgstr "Nothing / CMF"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:70
 msgid "Bose"
 msgstr "Bose"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:71
 msgid "Sennheiser"
 msgstr "Sennheiser"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:72
 msgid "Redmi / Xiaomi"
 msgstr "Redmi / Xiaomi"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:78
 msgid "Installed"
-msgstr ""
+msgstr "Встановлено"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:80
 msgid "Update Extension"
-msgstr ""
+msgstr "Оновити розширення"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:82
 msgid "Update BudsLink"
-msgstr ""
+msgstr "Оновити BudsLink"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:84
 msgid "Not Installed"
-msgstr ""
+msgstr "Не встановлено"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:88
 msgid "Refresh"
+msgstr "Оновити"
+
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
+msgid "Battery Status:"
+msgstr "Рівень заряду:"
+
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Reported"
+msgstr "Повідомлено"
+
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Not Available"
+msgstr "Недоступно"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:55
+msgid "Reported from Battery Service (BAS)"
+msgstr "Отримано від служби батареї (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:57
+msgid "Reported from BudsLink app"
+msgstr "Отримано від програми BudsLink"
+
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
+msgid "Icon"
+msgstr "Іконка"
+
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
+msgid "Select Icon"
+msgstr "Оберіть іконку"
+
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "Оберіть іконку для індикатору та швидкого меню"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:76
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr "Піктограму можна налаштувати в параметрах служби батареї (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:77
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr "Щоб змінити піктограму, перейдіть до параметрів служби батареї (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:79
+msgid "Icon can be configured in the BudsLink app"
+msgstr "Піктограму можна налаштувати в програмі BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:80
+msgid "Open the BudsLink app to change the icon"
+msgstr "Щоб змінити піктограму, відкрийте програму BudsLink"
+
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
+msgid "Quick Menu"
+msgstr "Швидке меню"
+
+#: src/bluetooth/preferences/device.js:145
+msgid "Display Battery Level"
+msgstr "Показувати рівень акумулятора"
+
+#: src/bluetooth/preferences/device.js:146
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "Показувати рівень заряду акумулятора в панелі швидкого меню Bluetooth"
+
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
+msgid "Indicator"
+msgstr "Індикатор"
+
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
+msgid "Configure Indicator"
+msgstr "Налаштувати індикатор"
+
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
+msgid "Choose how the indicator should behave"
+msgstr "Оберіть, як повинен поводитися індикатор"
+
+#: src/bluetooth/preferences/device.js:175
+msgid "Do not show Icon"
+msgstr "Не показувати значок"
+
+#: src/bluetooth/preferences/device.js:176
+msgid "Show Icon without Battery level"
+msgstr "Показувати значок без рівня заряду акумулятора"
+
+#: src/bluetooth/preferences/device.js:177
+msgid "Show Icon with Battery Level"
+msgstr "Показувати значок з рівнем заряду акумулятора"
+
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
+msgid "Hide Icon"
+msgstr "Приховати іконку"
+
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
+msgid "Show Icon"
+msgstr "Показати іконку"
+
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
+msgid "Configure device."
+msgstr "Налаштування пристрою."
+
+#: src/bluetooth/preferences/device.js:243
+msgid ""
+"Delete device information: The button is available after unpairing device"
 msgstr ""
+"Видалити інформацію про пристрій: кнопка доступна після від'єднання пристрою"
 
+#: src/bluetooth/preferences/device.js:275
+msgid "(Removed)"
+msgstr "(Видалено)"
+
+#: src/bluetooth/preferences/device.js:276
+msgid "(Paired)"
+msgstr "(З'єднано)"
+
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Одиничний значок, кнопка на панелі, швидке меню, обкладинка альбому"
+
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Кілька індикаторів, круглі віджети батареї"
+
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "Іконка "
+
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "Іконка акумулятора 1"
+
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "Іконка акумулятора 2"
+
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "Іконка акумулятора 3"
+
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "Служба акумулятора (BAS)"
+
+#: src/bluetooth/preferences/gattBas.js:188
 #, javascript-format
-msgid "Assign color for %d – %d%%"
-msgstr "Призначити колір %d - %d%%"
+msgid "The button is available after disabling %s mode"
+msgstr "Кнопка буде доступна після вимкнення режиму %s"
 
-#, javascript-format
-msgid "Set color for the battery level range of %d – %d%%"
-msgstr "Встановити колір для діапазону заряду батареї %d - %d%%"
-
+#: src/bluetooth/preferences/quickSettings.js:78
 #, javascript-format
 msgid ""
 "Certain Bluetooth devices do not report battery level until Bluez's "
@@ -293,12 +323,15 @@ msgstr ""
 "експериментальні функції Bluez не будуть увімкнені в системі. Перегляньте <a "
 "href=\"%s\">Readme</a> для отримання детальної інформації."
 
+#: src/bluetooth/preferences/upowerDevices.js:101
 msgid "Alias"
 msgstr "Ім'я"
 
+#: src/bluetooth/preferences/upowerDevices.js:105
 msgid "Device Alias"
 msgstr "Ім'я пристрою"
 
+#: src/bluetooth/preferences/upowerDevices.js:199
 msgid ""
 "Delete device information: The button is available after upower device are "
 "removed"
@@ -306,61 +339,462 @@ msgstr ""
 "Видалити інформацію про пристрій: кнопка доступна після від'єднання upower "
 "пристрою"
 
+#: src/bluetooth/preferences/upowerDevices.js:232
 msgid "(Offline)"
 msgstr "(Офлайн)"
 
+#: src/bluetooth/preferences/upowerDevices.js:233
 msgid "(Online)"
 msgstr "(Онлайн)"
 
-msgid "GNU General Public License, version 3 or later"
-msgstr "Загальна громадська ліцензія GNU версія 3 або новіша"
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
+msgid "Battery Widget Settings"
+msgstr "Параметри Віджету Батареї"
 
-#, javascript-format
-msgid "© %s %s"
-msgstr "©️ %s %s"
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
+msgid "Indicator Widget Settings"
+msgstr "Параметри віджета індикатора"
 
-#, javascript-format
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
 msgid ""
-"This application comes with absolutely no warranty. See the <a "
-"href=\"%s\">%s</a> for details."
+"Indicator Battery Widget Settings available only for System Tray mode or "
+"Panel Button mode with multiple indicators"
 msgstr ""
-"Ця програма постачається БЕЗ БУДЬ-ЯКИХ ГАРАНТІЙ. Щоб дізнатися більше, "
-"відвідайте <a href=\"%s\">%s</a>."
+"Параметри віджета заряду індикатора доступні лише в режимі системного лотка "
+"або кнопки на панелі з кількома індикаторами"
 
-msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
-msgstr "Одиничний значок, кнопка на панелі, швидке меню, обкладинка альбому"
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
+msgid "Show icon only (Hide Bar/Dots)"
+msgstr "Показувати тільки іконку (Сховати індикатор/крапки)"
 
-msgid "Multiple Indicators, Circular Battery Widgets"
-msgstr "Кілька індикаторів, круглі віджети батареї"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
+msgid ""
+"Hides the battery level indicator on the icon. Pair with text percentage for "
+"battery information"
+msgstr ""
+"Ховає індикатор рівня заряду на піктограмі. Поєднуйте з відсотками, щоб "
+"бачити заряд"
 
-msgid "Icon "
-msgstr "Іконка "
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
+msgid "Display battery percentage as text"
+msgstr "Показувати відсоток заряду батареї як текст"
 
-msgid "Battery 1 Icon"
-msgstr "Іконка акумулятора 1"
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
+msgid "Displays battery percentage beside the Bluetooth device icon"
+msgstr ""
+"Показує відсоток заряду акумулятора поруч із піктограмою Bluetooth-пристрою"
 
-msgid "Battery 2 Icon"
-msgstr "Іконка акумулятора 2"
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
+msgid "Battery Level Indicator Type"
+msgstr "Тип індикатора рівня заряду батареї"
 
-msgid "Battery 3 Icon"
-msgstr "Іконка акумулятора 3"
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
+msgid "Dots offer better visibility"
+msgstr "Точки забезпечують кращу видимість"
 
-msgid "Battery Service (BAS)"
-msgstr "Служба акумулятора (BAS)"
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
+msgid "Battery Bar Position"
+msgstr "Розташування індикатора батареї"
 
-#, javascript-format
-msgid "The button is available after disabling %s mode"
-msgstr "Кнопка буде доступна після вимкнення режиму %s"
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
+msgid "Choose where to display the battery bar relative to the device icon"
+msgstr "Виберіть, де показувати індикатор батареї відносно іконки пристрою"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
+msgid "Device Icon Size"
+msgstr "Розмір значка пристрою"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
+msgid ""
+"Adjust the size of the device icon displayed above the battery level "
+"indicator"
+msgstr ""
+"Налаштуйте розмір значка пристрою, що показується над індикатором рівня "
+"заряду акумулятора"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
+msgid "Battery Indicator Color Scheme"
+msgstr "Колірна схема індикатора батареї"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
+msgid "Choose color scheme for level bar/dots"
+msgstr "Виберіть колірну схему для рівня індикатора/точок"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
+msgid "Circle Widget Settings"
+msgstr "Налаштування кругового віджета"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
+msgid "Circle Widget Color Scheme"
+msgstr "Колірна схема кругового віджета"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
+msgid "Choose color scheme for battery circle widget"
+msgstr "Виберіть колірну схему для віджета кола батареї"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
+msgid "Battery Level Bar"
+msgstr "Індикатор заряду батареї"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
+msgid "Battery Level Dot"
+msgstr "Рівень заряду батареї точкою"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
+msgid "Left"
+msgstr "Ліворуч"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
+msgid "Right"
+msgstr "Праворуч"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
+msgid "Below"
+msgstr "Знизу"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
+msgid "Symbolic"
+msgstr "Символьний"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
+msgid "Colored"
+msgstr "Кольоровий"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
+msgid "Customized"
+msgstr "Персоналізований"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "Увімкнути інтеграцію з BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"Працює в парі з програмою BudsLink, яка виконується у фоні та надає "
+"додаткові можливості для підтримуваних навушників"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "Вимкнути служби Google Fast Pair"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"Деякі пристрої підтримують Google Fast Pair, але не повідомляють рівень "
+"заряду. Вимкніть виявлення GFPS, щоб натомість отримувати заряд через BlueZ."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "Приховати з фонових програм"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "Приховати BudsLink зі списку фонових програм GNOME"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "Стан встановлення"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "Стан встановлення BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "BudsLink на Flathub"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "Документація BudsLink"
+
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
+msgid "Device"
+msgstr "Пристрій"
+
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "Конфігурація по пристроях"
+
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr ""
+"Примітка: Загальні налаштування мають перевагу над налаштуваннями для "
+"конкретного пристрою"
+
+#: src/bluetooth/ui/device.ui:13
+msgid "No Bluetooth device paired!"
+msgstr "Пристрій Bluetooth не з'єднано!"
+
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "Експериментально"
+
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "Налаштування служби заряду акумулятора (BAS)"
+
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "Увімкнути звітування про обслуговування батареї GATT"
+
+#: src/bluetooth/ui/gattBas.ui:23
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr ""
+"Показати рівень заряду батареї для Bluetooth-пристроїв за допомогою GATT "
+"Battery Service (BAS)."
+
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "Сумісні пристрої не з'єднано!"
+
+#: src/bluetooth/ui/indicator.ui:9
+msgid "Bluetooth System Indicator Settings"
+msgstr "Параметри системного індикатору Bluetooth"
+
+#: src/bluetooth/ui/indicator.ui:12
+msgid "Bluetooth Connection Status Indicator"
+msgstr "Індикатор стану з'єднання Bluetooth"
+
+#: src/bluetooth/ui/indicator.ui:13
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+"Умовно приховується: Показується лише тоді, коли немає інших індикаторів, "
+"пов'язаних з Bluetooth"
+
+#: src/bluetooth/ui/indicator.ui:27
+msgid "Battery Indicator Settings"
+msgstr "Параметри індикатора заряду"
+
+#: src/bluetooth/ui/indicator.ui:30
+msgid "Choose Indicator mode"
+msgstr "Вибрати режим індикатора"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:31
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+"Вимкнено: без індикатора заряду.\n"
+"Системний індикатор: піктограма батареї на верхній панелі.\n"
+"Кнопка на панелі: піктограма батареї з меню."
+
+#: src/bluetooth/ui/indicator.ui:45
+msgid "Panel Button Mode"
+msgstr "Режим Кнопки Панелі"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:48
+msgid "Panel button indicator mode."
+msgstr "Режим індикатора у вигляді кнопки на панелі."
+
+#: src/bluetooth/ui/indicator.ui:49
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr ""
+"Увімкнено: Показувати один обраний пристрій. Вимкнено: Показати всі пристрої"
+
+#: src/bluetooth/ui/indicator.ui:56
+msgid "Indicator Settings"
+msgstr "Параметри індикатора"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:59
+msgid "Show Multiple Battery Indicators per Device"
+msgstr "Кілька індикаторів заряду для пристрою"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:60
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+"Для пристроїв з кількома батареями: якщо увімкнено, для кожної батареї "
+"показується окремий індикатор. Якщо вимкнено, показується один індикатор із "
+"найнижчим рівнем заряду пристрою."
+
+#: src/bluetooth/ui/indicator.ui:67
+msgid "Show Popup on Hover"
+msgstr "Показати попап при наведенні"
+
+#: src/bluetooth/ui/indicator.ui:70
+msgid "Show Detailed Info on Hover"
+msgstr "Показати детальну інформацію при наведенні"
+
+#: src/bluetooth/ui/indicator.ui:71
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+"Показує спливаюче вікно з інформацією про батарею та елементами керування, "
+"коли вказівник миші наводиться на індикатор для налаштування затримки"
+
+#: src/bluetooth/ui/indicator.ui:76
+msgid "Hover Activation Delay"
+msgstr "Затримка активації при наведенні"
+
+#: src/bluetooth/ui/indicator.ui:77
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+"Вкажіть кількість секунд, протягом яких миша має бути наведена на індикатор, "
+"перш ніж відобразиться детальна інформація."
+
+#: src/bluetooth/ui/indicator.ui:95
+msgid "Tooltips"
+msgstr "Підказки"
+
+#: src/bluetooth/ui/indicator.ui:98
+msgid "Enable tooltips"
+msgstr "Увімкнути підказки"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:99
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr "Показувати підказки при наведенні на кнопки без підписів"
+
+#: src/bluetooth/ui/indicator.ui:107
+msgid "Default Behaviour"
+msgstr "Поведінка за замовчуванням"
+
+#: src/bluetooth/ui/indicator.ui:108
+msgid "Hide Always"
+msgstr "Приховувати завжди"
+
+#: src/bluetooth/ui/indicator.ui:109
+msgid "Hide Conditionally"
+msgstr "Приховати умовно"
+
+#: src/bluetooth/ui/indicator.ui:114
+msgid "Off"
+msgstr "Вимкнено"
+
+#: src/bluetooth/ui/indicator.ui:115
+msgid "System Tray"
+msgstr "Системний Трей"
+
+#: src/bluetooth/ui/indicator.ui:116
+msgid "Panel Button"
+msgstr "Кнопка Панелі"
+
+#: src/bluetooth/ui/quickSettings.ui:9
+msgid "Note!"
+msgstr "Примітка!"
+
+#: src/bluetooth/ui/quickSettings.ui:17
+msgid "Quick Menu Settings"
+msgstr "Налаштування швидкого меню"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:20
+msgid "Modify Bluetooth device menu"
+msgstr "Змінити меню пристроїв Bluetooth"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:21
+msgid "Add battery information and device controls to the menu"
+msgstr "Додати до меню відомості про заряд і керування пристроєм"
+
+#: src/bluetooth/ui/quickSettings.ui:26
+msgid "Enable popup submenu widget mode"
+msgstr "Увімкнути спливаюче підменю віджета"
+
+#: src/bluetooth/ui/quickSettings.ui:27
+msgid ""
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
+msgstr ""
+"Додає підменю, яке показує рівень заряду батареї та інші налаштування "
+"активного шумогасіння (ANC), якщо доступно"
+
+#: src/bluetooth/ui/quickSettings.ui:32
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Показати значок акумулятора для Bluetooth-пристроїв"
+
+#: src/bluetooth/ui/quickSettings.ui:33
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
+msgstr ""
+"Показує піктограму у спливаючому меню рівня заряду акумулятора Bluetooth-"
+"пристрою"
+
+#: src/bluetooth/ui/quickSettings.ui:38
+msgid "Show Bluetooth device battery percentage"
+msgstr "Показувати відсоток заряду батареї пристрою Bluetooth"
+
+#: src/bluetooth/ui/quickSettings.ui:39
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr "Показувати відсоток заряду батареї пристрою Bluetooth як текст"
+
+#: src/bluetooth/ui/quickSettings.ui:44
+msgid "Display battery level icon before text"
+msgstr "Відображувати піктограму заряду акумулятора перед текстом"
+
+#: src/bluetooth/ui/quickSettings.ui:45
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Міняє положення піктограми заряду батареї та відсотків"
+
+#: src/bluetooth/ui/quickSettings.ui:52
+msgid "Sort By History"
+msgstr "Сортувати за історією"
+
+#: src/bluetooth/ui/quickSettings.ui:55
+msgid "Sort devices by connection history"
+msgstr "Сортування пристроїв за історією з'єднань"
+
+#: src/bluetooth/ui/quickSettings.ui:56
+msgid ""
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
+msgstr ""
+"Увімкнути сортування пристроїв за історією з'єднань або вимкнути сортування "
+"за статусом з'єднання та псевдонімом"
+
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
 msgid "UPower"
 msgstr "UPower"
 
+#: src/bluetooth/ui/upowerDevices.ui:9
 msgid "Enable UPower Devices"
 msgstr "Увімкнути UPower пристрої"
 
+#: src/bluetooth/ui/upowerDevices.ui:12
 msgid "Enable indicator for UPower devices"
 msgstr "Увімкнути індикатор для UPower пристроїв"
 
+#: src/bluetooth/ui/upowerDevices.ui:13
 msgid ""
 "Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
 "report battery levels if supported by the kernel or third-party drivers. "
@@ -371,372 +805,68 @@ msgstr ""
 "ядром або сторонніми драйверами. Увімкніть цей параметр, щоб показувати стан "
 "заряду акумулятора у системному треї GNOME."
 
-msgid "Configuration by Device"
-msgstr "Конфігурація по пристроях"
-
-msgid "Note: General settings override device-specific settings"
-msgstr ""
-"Примітка: Загальні налаштування мають перевагу над налаштуваннями для "
-"конкретного пристрою"
-
+#: src/bluetooth/ui/upowerDevices.ui:24
 msgid "No compatible device found!"
 msgstr "Сумісний пристрій не знайдено!"
 
-msgid "Battery Widget Settings"
-msgstr "Параметри Віджету Батареї"
-
-msgid "Indicator Widget Settings"
-msgstr "Параметри віджета індикатора"
-
-msgid ""
-"Indicator Battery Widget Settings available only for System Tray mode or "
-"Panel Button mode with multiple indicators"
-msgstr ""
-
-msgid "Show icon only (Hide Bar/Dots)"
-msgstr "Показувати тільки іконку (Сховати індикатор/крапки)"
-
-msgid ""
-"Hides the battery level indicator on the icon. Pair with text percentage for "
-"battery information"
-msgstr ""
-
-msgid "Display battery percentage as text"
-msgstr "Показувати відсоток заряду батареї як текст"
-
-msgid "Displays battery percentage beside the Bluetooth device icon"
-msgstr ""
-"Показує відсоток заряду акумулятора поруч із піктограмою Bluetooth-пристрою"
-
-msgid "Battery Level Indicator Type"
-msgstr "Тип індикатора рівня заряду батареї"
-
-msgid "Dots offer better visibility"
-msgstr "Точки забезпечують кращу видимість"
-
-msgid "Battery Bar Position"
-msgstr "Розташування індикатора батареї"
-
-msgid "Choose where to display the battery bar relative to the device icon"
-msgstr "Виберіть, де показувати індикатор батареї відносно іконки пристрою"
-
-msgid "Device Icon Size"
-msgstr "Розмір значка пристрою"
-
-msgid ""
-"Adjust the size of the device icon displayed above the battery level "
-"indicator"
-msgstr ""
-"Налаштуйте розмір значка пристрою, що показується над індикатором рівня "
-"заряду акумулятора"
-
-msgid "Battery Indicator Color Scheme"
-msgstr "Колірна схема індикатора батареї"
-
-msgid "Choose color scheme for level bar/dots"
-msgstr "Виберіть колірну схему для рівня індикатора/точок"
-
-msgid "Circle Widget Settings"
-msgstr "Налаштування кругового віджета"
-
-msgid "Circle Widget Color Scheme"
-msgstr "Колірна схема кругового віджета"
-
-msgid "Choose color scheme for battery circle widget"
-msgstr "Виберіть колірну схему для віджета кола батареї"
-
-msgid "Battery Level Bar"
-msgstr "Індикатор заряду батареї"
-
-msgid "Battery Level Dot"
-msgstr "Рівень заряду батареї точкою"
-
-msgid "Below"
-msgstr "Знизу"
-
-msgid "Symbolic"
-msgstr "Символьний"
-
-msgid "Colored"
-msgstr "Кольоровий"
-
-msgid "Customized"
-msgstr "Персоналізований"
-
-msgid "Device"
-msgstr "Пристрій"
-
-msgid "No Bluetooth device paired!"
-msgstr "Пристрій Bluetooth не з'єднано!"
-
-msgid "About"
-msgstr "Про застосунок"
-
-msgid "Read me"
-msgstr "Прочитай мене"
-
-msgid "Report an Issue"
-msgstr "Повідомити про проблему"
-
-msgid "Translations"
-msgstr "Переклади"
-
-msgid "View sources on Github"
-msgstr "Переглянути вихідні коди на Github"
-
-msgid "Legal"
-msgstr "Юридичні відомості"
-
-msgid "Weblate"
-msgstr "Weblate"
-
-msgid "Online Tutorials"
-msgstr "Посібники онлайн"
-
-msgid "Note!"
-msgstr "Примітка!"
-
-msgid "Quick Menu Settings"
-msgstr "Налаштування швидкого меню"
-
-msgid "Modify Bluetooth device menu"
-msgstr ""
-
-msgid "Add battery information and device controls to the menu"
-msgstr ""
-
-msgid "Enable popup submenu widget mode"
-msgstr "Увімкнути спливаюче підменю віджета"
-
-msgid ""
-"Adds a submenu that displays battery levels and other controls (ANC) if "
-"available"
-msgstr ""
-"Додає підменю, яке показує рівень заряду батареї та інші налаштування "
-"активного шумогасіння (ANC), якщо доступно"
-
-msgid "Show battery icon for Bluetooth devices"
-msgstr "Показати значок акумулятора для Bluetooth-пристроїв"
-
-msgid "Displays an icon in the popup menu for Bluetooth device battery level"
-msgstr ""
-"Показує піктограму у спливаючому меню рівня заряду акумулятора Bluetooth-"
-"пристрою"
-
-msgid "Show Bluetooth device battery percentage"
-msgstr "Показувати відсоток заряду батареї пристрою Bluetooth"
-
-msgid "Displays Bluetooth device battery level percentage in text"
-msgstr "Показувати відсоток заряду батареї пристрою Bluetooth як текст"
-
-msgid "Display battery level icon before text"
-msgstr "Відображувати піктограму заряду акумулятора перед текстом"
-
-msgid "Swaps position of battery level icon and percentage text"
-msgstr "Міняє положення піктограми заряду батареї та відсотків"
-
-msgid "Sort By History"
-msgstr "Сортувати за історією"
-
-msgid "Sort devices by connection history"
-msgstr "Сортування пристроїв за історією з'єднань"
-
-msgid ""
-"Enable to sort devices by connection history, or disable to sort by "
-"connection status and alias"
-msgstr ""
-"Увімкнути сортування пристроїв за історією з'єднань або вимкнути сортування "
-"за статусом з'єднання та псевдонімом"
-
-msgid "Bluetooth System Indicator Settings"
-msgstr "Параметри системного індикатору Bluetooth"
-
-msgid "Bluetooth Connection Status Indicator"
-msgstr "Індикатор стану з'єднання Bluetooth"
-
-msgid ""
-"Hide conditionally: Displayed only when no other bluetooth related "
-"indicators are present"
-msgstr ""
-"Умовно приховується: Показується лише тоді, коли немає інших індикаторів, "
-"пов'язаних з Bluetooth"
-
-msgid "Battery Indicator Settings"
-msgstr "Параметри індикатора заряду"
-
-msgid "Choose Indicator mode"
-msgstr "Вибрати режим індикатора"
-
-msgid ""
-"Off: No battery indicator.\n"
-"System Indicator: Battery icon in top bar.\n"
-"Panel Button: Battery icon with menu."
-msgstr ""
-
-msgid "Panel Button Mode"
-msgstr "Режим Кнопки Панелі"
-
-msgid "Panel button indicator mode."
-msgstr ""
-
-msgid "On: Show one selected device. Off: Show all devices"
-msgstr ""
-"Увімкнено: Показувати один обраний пристрій. Вимкнено: Показати всі пристрої"
-
-msgid "Indicator Settings"
-msgstr "Параметри індикатора"
-
-msgid "Show Multiple Battery Indicators per Device"
-msgstr ""
-
-msgid ""
-"For devices with multiple batteries, when enabled, shows a separate "
-"indicator for each battery. When disabled, shows a single indicator "
-"representing the most critical (lowest) battery level of the device."
-msgstr ""
-
-msgid "Show Popup on Hover"
-msgstr "Показати попап при наведенні"
-
-msgid "Show Detailed Info on Hover"
-msgstr "Показати детальну інформацію при наведенні"
-
-msgid ""
-"Displays a popup with battery info and controls when the mouse pointer "
-"hovers over the indicator for a custom delay"
-msgstr ""
-"Показує спливаюче вікно з інформацією про батарею та елементами керування, "
-"коли вказівник миші наводиться на індикатор для налаштування затримки"
-
-msgid "Hover Activation Delay"
-msgstr "Затримка активації при наведенні"
-
-msgid ""
-"Specify the number of seconds the mouse must hover over the indicator before "
-"detailed information is displayed."
-msgstr ""
-"Вкажіть кількість секунд, протягом яких миша має бути наведена на індикатор, "
-"перш ніж відобразиться детальна інформація."
-
-msgid "Tooltips"
-msgstr "Підказки"
-
-msgid "Enable tooltips"
-msgstr "Увімкнути підказки"
-
-msgid "Show tooltips when hovering over unlabeled buttons"
-msgstr ""
-
-msgid "Default Behaviour"
-msgstr "Поведінка за замовчуванням"
-
-msgid "Hide Always"
-msgstr "Приховувати завжди"
-
-msgid "Hide Conditionally"
-msgstr "Приховати умовно"
-
-msgid "Off"
-msgstr "Вимкнено"
-
-msgid "System Tray"
-msgstr "Системний Трей"
-
-msgid "Panel Button"
-msgstr "Кнопка Панелі"
-
 # Machine translation, not reviewed.
-msgid "BudsLink Companion"
-msgstr "BudsLink Companion"
-
-msgid "Enable BudsLink integration"
-msgstr ""
-
-msgid ""
-"Acts as a Companion with the BudsLink app, which runs in the background to "
-"provide additional features for supported headphones and earbuds"
-msgstr ""
-
-msgid "Hide from Background Apps"
-msgstr ""
-
-msgid "Hide BudsLink from the GNOME Background Apps list"
-msgstr ""
-
-msgid "Installation Status"
-msgstr ""
-
-msgid "BudsLink Installation Status"
-msgstr ""
-
-msgid "BudsLink on Flathub"
-msgstr ""
-
-msgid "BudsLink Documentation"
-msgstr ""
-
-msgid "Experimental"
-msgstr "Експериментально"
-
-msgid "Battery Service (BAS) Settings"
-msgstr "Налаштування служби заряду акумулятора (BAS)"
-
-msgid "Enable GATT Battery Service Reporting"
-msgstr "Увімкнути звітування про обслуговування батареї GATT"
-
-msgid ""
-"Display battery levels for Bluetooth devices using the GATT Battery Service "
-"(BAS)."
-msgstr ""
-"Показати рівень заряду батареї для Bluetooth-пристроїв за допомогою GATT "
-"Battery Service (BAS)."
-
-msgid "No compatible device paired!"
-msgstr "Сумісні пристрої не з'єднано!"
-
-# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
 msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
 msgstr ""
 "Піктограми лотка. Автори: Jonas Kümmerlin, Marco Trevisan та багато інших"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
 msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Рівні заряду Bluetooth-пристроїв. Автори: maniacx та учасники проєкту"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
 msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
 msgstr ""
 "Приховування панелі. Автори: Thomas Vogt, Mathieu Lutfy та учасники проєкту"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
 msgid "The idea of the see-through bar. By Enrico Sorio"
 msgstr "Ідея прозорої панелі. Автор: Enrico Sorio"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
 msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
 msgstr "Елементи цього вікна параметрів, узяті з Tare Dock. Автор: NarkAgni"
 
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "Про застосунок"
+
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:79
 msgid "Links"
 msgstr "Посилання"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:82
 msgid "GitHub Repository"
 msgstr "Репозиторій на GitHub"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:89
 msgid "Credits"
 msgstr "Подяки"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
 msgid "Tare Topbar joins the work of these projects into one extension"
 msgstr "Tare Topbar об'єднує роботу цих проєктів в одному розширенні"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:98
 msgid "Disclaimer"
 msgstr "Відмова від відповідальності"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
 msgid ""
 "Tare Topbar is an independent open-source project. The projects above do not "
 "support it: report problems with Tare Topbar to Tare Topbar."
@@ -745,6 +875,7 @@ msgstr ""
 "його не підтримують: повідомляйте про проблеми Tare Topbar до Tare Topbar."
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
 msgid ""
 "A see-through top bar that hides, with tray icons and Bluetooth battery "
 "levels"
@@ -753,219 +884,333 @@ msgstr ""
 "Bluetooth-пристроїв"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "Groups"
 msgstr "Групи"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "The bar is clear, with a background behind each group of items"
 msgstr "Панель прозора, а за кожною групою елементів є тло"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "Whole Bar"
 msgstr "Уся панель"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "The bar is tinted from edge to edge"
 msgstr "Панель забарвлена від краю до краю"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
 msgid "Look"
 msgstr "Вигляд"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
 msgid "See-Through Top Bar"
 msgstr "Прозора верхня панель"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
 msgid "The wallpaper shows through, behind the items or behind the whole bar"
 msgstr "Шпалери просвічують за елементами або за всією панеллю"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
 msgid "Background"
 msgstr "Тло"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
 msgid "Behind"
 msgstr "Де тло"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
 msgid "Match What Is Behind"
 msgstr "Підлаштовуватися під те, що позаду"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
 msgid ""
 "The background takes the main colour of the window or wallpaper behind it"
 msgstr "Тло бере основний колір вікна або шпалер, що за ним"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
 msgid "Colour"
 msgstr "Колір"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
 msgid "Black suits most wallpapers"
 msgstr "Чорний пасує до більшості шпалер"
 
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "Непрозорість"
+
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
 msgid "0% shows only the wallpaper, 100% is a solid colour"
 msgstr "0% — видно лише шпалери, 100% — суцільний колір"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
 msgid "Corner Radius"
 msgstr "Радіус кутів"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
 msgid "Windows"
 msgstr "Вікна"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
 msgid "Fill the Bar Under Windows"
 msgstr "Заповнювати панель біля вікон"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
 msgid "When a window reaches the bar, such as a maximized one"
 msgstr "Коли вікно сягає панелі, наприклад розгорнуте"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
 msgid "Opacity Under Windows"
 msgstr "Непрозорість біля вікон"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
 msgid "Overview"
 msgstr "Огляд"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
 msgid "Same Look in the Overview"
 msgstr "Такий самий вигляд в огляді"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
 msgid "Off: the overview shows the bar the way GNOME draws it there"
 msgstr "Вимк.: в огляді панель виглядає так, як її малює GNOME"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
 msgid "Battery levels in the Bluetooth menu of Quick Settings"
 msgstr "Рівні заряду в меню Bluetooth швидких параметрів"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
 msgid "Battery levels in the bar"
 msgstr "Рівні заряду на панелі"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
 msgid "Shape, size and colours of the battery icons"
 msgstr "Форма, розмір і кольори піктограм батареї"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
 msgid "Choose the icon of each paired device, or leave one out"
 msgstr "Виберіть піктограму для кожного спареного пристрою або вилучіть якийсь"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
 msgid "Mice, keyboards and controllers that report their battery to the system"
 msgstr "Миші, клавіатури та геймпади, які повідомляють системі про заряд"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
 msgid "Devices that report their battery over Bluetooth Low Energy"
 msgstr "Пристрої, які повідомляють про заряд через Bluetooth Low Energy"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
 msgid "Earbuds with a level for each bud and the case"
 msgstr "Навушники з окремим рівнем для кожного навушника та футляра"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
 msgid "Bluetooth Battery Levels"
 msgstr "Рівні заряду Bluetooth-пристроїв"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
 msgid "See how much battery your headphones, mouse or keyboard have left"
 msgstr "Дізнайтеся, скільки заряду лишилося у навушників, миші чи клавіатури"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
 msgid "Devices"
 msgstr "Пристрої"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
 msgid "Stays"
 msgstr "Не ховається"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
 msgid "Hiding"
 msgstr "Сховати"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
 msgid "Hide the Top Bar"
 msgstr "Приховувати верхню панель"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
 msgid "The bar slides away and gives its space to your windows"
 msgstr "Панель від'їжджає і віддає своє місце вікнам"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
 msgid "When the bar steps out of the way"
 msgstr "Коли панель поступається місцем"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "Ховати панель, лише коли її місце займає вікно"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
 msgid "Off: the bar is always hidden"
 msgstr "Вимк.: панель завжди прихована"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "Лише коли місце займає активне вікно"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "Screen Edge"
 msgstr "Край екрана"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "What brings the bar back"
 msgstr "Що повертає панель"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Показувати панель, коли миша наближається до краю екрана"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "У цьому разі показувати панель і в повноекранному режимі"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "У цьому разі показувати також огляд"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
 msgid "Edge Push"
 msgstr "Натиск на край"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
 msgid "How hard the pointer has to push against the edge"
 msgstr "Наскільки сильно вказівник має тиснути на край"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
 msgid "Edge Push Time"
 msgstr "Час натиску"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
 msgid "The push has to happen within this time"
 msgstr "Натиск має статися протягом цього часу"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Залишати гарячий кут чутливим, навіть коли панель прихована"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "Показувати панель в огляді"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "Зберігати заокруглені кути, коли верхню панель приховано"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
 msgid "For themes that draw rounded screen corners under the bar"
 msgstr "Для тем, які малюють заокруглені кути екрана під панеллю"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "Анімація"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
 msgid "Slide at the Screen Edge"
 msgstr "Зсув біля краю екрана"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
 msgid "Slide for the Overview"
 msgstr "Зсув для огляду"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "Комбінації клавіш"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "Show the Bar"
 msgstr "Показати панель"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "A key combination that brings the bar back"
 msgstr "Комбінація клавіш, яка повертає панель"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
 msgid "Hides Again After"
 msgstr "Знову ховається через"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Повторне натискання комбінації знову ховає панель"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
 msgid "Turn It Off"
 msgstr "Вимкнути"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
 msgid "%s is still on"
 msgstr "Розширення «%s» досі ввімкнено"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
 msgid ""
 "It does the same job, so this part of Tare Topbar waits until you turn it off"
 msgstr ""
@@ -973,14 +1218,17 @@ msgstr ""
 "вимкнете"
 
 # Machine translation, not reviewed.
+#: src/prefs/ResetButtons.js:45
 msgid "Reset all in this group"
 msgstr "Скинути все в цій групі"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:38
 msgid "Set Shortcut"
 msgstr "Задати комбінацію клавіш"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
 msgid ""
 "Press a key combination, e.g. Super+Alt+T\n"
 "Esc cancels, Backspace clears"
@@ -989,116 +1237,117 @@ msgstr ""
 "Esc — скасувати, Backspace — очистити"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:92
 msgid "None"
 msgstr "Немає"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
 msgid "Remove shortcut"
 msgstr "Вилучити комбінацію клавіш"
 
+#: src/prefs/TrayPage.js:24
+msgid "Center"
+msgstr "По центру"
+
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
 msgid "Automatic"
 msgstr "Автоматично"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
 msgid "Tray"
 msgstr "Лоток"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
 msgid "Tray Icons"
 msgstr "Піктограми лотка"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
 msgid "Apps that keep running in the background show their icon in the bar"
 msgstr "Програми, які працюють у тлі, показують свою піктограму на панелі"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:44
 msgid "Icons"
 msgstr "Піктограми"
 
 # Machine translation, not reviewed.
-msgid "Icon Look"
-msgstr "Вигляд піктограм"
-
-# Machine translation, not reviewed.
-msgid "100% makes every icon grey"
-msgstr "100% робить усі піктограми сірими"
-
-# Machine translation, not reviewed.
-msgid "Give the tray icon of an app another icon"
-msgstr "Замініть піктограму програми в лотку на іншу"
-
-# Machine translation, not reviewed.
-msgid "Only hide panel when a window takes the space"
-msgstr "Ховати панель, лише коли її місце займає вікно"
-
-# Machine translation, not reviewed.
-msgid "Only when the active window takes the space"
-msgstr "Лише коли місце займає активне вікно"
-
-# Machine translation, not reviewed.
-msgid "Show panel when mouse approaches edge of the screen"
-msgstr "Показувати панель, коли миша наближається до краю екрана"
-
-# Machine translation, not reviewed.
-msgid "In the above case, also show panel when fullscreen"
-msgstr "У цьому разі показувати панель і в повноекранному режимі"
-
-# Machine translation, not reviewed.
-msgid "In the above case show overview, too"
-msgstr "У цьому разі показувати також огляд"
-
-# Machine translation, not reviewed.
-msgid "Keep hot corner sensitive, even in hidden state"
-msgstr "Залишати гарячий кут чутливим, навіть коли панель прихована"
-
-# Machine translation, not reviewed.
-msgid "Show panel in overview"
-msgstr "Показувати панель в огляді"
-
-# Machine translation, not reviewed.
-msgid "Keep round corners when top bar is hidden"
-msgstr "Зберігати заокруглені кути, коли верхню панель приховано"
-
-# Machine translation, not reviewed.
-msgid "Animation"
-msgstr "Анімація"
-
-# Machine translation, not reviewed.
-msgid "Keyboard shortcuts"
-msgstr "Комбінації клавіш"
-
-# Machine translation, not reviewed.
-msgid "Pressing the shortcut again rehides the panel"
-msgstr "Повторне натискання комбінації знову ховає панель"
-
-# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:46
 msgid "Tray Horizontal Alignment"
 msgstr "Горизонтальне вирівнювання лотка"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Compact Mode"
 msgstr "Компактний режим"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Puts tray indicators closer together"
 msgstr "Розташовує піктограми лотка ближче одна до одної"
 
+#: src/prefs/TrayPage.js:50
+msgid "Enable Legacy Tray Icons support"
+msgstr "Увімкнути підтримку застарілих піктограм лотка"
+
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Add X11 legacy tray icons to the panel area"
 msgstr "Додає застарілі піктограми лотка X11 на панель"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "Вигляд піктограм"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:54
 msgid "Icon Size"
 msgstr "Розмір піктограм"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:58
 msgid "Desaturation"
 msgstr "Знебарвлення"
 
 # Machine translation, not reviewed.
-msgid "Charging"
-msgstr "Заряджання"
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "100% робить усі піктограми сірими"
+
+#: src/prefs/TrayPage.js:60
+msgid "Brightness"
+msgstr "Яскравість"
+
+#: src/prefs/TrayPage.js:62
+msgid "Contrast"
+msgstr "Контраст"
+
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
+msgid "Custom Icons"
+msgstr "Спец. піктограми"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "Замініть піктограму програми в лотку на іншу"
+
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "ID індикатора"
+
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "Назва піктограми"
+
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "Назва піктограми уваги"
 
 #~ msgid "Reported from enhanced device service"
 #~ msgstr "Звітовано з розширеної служби пристрою"

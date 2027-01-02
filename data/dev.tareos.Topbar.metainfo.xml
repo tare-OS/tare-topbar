@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What Tare Store says of this extension. Tare's package puts it in /usr/share/metainfo. -->
+<component type="desktop-application">
+  <id>dev.tareos.Topbar</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Tare Topbar</name>
+  <summary>Tray icons and a see-through top bar</summary>
+  <description>
+    <p>Tare Topbar is the top bar of Tare’s desktop. It changes GNOME’s own bar in four ways, and you can switch each of them off.</p>
+    <p>The bar can be see-through or take the colour of what is behind it, and it can hide when a window needs the space. It shows the tray icons of apps, and how much battery your Bluetooth devices have left.</p>
+    <p>It is an extension of GNOME Shell, for every account of this computer. After you install or uninstall it, log out and back in to see the change. To do without it in your account alone, switch it off in Extension Manager.</p>
+    <p>Tare Topbar has code of AppIndicator and KStatusNotifierItem Support, Bluetooth Battery Meter and Hide Top Bar, whose authors did not make it and do not support it.</p>
+  </description>
+  <launchable type="desktop-id">dev.tareos.Topbar.desktop</launchable>
+  <icon type="stock">dev.tareos.Topbar</icon>
+  <categories>
+    <category>Settings</category>
+    <category>DesktopSettings</category>
+  </categories>
+  <screenshots>
+    <screenshot type="default">
+      <caption>The see-through top bar, with the tray icons of two apps</caption>
+      <image type="source" width="1600" height="900">https://raw.githubusercontent.com/tare-OS/tare-topbar/main/media/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <developer id="dev.tareos">
+    <name>Tare</name>
+  </developer>
+  <url type="homepage">https://github.com/tare-OS/tare-topbar</url>
+  <url type="bugtracker">https://github.com/tare-OS/tare-topbar/issues</url>
+  <url type="vcs-browser">https://github.com/tare-OS/tare-topbar</url>
+  <content_rating type="oars-1.1"/>
+</component>

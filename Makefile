@@ -1,6 +1,6 @@
 # Checks, tests, installs and packs Tare Topbar. Run "make" to list the targets.
-# Needs: glib-compile-schemas and msgfmt (check, build, install, pack), shellcheck and shfmt (check),
-#        gjs (test), zip (pack), gnome-shell (try)
+# Needs: glib-compile-schemas and msgfmt (check, build, install, pack), shellcheck, shfmt, appstreamcli and desktop-file-validate (check),
+#        gjs (check, test), zip (pack), gnome-shell (try), xgettext and msgmerge (mergepo)
 
 SHELL := bash
 .SHELLFLAGS := -euo pipefail -c
@@ -13,16 +13,26 @@ STAGE := build/$(UUID)
 ZIP := build/$(UUID).zip
 
 # Everything that ships, besides the stylesheet, the schemas and the compiled translations.
-SHIPPED := metadata.json extension.js prefs.js src icons LICENSE NOTICE
+SHIPPED := metadata.json extension.js prefs.js src icons data LICENSE NOTICE
 
 # The shell loads one stylesheet. The Bluetooth part brings its own, which the build adds to ours.
 STYLESHEETS := stylesheet.css src/bluetooth/stylesheet.css
+
+# What has text to translate: everything that ships and can name one. Sorted, so that the template keeps its order.
+POT_FILE := po/$(UUID).pot
+PO_FILES := $(wildcard po/*.po)
+TRANSLATABLE := extension.js prefs.js $(sort $(shell find src -name '*.js' -o -name '*.ui'))
+
+# The calls that look a text up in our own domain. The first, empty one drops the names xgettext knows by itself:
+# dgettext and dngettext are among them, and the Bluetooth part uses those for texts that GNOME Shell translates.
+KEYWORDS := --keyword --keyword=_ --keyword=gettext --keyword=ngettext:1,2 \
+	--keyword=pgettext:1c,2 --keyword=npgettext:1c,2,3
 
 SCRIPTS := tools/vendor.sh tools/merge-translations.sh tools/try.sh $(wildcard tools/try/*.sh) \
 	.github/scripts/install-build-tools.sh .github/scripts/stamp-version.sh
 
 .DEFAULT_GOAL := help
-.PHONY: help check test try install uninstall pack clean build
+.PHONY: help check test try install uninstall pack mergepo clean build
 
 # Quiet by default: a target prints what it is doing and a ✓ or ✗ for each step.
 # "make V=1 <target>" also shows every command, and "make V=1 test" names every test.
@@ -51,7 +61,11 @@ step = trap 'printf "%b\n" "   $(RED)✗$(RESET) $(1)" >&2' ERR; \
 
 # The package that has a tool, where the two are not named alike.
 package_msgfmt := gettext
+package_xgettext := gettext
+package_msgmerge := gettext
 package_glib-compile-schemas := libglib2.0-bin
+package_appstreamcli := appstream
+package_desktop-file-validate := desktop-file-utils
 
 # need-<tool> stops with the package to install when the tool is missing.
 # A target lists these first, so that a missing tool is reported before any work is done.
@@ -61,11 +75,15 @@ need-%:
 help: ## List the targets
 	@awk -F ':.*## ' '/^[a-z]+:.*## / { printf "  make %-10s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
 
-check: need-glib-compile-schemas need-msgfmt need-shellcheck need-shfmt ## Check the schemas, the translations and the scripts
+check: need-glib-compile-schemas need-msgfmt need-shellcheck need-shfmt need-appstreamcli need-desktop-file-validate need-gjs ## Check the imports, the schemas, the translations, the scripts and what the store reads
 	@$(SAY) "$(CYAN)🔎 Checking...$(RESET)"
+	$(call step,Library check,gjs -m tests/lint-libraries.js)
+	$(call step,Import boundaries,gjs -m tests/lint-imports.js)
 	$(call step,Schemas,glib-compile-schemas --strict --dry-run schemas)
 	$(call step,Translations,for po in po/*.po; do msgfmt --check-format -o /dev/null "$$po"; done)
 	$(call step,Scripts,shellcheck $(SCRIPTS) && shfmt -d $(SCRIPTS))
+	$(call step,Store description,appstreamcli validate --no-net data/*.metainfo.xml)
+	$(call step,Launcher,desktop-file-validate data/*.desktop)
 
 test: need-gjs ## Run the unit tests
 	@$(SAY) "$(CYAN)🧪 Running the unit tests...$(RESET)"
@@ -104,6 +122,12 @@ pack: need-zip check test build ## Run the checks and the tests, then build the 
 	$(call step,Remove the previous zip,$(RM) $(ZIP))
 	$(call step,Zip the build,cd $(STAGE) && zip -qr ../$(UUID).zip .)
 	@$(SAY) "$(GREEN)✅ Packed $(ZIP)$(RESET)"
+
+# A text that changed loses its translation instead of keeping one that may no longer be true.
+mergepo: need-xgettext need-msgmerge ## Write the translation template from the source, then update the translations
+	@$(SAY) "$(CYAN)🌍 Updating the translations...$(RESET)"
+	$(call step,Write $(POT_FILE),xgettext $(KEYWORDS) --from-code=UTF-8 --package-name=$(UUID) -o $(POT_FILE) $(TRANSLATABLE))
+	$(call step,Update the languages,for po in $(PO_FILES); do msgmerge --quiet --no-fuzzy-matching --backup=none --update "$$po" $(POT_FILE); done)
 
 clean: ## Remove build files
 	@$(SAY) "$(CYAN)🧹 Cleaning...$(RESET)"

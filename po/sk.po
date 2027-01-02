@@ -7,221 +7,68 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tare-topbar\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2021-09-27 20:43+0200\n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
 "PO-Revision-Date: 2022-04-09 12:26+0200\n"
+"Last-Translator: Jose Riha <jose1711@gmail.com>\n"
 "Language-Team: \n"
+"Language: sk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.0\n"
-"Last-Translator: Jose Riha <jose1711@gmail.com>\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"Language: sk\n"
 
-msgid "Opacity (min: 0, max: 255)"
-msgstr "Krytie (min: 0, max: 255)"
-
-msgid "Desaturation (min: 0.0, max: 1.0)"
-msgstr "Odfarbenie (min: 0.0, max: 1.0)"
-
-msgid "Brightness (min: -1.0, max: 1.0)"
-msgstr "Jas (min: -1.0, max: 1.0)"
-
-msgid "Contrast (min: -1.0, max: 1.0)"
-msgstr "Kontrast (min: -1.0, max: 1.0)"
-
-msgid "Icon size (min: 0, max: 96)"
-msgstr "Veľkosť ikon (min: 0, max: 96)"
-
-msgid "Tray horizontal alignment"
-msgstr "Vodorovné zarovnanie lišty"
-
-msgid "Center"
-msgstr "V strede"
-
-msgid "Left"
-msgstr "Vľavo"
-
-msgid "Right"
-msgstr "Vpravo"
-
-msgid "Indicator ID"
-msgstr "ID"
-
-msgid "Icon Name"
-msgstr "Názov ikony"
-
-msgid "Attention Icon Name"
-msgstr "Názov ikony s upozornením"
-
-msgid "Preferences"
-msgstr "Predvoľby"
-
-msgid "Custom Icons"
-msgstr "Vlastné ikony"
-
-msgid "Saturation"
-msgstr "Sýtosť"
-
-msgid "Brightness"
-msgstr "Jas"
-
-msgid "Contrast"
-msgstr "Kontrast"
-
-msgid "Opacity"
-msgstr "Krytie"
-
-msgid "Icon size"
-msgstr "Veľkosť ikony"
-
-msgid "Icon size in pixel"
-msgstr "Veľkosť ikony v pixeloch"
-
-msgid "Icon spacing"
-msgstr "Rozstupy medzi ikonami"
-
-msgid "Icon spacing within the tray"
-msgstr "Rozstupy medzi ikonami na lište"
-
-msgid "Position in tray"
-msgstr "Umiestnenie na lište"
-
-msgid "Set where the Icon tray should appear in Gnome tray"
-msgstr "Nastavte, kde na lište sa má lišta ikon zobrazovať"
-
-msgid "Order in tray"
-msgstr "Poradie na lište"
-
-msgid "Set where the Icon tray should appear among other trays"
-msgstr "Nastavte, kde medzi ostatnými lištami sa má lišta ikon zobrazovať"
-
-msgid "Custom icons"
-msgstr "Vlastné ikony"
-
-msgid "Replace any icons with custom icons from themes"
-msgstr "Nahradiť ľubovoľné ikony vlastnými ikonami z motívov"
-
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
 msgid "Bluetooth Battery Meter"
 msgstr "Bluetooth Battery Meter"
 
-#, javascript-format
-msgid "%d Connected"
-msgid_plural "%d Connected"
-msgstr[0] "%d pripojený"
-msgstr[1] "%d pripojené"
-msgstr[2] "%d pripojených"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "Nabíja sa"
 
-msgid "Expand submenu"
-msgstr "Rozbaliť podponuku"
-
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
 msgid "Disconnect"
 msgstr "Odpojiť"
 
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
 msgid "Connect"
 msgstr "Pripojiť"
 
-#, javascript-format
-msgid "Disconnect %s"
-msgstr "Odpojiť %s"
-
-#, javascript-format
-msgid "Connect to %s"
-msgstr "Pripojiť k %s"
-
-msgid "Pin to panel"
-msgstr "Pripnúť na panel"
-
-msgid "Device settings"
-msgstr "Nastavenia zariadenia"
-
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
 msgid "Collapse submenu"
 msgstr "Zbaliť podponuku"
 
-msgid "Battery Status:"
-msgstr "Stav batérie:"
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "Rozbaliť podponuku"
 
-msgid "Reported"
-msgstr "Nahlásené"
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
+msgid "Pin to panel"
+msgstr "Pripnúť na panel"
 
-msgid "Not Available"
-msgstr "Nedostupné"
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
+msgid "Device settings"
+msgstr "Nastavenia zariadenia"
 
-msgid "Reported from Battery Service (BAS)"
-msgstr "Nahlásené zo služby Battery Service (BAS)"
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "Priradiť farbu pre %d – %d%%"
 
-msgid "Reported from BudsLink app"
-msgstr "Nahlásené z aplikácie BudsLink"
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "Nastaviť farbu pre rozsah úrovne batérie %d – %d%%"
 
-msgid "Icon"
-msgstr "Ikona"
-
-msgid "Select Icon"
-msgstr "Vybrať ikonu"
-
-msgid "Select the icon used for the indicator and quick menu"
-msgstr "Vyberte ikonu použitú pre indikátor a rýchlu ponuku"
-
-msgid "Icon can be configured in Battery Service (BAS) Settings"
-msgstr "Ikona sa dá nastaviť v nastaveniach služby Battery Service (BAS)"
-
-msgid "Go to Battery Service (BAS) Settings to change the icon"
-msgstr "Pre zmenu ikony prejdite do nastavení služby Battery Service (BAS)"
-
-msgid "Icon can be configured in the BudsLink app"
-msgstr "Ikona sa dá nastaviť v aplikácii BudsLink"
-
-msgid "Open the BudsLink app to change the icon"
-msgstr "Otvorte aplikáciu BudsLink a zmeňte ikonu"
-
-msgid "Quick Menu"
-msgstr "Rýchla ponuka"
-
-msgid "Display Battery Level"
-msgstr "Zobraziť úroveň batérie"
-
-msgid "Display battery level in the Bluetooth panel quick menu"
-msgstr "Zobraziť úroveň batérie v rýchlej ponuke Bluetooth panela"
-
-msgid "Indicator"
-msgstr "Indikátor"
-
-msgid "Configure Indicator"
-msgstr "Nastaviť indikátor"
-
-msgid "Choose how the indicator should behave"
-msgstr "Vyberte, ako sa má indikátor správať"
-
-msgid "Do not show Icon"
-msgstr "Nezobrazovať ikonu"
-
-msgid "Show Icon without Battery level"
-msgstr "Zobraziť ikonu bez úrovne batérie"
-
-msgid "Show Icon with Battery Level"
-msgstr "Zobraziť ikonu s úrovňou batérie"
-
-msgid "Hide Icon"
-msgstr "Skryť ikonu"
-
-msgid "Show Icon"
-msgstr "Zobraziť ikonu"
-
-msgid "Configure device."
-msgstr "Nastaviť zariadenie."
-
-msgid ""
-"Delete device information: The button is available after unpairing device"
-msgstr ""
-"Odstrániť informácie o zariadení: Tlačidlo je k dispozícii po zrušení "
-"spárovania zariadenia"
-
-msgid "(Removed)"
-msgstr "(Odstránené)"
-
-msgid "(Paired)"
-msgstr "(Spárované)"
-
+#: src/bluetooth/preferences/budslinkCompanion.js:58
 msgid ""
 "Install BudsLink from Flathub to monitor battery levels for multiple devices "
 "and access advanced controls such as noise control, equalizer, and gestures, "
@@ -231,56 +78,225 @@ msgstr ""
 "batérie viacerých zariadení a využívať pokročilé funkcie, ako je regulácia "
 "hluku, ekvalizér a gestá, ak ich dané zariadenie podporuje"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:62
 msgid "Currently supported earbuds and headbands are:"
 msgstr "Toto sú v súčasnosti podporované slúchadlá:"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:65
 msgid "AirPods"
 msgstr "AirPods"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:66
 msgid "Beats"
 msgstr "Beats"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:67
 msgid "Sony"
 msgstr "Sony"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:68
 msgid "Samsung Galaxy Buds"
 msgstr "Samsung Galaxy slúchadlá"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:69
 msgid "Nothing / CMF"
 msgstr "Nothing / CMF"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:70
 msgid "Bose"
 msgstr "Bose"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:71
 msgid "Sennheiser"
 msgstr "Sennheiser"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:72
 msgid "Redmi / Xiaomi"
 msgstr "Redmi / Xiaomi"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:78
 msgid "Installed"
 msgstr "Nainštalované"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:80
 msgid "Update Extension"
 msgstr "Aktualizovať rozšírenie"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:82
 msgid "Update BudsLink"
 msgstr "Aktualizovať BudsLink"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:84
 msgid "Not Installed"
 msgstr "Nenainštalované"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:88
 msgid "Refresh"
 msgstr "Obnoviť"
 
-#, javascript-format
-msgid "Assign color for %d – %d%%"
-msgstr "Priradiť farbu pre %d – %d%%"
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
+msgid "Battery Status:"
+msgstr "Stav batérie:"
 
-#, javascript-format
-msgid "Set color for the battery level range of %d – %d%%"
-msgstr "Nastaviť farbu pre rozsah úrovne batérie %d – %d%%"
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Reported"
+msgstr "Nahlásené"
 
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Not Available"
+msgstr "Nedostupné"
+
+#: src/bluetooth/preferences/device.js:55
+msgid "Reported from Battery Service (BAS)"
+msgstr "Nahlásené zo služby Battery Service (BAS)"
+
+#: src/bluetooth/preferences/device.js:57
+msgid "Reported from BudsLink app"
+msgstr "Nahlásené z aplikácie BudsLink"
+
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
+msgid "Icon"
+msgstr "Ikona"
+
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
+msgid "Select Icon"
+msgstr "Vybrať ikonu"
+
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "Vyberte ikonu použitú pre indikátor a rýchlu ponuku"
+
+#: src/bluetooth/preferences/device.js:76
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr "Ikona sa dá nastaviť v nastaveniach služby Battery Service (BAS)"
+
+#: src/bluetooth/preferences/device.js:77
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr "Pre zmenu ikony prejdite do nastavení služby Battery Service (BAS)"
+
+#: src/bluetooth/preferences/device.js:79
+msgid "Icon can be configured in the BudsLink app"
+msgstr "Ikona sa dá nastaviť v aplikácii BudsLink"
+
+#: src/bluetooth/preferences/device.js:80
+msgid "Open the BudsLink app to change the icon"
+msgstr "Otvorte aplikáciu BudsLink a zmeňte ikonu"
+
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
+msgid "Quick Menu"
+msgstr "Rýchla ponuka"
+
+#: src/bluetooth/preferences/device.js:145
+msgid "Display Battery Level"
+msgstr "Zobraziť úroveň batérie"
+
+#: src/bluetooth/preferences/device.js:146
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "Zobraziť úroveň batérie v rýchlej ponuke Bluetooth panela"
+
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
+msgid "Indicator"
+msgstr "Indikátor"
+
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
+msgid "Configure Indicator"
+msgstr "Nastaviť indikátor"
+
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
+msgid "Choose how the indicator should behave"
+msgstr "Vyberte, ako sa má indikátor správať"
+
+#: src/bluetooth/preferences/device.js:175
+msgid "Do not show Icon"
+msgstr "Nezobrazovať ikonu"
+
+#: src/bluetooth/preferences/device.js:176
+msgid "Show Icon without Battery level"
+msgstr "Zobraziť ikonu bez úrovne batérie"
+
+#: src/bluetooth/preferences/device.js:177
+msgid "Show Icon with Battery Level"
+msgstr "Zobraziť ikonu s úrovňou batérie"
+
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
+msgid "Hide Icon"
+msgstr "Skryť ikonu"
+
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
+msgid "Show Icon"
+msgstr "Zobraziť ikonu"
+
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
+msgid "Configure device."
+msgstr "Nastaviť zariadenie."
+
+#: src/bluetooth/preferences/device.js:243
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr ""
+"Odstrániť informácie o zariadení: Tlačidlo je k dispozícii po zrušení "
+"spárovania zariadenia"
+
+#: src/bluetooth/preferences/device.js:275
+msgid "(Removed)"
+msgstr "(Odstránené)"
+
+#: src/bluetooth/preferences/device.js:276
+msgid "(Paired)"
+msgstr "(Spárované)"
+
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "Jeden indikátor, Tlačidlo panela, Rýchla ponuka, Obal albumu"
+
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "Viaceré indikátory, kruhové miniaplikácie batérie"
+
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "Ikona "
+
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "Ikona batérie 1"
+
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "Ikona batérie 2"
+
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "Ikona batérie 3"
+
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "Služba batérie (BAS)"
+
+#: src/bluetooth/preferences/gattBas.js:188
+#, javascript-format
+msgid "The button is available after disabling %s mode"
+msgstr "Tlačidlo je dostupné po vypnutí režimu %s"
+
+#: src/bluetooth/preferences/quickSettings.js:78
 #, javascript-format
 msgid ""
 "Certain Bluetooth devices do not report battery level until Bluez's "
@@ -291,12 +307,15 @@ msgstr ""
 "povolené experimentálne funkcie Bluez. Podrobnosti nájdete v <a "
 "href=\"%s\">dokumentácii</a>."
 
+#: src/bluetooth/preferences/upowerDevices.js:101
 msgid "Alias"
 msgstr "Alias"
 
+#: src/bluetooth/preferences/upowerDevices.js:105
 msgid "Device Alias"
 msgstr "Prezývka zariadenia"
 
+#: src/bluetooth/preferences/upowerDevices.js:199
 msgid ""
 "Delete device information: The button is available after upower device are "
 "removed"
@@ -304,88 +323,23 @@ msgstr ""
 "Odstrániť informácie o zariadení: Tlačidlo je k dispozícii po odstránení "
 "zariadenia upower"
 
+#: src/bluetooth/preferences/upowerDevices.js:232
 msgid "(Offline)"
 msgstr "(Offline)"
 
+#: src/bluetooth/preferences/upowerDevices.js:233
 msgid "(Online)"
 msgstr "(Online)"
 
-msgid "GNU General Public License, version 3 or later"
-msgstr "GNU General Public License, verzia 3 alebo novšia"
-
-#, javascript-format
-msgid "© %s %s"
-msgstr "© %s %s"
-
-#, javascript-format
-msgid ""
-"This application comes with absolutely no warranty. See the <a "
-"href=\"%s\">%s</a> for details."
-msgstr ""
-"Na túto aplikáciu sa nevzťahuje žiadna záruka. Podrobnosti nájdete na "
-"stránke <a href=\"%s\">%s</a>."
-
-msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
-msgstr "Jeden indikátor, Tlačidlo panela, Rýchla ponuka, Obal albumu"
-
-msgid "Multiple Indicators, Circular Battery Widgets"
-msgstr "Viaceré indikátory, kruhové miniaplikácie batérie"
-
-msgid "Icon "
-msgstr "Ikona "
-
-msgid "Battery 1 Icon"
-msgstr "Ikona batérie 1"
-
-msgid "Battery 2 Icon"
-msgstr "Ikona batérie 2"
-
-msgid "Battery 3 Icon"
-msgstr "Ikona batérie 3"
-
-msgid "Battery Service (BAS)"
-msgstr "Služba batérie (BAS)"
-
-#, javascript-format
-msgid "The button is available after disabling %s mode"
-msgstr "Tlačidlo je dostupné po vypnutí režimu %s"
-
-msgid "UPower"
-msgstr "UPower"
-
-msgid "Enable UPower Devices"
-msgstr "Povoliť zariadenia UPower"
-
-msgid "Enable indicator for UPower devices"
-msgstr "Povoliť indikátor pre zariadenia UPower"
-
-msgid ""
-"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
-"report battery levels if supported by the kernel or third-party drivers. "
-"Enable this option to display their battery status in the GNOME system tray."
-msgstr ""
-"Niektoré zariadenia UPower, ako napríklad bezdrôtová myš s frekvenciou 2,4 "
-"GHz, klávesnica atď., môžu hlásiť stav nabitia batérie, ak to podporuje "
-"jadro alebo ovládače tretích strán. Túto možnosť zapnite, ak chcete, aby sa "
-"stav ich batérie zobrazoval v systémovej lište GNOME."
-
-msgid "Configuration by Device"
-msgstr "Nastavenie podľa zariadenia"
-
-msgid "Note: General settings override device-specific settings"
-msgstr ""
-"Poznámka: Všeobecné nastavenia majú prednosť pred nastaveniami špecifickými "
-"pre dané zariadenie"
-
-msgid "No compatible device found!"
-msgstr "Nenašlo sa žiadne kompatibilné zariadenie!"
-
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
 msgid "Battery Widget Settings"
 msgstr "Nastavenia miniaplikácie batérie"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
 msgid "Indicator Widget Settings"
 msgstr "Nastavenia miniaplikácie indikátora"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
 msgid ""
 "Indicator Battery Widget Settings available only for System Tray mode or "
 "Panel Button mode with multiple indicators"
@@ -393,9 +347,11 @@ msgstr ""
 "Nastavenia miniaplikácie indikátora batérie sú k dispozícii iba v režime "
 "systémovej lišty alebo v režime tlačidla na paneli s viacerými indikátormi"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
 msgid "Show icon only (Hide Bar/Dots)"
 msgstr "Zobraziť iba ikonu (skryť pruh/bodky)"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
 msgid ""
 "Hides the battery level indicator on the icon. Pair with text percentage for "
 "battery information"
@@ -403,161 +359,205 @@ msgstr ""
 "Skryje indikátor stavu batérie na ikone. V kombinácii s textovým zobrazením "
 "percenta poskytuje informácie o stave batérie"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
 msgid "Display battery percentage as text"
 msgstr "Zobraziť percento batérie ako text"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
 msgid "Displays battery percentage beside the Bluetooth device icon"
 msgstr "Zobrazí percento batérie vedľa ikony Bluetooth zariadenia"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
 msgid "Battery Level Indicator Type"
 msgstr "Typ indikátora úrovne batérie"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
 msgid "Dots offer better visibility"
 msgstr "Bodky ponúkajú lepšiu viditeľnosť"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
 msgid "Battery Bar Position"
 msgstr "Pozícia nabíjacieho prúžku batérie"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
 msgid "Choose where to display the battery bar relative to the device icon"
 msgstr "Vyberte, kde sa má zobraziť pruh batérie vzhľadom na ikonu zariadenia"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
 msgid "Device Icon Size"
 msgstr "Veľkosť ikony zariadenia"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
 msgid ""
 "Adjust the size of the device icon displayed above the battery level "
 "indicator"
 msgstr ""
 "Upravte veľkosť ikony zariadenia zobrazenej nad indikátorom úrovne batérie"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
 msgid "Battery Indicator Color Scheme"
 msgstr "Farebná schéma indikátora batérie"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
 msgid "Choose color scheme for level bar/dots"
 msgstr "Vyberte farebnú schému pre prúžok/bodky úrovne"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
 msgid "Circle Widget Settings"
 msgstr "Nastavenia kruhovej miniaplikácie"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
 msgid "Circle Widget Color Scheme"
 msgstr "Farebná schéma kruhovej miniaplikácie"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
 msgid "Choose color scheme for battery circle widget"
 msgstr ""
 "Vyberte farebnú schému pre kruhovú miniaplikáciu s indikátorom stavu batérie"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
 msgid "Battery Level Bar"
 msgstr "Úroveň batérie - Pruh"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
 msgid "Battery Level Dot"
 msgstr "Úroveň batérie - Bodka"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
+msgid "Left"
+msgstr "Vľavo"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
+msgid "Right"
+msgstr "Vpravo"
+
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
 msgid "Below"
 msgstr "Naspodu"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
 msgid "Symbolic"
 msgstr "Symbolická"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
 msgid "Colored"
 msgstr "Farebný"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
 msgid "Customized"
 msgstr "Prispôsobené"
 
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "Doplnok BudsLink"
+
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "Povoliť integráciu BudsLink"
+
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"Funguje ako doplnok k aplikácii BudsLink, ktorá beží na pozadí a poskytuje "
+"ďalšie funkcie pre podporované slúchadlá"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "Vypnúť služby Google Fast Pair"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"Niektoré zariadenia podporujú Google Fast Pair, ale nehlásia stav batérie. "
+"Vypnite detekciu GFPS, aby sa použilo hlásenie stavu batérie cez BlueZ."
+
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "Skryť z aplikácií spustených na pozadí"
+
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr ""
+"Skryť BudsLink zo zoznamu aplikácií bežiacich na pozadí v prostredí GNOME"
+
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "Stav inštalácie"
+
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "Stav inštalácie BudsLink"
+
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "BudsLink na platforme Flathub"
+
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "Dokumentácia k BudsLink"
+
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
 msgid "Device"
 msgstr "Zariadenie"
 
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "Nastavenie podľa zariadenia"
+
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr ""
+"Poznámka: Všeobecné nastavenia majú prednosť pred nastaveniami špecifickými "
+"pre dané zariadenie"
+
+#: src/bluetooth/ui/device.ui:13
 msgid "No Bluetooth device paired!"
 msgstr "Nie je spárované žiadne zariadenie Bluetooth!"
 
-msgid "About"
-msgstr "O aplikácii"
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "Experimentálne"
 
-msgid "Read me"
-msgstr "Dokumentácia"
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "Nastavenia služby batérie (BAS)"
 
-msgid "Report an Issue"
-msgstr "Nahlásiť problém"
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "Povoliť hlásenie stavu batérie prostredníctvom služby GATT"
 
-msgid "Translations"
-msgstr "Preklady"
-
-msgid "View sources on Github"
-msgstr "Zobraziť zdrojové kódy na stránke GitHub"
-
-msgid "Legal"
-msgstr "Právne informácie"
-
-msgid "Weblate"
-msgstr "Weblate"
-
-msgid "Online Tutorials"
-msgstr "Online návody"
-
-msgid "Note!"
-msgstr "Poznámka!"
-
-msgid "Quick Menu Settings"
-msgstr "Nastavenia rýchlej ponuky"
-
-msgid "Modify Bluetooth device menu"
-msgstr "Upraviť ponuku Bluetooth zariadení"
-
-msgid "Add battery information and device controls to the menu"
-msgstr "Pridať do ponuky informácie o batérii a ovládacie prvky zariadenia"
-
-msgid "Enable popup submenu widget mode"
-msgstr "Povoliť režim miniaplikácie s výsuvnou podponukou"
-
+#: src/bluetooth/ui/gattBas.ui:23
 msgid ""
-"Adds a submenu that displays battery levels and other controls (ANC) if "
-"available"
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
 msgstr ""
-"Pridá podponuku, v ktorej sa zobrazujú úrovne nabitia batérie a ďalšie "
-"ovládacie prvky (ANC), ak sú k dispozícii"
+"Zobraziť stav batérie zariadení Bluetooth pomocou služby GATT Battery "
+"Service (BAS)."
 
-msgid "Show battery icon for Bluetooth devices"
-msgstr "Zobraziť ikonu batérie pre zariadenia Bluetooth"
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "Nie je spárované žiadne kompatibilné zariadenie!"
 
-msgid "Displays an icon in the popup menu for Bluetooth device battery level"
-msgstr ""
-"Zobrazí ikonu v kontextovom menu, ktorá udáva stav nabitia batérie "
-"zariadenia Bluetooth"
-
-msgid "Show Bluetooth device battery percentage"
-msgstr "Zobraziť percentuálny stav nabitia batérie zariadenia Bluetooth"
-
-msgid "Displays Bluetooth device battery level percentage in text"
-msgstr ""
-"Zobrazuje percentuálny stav nabitia batérie zariadenia Bluetooth vo forme "
-"textu"
-
-msgid "Display battery level icon before text"
-msgstr "Zobraziť ikonu stavu batérie pred textom"
-
-msgid "Swaps position of battery level icon and percentage text"
-msgstr "Vymení pozíciu ikony stavu batérie a textu s percentuálnym údajom"
-
-msgid "Sort By History"
-msgstr "Zoradiť podľa histórie"
-
-msgid "Sort devices by connection history"
-msgstr "Zoradiť zariadenia podľa histórie pripojení"
-
-msgid ""
-"Enable to sort devices by connection history, or disable to sort by "
-"connection status and alias"
-msgstr ""
-"Zapnite túto funkciu, ak chcete zariadenia zoradiť podľa histórie pripojení, "
-"alebo ju vypnite, ak chcete zariadenia zoradiť podľa stavu pripojenia a "
-"prezývky"
-
+#: src/bluetooth/ui/indicator.ui:9
 msgid "Bluetooth System Indicator Settings"
 msgstr "Nastavenia systémového indikátora Bluetooth"
 
+#: src/bluetooth/ui/indicator.ui:12
 msgid "Bluetooth Connection Status Indicator"
 msgstr "Indikátor stavu pripojenia Bluetooth"
 
+#: src/bluetooth/ui/indicator.ui:13
 msgid ""
 "Hide conditionally: Displayed only when no other bluetooth related "
 "indicators are present"
@@ -565,12 +565,15 @@ msgstr ""
 "Skryť podmienečne: Zobrazí sa len vtedy, ak nie sú prítomné žiadne iné "
 "indikátory súvisiace s Bluetooth"
 
+#: src/bluetooth/ui/indicator.ui:27
 msgid "Battery Indicator Settings"
 msgstr "Nastavenia indikátora batérie"
 
+#: src/bluetooth/ui/indicator.ui:30
 msgid "Choose Indicator mode"
 msgstr "Vyberte režim indikátora"
 
+#: src/bluetooth/ui/indicator.ui:31
 msgid ""
 "Off: No battery indicator.\n"
 "System Indicator: Battery icon in top bar.\n"
@@ -580,23 +583,29 @@ msgstr ""
 "Systémový indikátor: Ikona batérie v hornom paneli.\n"
 "Tlačidlo panela: Ikona batérie s ponukou."
 
+#: src/bluetooth/ui/indicator.ui:45
 msgid "Panel Button Mode"
 msgstr "Režim tlačidla panela"
 
+#: src/bluetooth/ui/indicator.ui:48
 msgid "Panel button indicator mode."
 msgstr "Režim indikátora tlačidla panel."
 
+#: src/bluetooth/ui/indicator.ui:49
 msgid "On: Show one selected device. Off: Show all devices"
 msgstr ""
 "Zapnuté: Zobraziť jedno vybrané zariadenie. Vypnuté: Zobraziť všetky "
 "zariadenia"
 
+#: src/bluetooth/ui/indicator.ui:56
 msgid "Indicator Settings"
 msgstr "Nastavenia indikátora"
 
+#: src/bluetooth/ui/indicator.ui:59
 msgid "Show Multiple Battery Indicators per Device"
 msgstr "Zobraziť viacero indikátorov stavu batérie na jedno zariadenie"
 
+#: src/bluetooth/ui/indicator.ui:60
 msgid ""
 "For devices with multiple batteries, when enabled, shows a separate "
 "indicator for each battery. When disabled, shows a single indicator "
@@ -607,12 +616,15 @@ msgstr ""
 "jediný indikátor, ktorý znázorňuje najkritickejšiu (najnižšiu) úroveň "
 "nabitia batérie v zariadení."
 
+#: src/bluetooth/ui/indicator.ui:67
 msgid "Show Popup on Hover"
 msgstr "Zobraziť vyskakovacie okno pri prechode kurzorom"
 
+#: src/bluetooth/ui/indicator.ui:70
 msgid "Show Detailed Info on Hover"
 msgstr "Zobraziť podrobné informácie po nabehnutí kurzora"
 
+#: src/bluetooth/ui/indicator.ui:71
 msgid ""
 "Displays a popup with battery info and controls when the mouse pointer "
 "hovers over the indicator for a custom delay"
@@ -621,9 +633,11 @@ msgstr ""
 "nad indikátorom zobrazí vyskakovacie okienko s informáciami o batérii a "
 "ovládacími prvkami"
 
+#: src/bluetooth/ui/indicator.ui:76
 msgid "Hover Activation Delay"
 msgstr "Oneskorenie aktivácie pri prechode kurzorom"
 
+#: src/bluetooth/ui/indicator.ui:77
 msgid ""
 "Specify the number of seconds the mouse must hover over the indicator before "
 "detailed information is displayed."
@@ -631,128 +645,201 @@ msgstr ""
 "Určte počet sekúnd, počas ktorých musí myš zostať na indikátore, než sa "
 "zobrazia podrobné informácie."
 
+#: src/bluetooth/ui/indicator.ui:95
 msgid "Tooltips"
 msgstr "Popisky"
 
+#: src/bluetooth/ui/indicator.ui:98
 msgid "Enable tooltips"
 msgstr "Povoliť popisky"
 
+#: src/bluetooth/ui/indicator.ui:99
 msgid "Show tooltips when hovering over unlabeled buttons"
 msgstr ""
 "Zobrazovať popisky pri prechádzaní kurzorom nad neoznačenými tlačidlami"
 
+#: src/bluetooth/ui/indicator.ui:107
 msgid "Default Behaviour"
 msgstr "Predvolené správanie"
 
+#: src/bluetooth/ui/indicator.ui:108
 msgid "Hide Always"
 msgstr "Vždy skryť"
 
+#: src/bluetooth/ui/indicator.ui:109
 msgid "Hide Conditionally"
 msgstr "Skryť podmienečne"
 
+#: src/bluetooth/ui/indicator.ui:114
 msgid "Off"
 msgstr "Vypnuté"
 
+#: src/bluetooth/ui/indicator.ui:115
 msgid "System Tray"
 msgstr "Systémová lišta"
 
+#: src/bluetooth/ui/indicator.ui:116
 msgid "Panel Button"
 msgstr "Tlačidlo panela"
 
-msgid "BudsLink Companion"
-msgstr "Doplnok BudsLink"
+#: src/bluetooth/ui/quickSettings.ui:9
+msgid "Note!"
+msgstr "Poznámka!"
 
-msgid "Enable BudsLink integration"
-msgstr "Povoliť integráciu BudsLink"
+#: src/bluetooth/ui/quickSettings.ui:17
+msgid "Quick Menu Settings"
+msgstr "Nastavenia rýchlej ponuky"
 
+#: src/bluetooth/ui/quickSettings.ui:20
+msgid "Modify Bluetooth device menu"
+msgstr "Upraviť ponuku Bluetooth zariadení"
+
+#: src/bluetooth/ui/quickSettings.ui:21
+msgid "Add battery information and device controls to the menu"
+msgstr "Pridať do ponuky informácie o batérii a ovládacie prvky zariadenia"
+
+#: src/bluetooth/ui/quickSettings.ui:26
+msgid "Enable popup submenu widget mode"
+msgstr "Povoliť režim miniaplikácie s výsuvnou podponukou"
+
+#: src/bluetooth/ui/quickSettings.ui:27
 msgid ""
-"Acts as a Companion with the BudsLink app, which runs in the background to "
-"provide additional features for supported headphones and earbuds"
+"Adds a submenu that displays battery levels and other controls (ANC) if "
+"available"
 msgstr ""
-"Funguje ako doplnok k aplikácii BudsLink, ktorá beží na pozadí a poskytuje "
-"ďalšie funkcie pre podporované slúchadlá"
+"Pridá podponuku, v ktorej sa zobrazujú úrovne nabitia batérie a ďalšie "
+"ovládacie prvky (ANC), ak sú k dispozícii"
 
-msgid "Hide from Background Apps"
-msgstr "Skryť z aplikácií spustených na pozadí"
+#: src/bluetooth/ui/quickSettings.ui:32
+msgid "Show battery icon for Bluetooth devices"
+msgstr "Zobraziť ikonu batérie pre zariadenia Bluetooth"
 
-msgid "Hide BudsLink from the GNOME Background Apps list"
+#: src/bluetooth/ui/quickSettings.ui:33
+msgid "Displays an icon in the popup menu for Bluetooth device battery level"
 msgstr ""
-"Skryť BudsLink zo zoznamu aplikácií bežiacich na pozadí v prostredí GNOME"
+"Zobrazí ikonu v kontextovom menu, ktorá udáva stav nabitia batérie "
+"zariadenia Bluetooth"
 
-msgid "Installation Status"
-msgstr "Stav inštalácie"
+#: src/bluetooth/ui/quickSettings.ui:38
+msgid "Show Bluetooth device battery percentage"
+msgstr "Zobraziť percentuálny stav nabitia batérie zariadenia Bluetooth"
 
-msgid "BudsLink Installation Status"
-msgstr "Stav inštalácie BudsLink"
+#: src/bluetooth/ui/quickSettings.ui:39
+msgid "Displays Bluetooth device battery level percentage in text"
+msgstr ""
+"Zobrazuje percentuálny stav nabitia batérie zariadenia Bluetooth vo forme "
+"textu"
 
-msgid "BudsLink on Flathub"
-msgstr "BudsLink na platforme Flathub"
+#: src/bluetooth/ui/quickSettings.ui:44
+msgid "Display battery level icon before text"
+msgstr "Zobraziť ikonu stavu batérie pred textom"
 
-msgid "BudsLink Documentation"
-msgstr "Dokumentácia k BudsLink"
+#: src/bluetooth/ui/quickSettings.ui:45
+msgid "Swaps position of battery level icon and percentage text"
+msgstr "Vymení pozíciu ikony stavu batérie a textu s percentuálnym údajom"
 
-msgid "Experimental"
-msgstr "Experimentálne"
+#: src/bluetooth/ui/quickSettings.ui:52
+msgid "Sort By History"
+msgstr "Zoradiť podľa histórie"
 
-msgid "Battery Service (BAS) Settings"
-msgstr "Nastavenia služby batérie (BAS)"
+#: src/bluetooth/ui/quickSettings.ui:55
+msgid "Sort devices by connection history"
+msgstr "Zoradiť zariadenia podľa histórie pripojení"
 
-msgid "Enable GATT Battery Service Reporting"
-msgstr "Povoliť hlásenie stavu batérie prostredníctvom služby GATT"
-
+#: src/bluetooth/ui/quickSettings.ui:56
 msgid ""
-"Display battery levels for Bluetooth devices using the GATT Battery Service "
-"(BAS)."
+"Enable to sort devices by connection history, or disable to sort by "
+"connection status and alias"
 msgstr ""
-"Zobraziť stav batérie zariadení Bluetooth pomocou služby GATT Battery "
-"Service (BAS)."
+"Zapnite túto funkciu, ak chcete zariadenia zoradiť podľa histórie pripojení, "
+"alebo ju vypnite, ak chcete zariadenia zoradiť podľa stavu pripojenia a "
+"prezývky"
 
-msgid "No compatible device paired!"
-msgstr "Nie je spárované žiadne kompatibilné zariadenie!"
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
+msgid "UPower"
+msgstr "UPower"
+
+#: src/bluetooth/ui/upowerDevices.ui:9
+msgid "Enable UPower Devices"
+msgstr "Povoliť zariadenia UPower"
+
+#: src/bluetooth/ui/upowerDevices.ui:12
+msgid "Enable indicator for UPower devices"
+msgstr "Povoliť indikátor pre zariadenia UPower"
+
+#: src/bluetooth/ui/upowerDevices.ui:13
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"Niektoré zariadenia UPower, ako napríklad bezdrôtová myš s frekvenciou 2,4 "
+"GHz, klávesnica atď., môžu hlásiť stav nabitia batérie, ak to podporuje "
+"jadro alebo ovládače tretích strán. Túto možnosť zapnite, ak chcete, aby sa "
+"stav ich batérie zobrazoval v systémovej lište GNOME."
+
+#: src/bluetooth/ui/upowerDevices.ui:24
+msgid "No compatible device found!"
+msgstr "Nenašlo sa žiadne kompatibilné zariadenie!"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
 msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
 msgstr ""
 "Ikony v oznamovacej oblasti. Autori: Jonas Kümmerlin, Marco Trevisan a mnohí "
 "ďalší"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
 msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "Úrovne nabitia batérie Bluetooth. Autori: maniacx a prispievatelia"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
 msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
 msgstr "Skrývanie lišty. Autori: Thomas Vogt, Mathieu Lutfy a prispievatelia"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
 msgid "The idea of the see-through bar. By Enrico Sorio"
 msgstr "Nápad priehľadnej lišty. Autor: Enrico Sorio"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
 msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
 msgstr "Prvky tohto okna nastavení, prevzaté cez Tare Dock. Autor: NarkAgni"
 
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "O aplikácii"
+
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:79
 msgid "Links"
 msgstr "Odkazy"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:82
 msgid "GitHub Repository"
 msgstr "Repozitár na GitHube"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:89
 msgid "Credits"
 msgstr "Poďakovanie"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
 msgid "Tare Topbar joins the work of these projects into one extension"
 msgstr "Tare Topbar spája prácu týchto projektov do jedného rozšírenia"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:98
 msgid "Disclaimer"
 msgstr "Upozornenie"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
 msgid ""
 "Tare Topbar is an independent open-source project. The projects above do not "
 "support it: report problems with Tare Topbar to Tare Topbar."
@@ -762,6 +849,7 @@ msgstr ""
 "Tare Topbar."
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
 msgid ""
 "A see-through top bar that hides, with tray icons and Bluetooth battery "
 "levels"
@@ -770,232 +858,349 @@ msgstr ""
 "úrovňami nabitia batérie Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "Groups"
 msgstr "Skupiny"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "The bar is clear, with a background behind each group of items"
 msgstr "Lišta je priehľadná a každá skupina položiek má svoje pozadie"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "Whole Bar"
 msgstr "Celá lišta"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "The bar is tinted from edge to edge"
 msgstr "Lišta je zafarbená od okraja po okraj"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
 msgid "Look"
 msgstr "Vzhľad"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
 msgid "See-Through Top Bar"
 msgstr "Priehľadná horná lišta"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
 msgid "The wallpaper shows through, behind the items or behind the whole bar"
 msgstr "Presvitá tapeta, za položkami alebo za celou lištou"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
 msgid "Background"
 msgstr "Pozadie"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
 msgid "Behind"
 msgstr "Za čím"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
 msgid "Match What Is Behind"
 msgstr "Prispôsobiť tomu, čo je za lištou"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
 msgid ""
 "The background takes the main colour of the window or wallpaper behind it"
 msgstr "Pozadie prevezme hlavnú farbu okna alebo tapety za ním"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
 msgid "Colour"
 msgstr "Farba"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
 msgid "Black suits most wallpapers"
 msgstr "Čierna sa hodí k väčšine tapiet"
 
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "Krytie"
+
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
 msgid "0% shows only the wallpaper, 100% is a solid colour"
 msgstr "0 % ukazuje iba tapetu, 100 % je plná farba"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
 msgid "Corner Radius"
 msgstr "Polomer rohov"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
 msgid "Windows"
 msgstr "Okná"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
 msgid "Fill the Bar Under Windows"
 msgstr "Vyplniť lištu pri oknách"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
 msgid "When a window reaches the bar, such as a maximized one"
 msgstr "Keď okno dosiahne k lište, napríklad maximalizované"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
 msgid "Opacity Under Windows"
 msgstr "Krytie pri oknách"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
 msgid "Overview"
 msgstr "Prehľad"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
 msgid "Same Look in the Overview"
 msgstr "Rovnaký vzhľad v prehľade"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
 msgid "Off: the overview shows the bar the way GNOME draws it there"
 msgstr "Vypnuté: prehľad ukazuje lištu tak, ako ju tam kreslí GNOME"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
 msgid "Battery levels in the Bluetooth menu of Quick Settings"
 msgstr "Úrovne nabitia batérie v ponuke Bluetooth v rýchlych nastaveniach"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
 msgid "Battery levels in the bar"
 msgstr "Úrovne nabitia batérie na lište"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
 msgid "Shape, size and colours of the battery icons"
 msgstr "Tvar, veľkosť a farby ikon batérie"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
 msgid "Choose the icon of each paired device, or leave one out"
 msgstr "Vyberte ikonu každého spárovaného zariadenia alebo niektoré vynechajte"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
 msgid "Mice, keyboards and controllers that report their battery to the system"
 msgstr "Myši, klávesnice a ovládače, ktoré hlásia stav batérie systému"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
 msgid "Devices that report their battery over Bluetooth Low Energy"
 msgstr "Zariadenia, ktoré hlásia stav batérie cez Bluetooth Low Energy"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
 msgid "Earbuds with a level for each bud and the case"
 msgstr "Slúchadlá s úrovňou pre každé slúchadlo a puzdro"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
 msgid "Bluetooth"
 msgstr "Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
 msgid "Bluetooth Battery Levels"
 msgstr "Úrovne nabitia batérie Bluetooth"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
 msgid "See how much battery your headphones, mouse or keyboard have left"
 msgstr "Pozrite sa, koľko batérie zostáva slúchadlám, myši alebo klávesnici"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
 msgid "Devices"
 msgstr "Zariadenia"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
 msgid "Stays"
 msgstr "Zostane"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
 msgid "Hiding"
 msgstr "Skrývanie"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
 msgid "Hide the Top Bar"
 msgstr "Skryť hornú lištu"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
 msgid "The bar slides away and gives its space to your windows"
 msgstr "Lišta odíde a uvoľní miesto vašim oknám"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
 msgid "When the bar steps out of the way"
 msgstr "Kedy lišta ustúpi"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "Skryť lištu, iba keď jej miesto zaberá okno"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
 msgid "Off: the bar is always hidden"
 msgstr "Vypnuté: lišta je vždy skrytá"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "Iba keď miesto zaberá aktívne okno"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "Screen Edge"
 msgstr "Okraj obrazovky"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "What brings the bar back"
 msgstr "Čo vráti lištu späť"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "Zobraziť lištu, keď sa myš priblíži k okraju obrazovky"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "V takom prípade zobraziť lištu aj na celej obrazovke"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "V takom prípade zobraziť aj prehľad"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
 msgid "Edge Push"
 msgstr "Tlak na okraj"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
 msgid "How hard the pointer has to push against the edge"
 msgstr "Ako silno musí ukazovateľ tlačiť na okraj"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
 msgid "Edge Push Time"
 msgstr "Čas tlaku"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
 msgid "The push has to happen within this time"
 msgstr "K tlaku musí dôjsť v rámci tohto času"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "Zachovať funkciu aktívneho rohu aj pri skrytej lište"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "Zobraziť lištu v prehľade"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "Zachovať zaoblené rohy, keď je horná lišta skrytá"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
 msgid "For themes that draw rounded screen corners under the bar"
 msgstr "Pre motívy, ktoré pod lištou kreslia zaoblené rohy obrazovky"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "Animácia"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
 msgid "Slide at the Screen Edge"
 msgstr "Posun pri okraji obrazovky"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
 msgid "Slide for the Overview"
 msgstr "Posun pre prehľad"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "Klávesové skratky"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "Show the Bar"
 msgstr "Zobraziť lištu"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "A key combination that brings the bar back"
 msgstr "Kombinácia klávesov, ktorá vráti lištu späť"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
 msgid "Hides Again After"
 msgstr "Znova sa skryje po"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "Ďalšie stlačenie skratky lištu znova skryje"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
 msgid "Turn It Off"
 msgstr "Vypnúť"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
 msgid "%s is still on"
 msgstr "%s je stále zapnuté"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
 msgid ""
 "It does the same job, so this part of Tare Topbar waits until you turn it off"
 msgstr "Robí to isté, a preto táto časť Tare Topbar čaká, kým ho nevypnete"
 
 # Machine translation, not reviewed.
+#: src/prefs/ResetButtons.js:45
 msgid "Reset all in this group"
 msgstr "Obnoviť všetko v tejto skupine"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:38
 msgid "Set Shortcut"
 msgstr "Nastaviť skratku"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
 msgid ""
 "Press a key combination, e.g. Super+Alt+T\n"
 "Esc cancels, Backspace clears"
@@ -1004,117 +1209,115 @@ msgstr ""
 "Esc zruší, Backspace vymaže"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:92
 msgid "None"
 msgstr "Žiadna"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
 msgid "Remove shortcut"
 msgstr "Odstrániť skratku"
 
+#: src/prefs/TrayPage.js:24
+msgid "Center"
+msgstr "V strede"
+
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
 msgid "Automatic"
 msgstr "Automaticky"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
 msgid "Tray"
 msgstr "Ikony"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
 msgid "Tray Icons"
 msgstr "Ikony v oznamovacej oblasti"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
 msgid "Apps that keep running in the background show their icon in the bar"
 msgstr "Aplikácie spustené na pozadí ukazujú na lište svoju ikonu"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:44
 msgid "Icons"
 msgstr "Ikony"
 
 # Machine translation, not reviewed.
-msgid "Icon Look"
-msgstr "Vzhľad ikon"
-
-# Machine translation, not reviewed.
-msgid "100% makes every icon grey"
-msgstr "100 % urobí všetky ikony sivými"
-
-# Machine translation, not reviewed.
-msgid "Give the tray icon of an app another icon"
-msgstr "Dajte ikone aplikácie v oznamovacej oblasti inú podobu"
-
-# Machine translation, not reviewed.
-msgid "Only hide panel when a window takes the space"
-msgstr "Skryť lištu, iba keď jej miesto zaberá okno"
-
-# Machine translation, not reviewed.
-msgid "Only when the active window takes the space"
-msgstr "Iba keď miesto zaberá aktívne okno"
-
-# Machine translation, not reviewed.
-msgid "Show panel when mouse approaches edge of the screen"
-msgstr "Zobraziť lištu, keď sa myš priblíži k okraju obrazovky"
-
-# Machine translation, not reviewed.
-msgid "In the above case, also show panel when fullscreen"
-msgstr "V takom prípade zobraziť lištu aj na celej obrazovke"
-
-# Machine translation, not reviewed.
-msgid "In the above case show overview, too"
-msgstr "V takom prípade zobraziť aj prehľad"
-
-# Machine translation, not reviewed.
-msgid "Keep hot corner sensitive, even in hidden state"
-msgstr "Zachovať funkciu aktívneho rohu aj pri skrytej lište"
-
-# Machine translation, not reviewed.
-msgid "Show panel in overview"
-msgstr "Zobraziť lištu v prehľade"
-
-# Machine translation, not reviewed.
-msgid "Keep round corners when top bar is hidden"
-msgstr "Zachovať zaoblené rohy, keď je horná lišta skrytá"
-
-# Machine translation, not reviewed.
-msgid "Animation"
-msgstr "Animácia"
-
-# Machine translation, not reviewed.
-msgid "Keyboard shortcuts"
-msgstr "Klávesové skratky"
-
-# Machine translation, not reviewed.
-msgid "Pressing the shortcut again rehides the panel"
-msgstr "Ďalšie stlačenie skratky lištu znova skryje"
-
-# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:46
 msgid "Tray Horizontal Alignment"
 msgstr "Vodorovné zarovnanie oznamovacej oblasti"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Compact Mode"
 msgstr "Kompaktný režim"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Puts tray indicators closer together"
 msgstr "Umiestni ikony v oznamovacej oblasti bližšie k sebe"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Enable Legacy Tray Icons support"
 msgstr "Povoliť podporu starších ikon v oznamovacej oblasti"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Add X11 legacy tray icons to the panel area"
 msgstr "Pridá na lištu staršie ikony X11"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "Vzhľad ikon"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:54
 msgid "Icon Size"
 msgstr "Veľkosť ikon"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:58
 msgid "Desaturation"
 msgstr "Zníženie sýtosti"
 
 # Machine translation, not reviewed.
-msgid "Charging"
-msgstr "Nabíja sa"
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "100 % urobí všetky ikony sivými"
+
+#: src/prefs/TrayPage.js:60
+msgid "Brightness"
+msgstr "Jas"
+
+#: src/prefs/TrayPage.js:62
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
+msgid "Custom Icons"
+msgstr "Vlastné ikony"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "Dajte ikone aplikácie v oznamovacej oblasti inú podobu"
+
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "ID"
+
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "Názov ikony"
+
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "Názov ikony s upozornením"

@@ -1,0 +1,23 @@
+# See https://editorconfig.org/
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.js]
+indent_style = space
+indent_size = 4
+
+[{Makefile,*.sh}]
+indent_style = tab
+
+[*.{yml,ui}]
+indent_style = space
+indent_size = 2
+
+# A space at the end of a line of a patch is part of it.
+[*.patch]
+trim_trailing_whitespace = false

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: tare-topbar\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-01 20:40-0600\n"
+"POT-Creation-Date: 2027-01-02 11:02+0000\n"
 "PO-Revision-Date: 2026-09-19 20:51+0000\n"
 "Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
 "Language-Team: Persian <https://hosted.weblate.org/projects/budslink/"
@@ -19,179 +19,308 @@ msgstr ""
 "X-Crowdin-File-ID: 78\n"
 "X-Generator: Weblate 2026.10.dev0\n"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/panelButtonMultiDevice.js:13
+#: src/bluetooth/lib/panelButtonMultiDevice.js:20
+#: src/bluetooth/lib/panelButtonSingleDevice.js:15
+#: src/bluetooth/lib/panelButtonSingleDevice.js:26
 msgid "Bluetooth Battery Meter"
-msgstr ""
+msgstr "سنجهٔ باتری بلوتوث"
 
-#, javascript-format
-msgid "%d Connected"
-msgid_plural "%d Connected"
-msgstr[0] "%d وصل شده"
-msgstr[1] "%d وصل شده"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/batterySetWidget.js:102
+msgid "Charging"
+msgstr "در حال شارژ شدن"
 
-msgid "Expand submenu"
-msgstr ""
-
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:111
 msgid "Disconnect"
 msgstr "قطع ارتباط"
 
+#: src/bluetooth/lib/widgets/bluetoothPopupMenu.js:82
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:304
 msgid "Connect"
 msgstr "اتّصال"
 
-#, javascript-format
-msgid "Disconnect %s"
-msgstr "قطع شدن از %s"
-
-#, javascript-format
-msgid "Connect to %s"
-msgstr "وصل شدن به %s"
-
-msgid "Pin to panel"
-msgstr ""
-
-msgid "Device settings"
-msgstr ""
-
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/bluetoothPopupSubMenu.js:296
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:105
 msgid "Collapse submenu"
-msgstr ""
+msgstr "جمع کردن زیرفهرست"
 
-msgid "Battery Status:"
-msgstr "وضعیت باتری:"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/panelPopupMenu.js:130
+msgid "Expand submenu"
+msgstr "گستردن زیرفهرست"
 
-msgid "Reported"
-msgstr "گزارش شده"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:75
+msgid "Pin to panel"
+msgstr "سنجاق به تابلو"
 
-msgid "Not Available"
-msgstr "در دسترس نیست"
+# Machine translation, not reviewed.
+#: src/bluetooth/lib/widgets/popupMenuWidget.js:95
+msgid "Device settings"
+msgstr "تنظیمات دستگاه"
 
-msgid "Reported from Battery Service (BAS)"
-msgstr ""
+#: src/bluetooth/preferences/batteryWidgetSettings.js:17
+#, javascript-format
+msgid "Assign color for %d – %d%%"
+msgstr "انتخاب رنگ برای %d - %d"
 
-msgid "Reported from BudsLink app"
-msgstr ""
+#: src/bluetooth/preferences/batteryWidgetSettings.js:18
+#, javascript-format
+msgid "Set color for the battery level range of %d – %d%%"
+msgstr "انتخاب رنگ برای مقدار درصد باتری %d - %d"
 
-msgid "Icon"
-msgstr "نماد"
-
-msgid "Select Icon"
-msgstr "نماد را انتخاب کنید"
-
-msgid "Select the icon used for the indicator and quick menu"
-msgstr "نماد را برای منوی سریع انتخاب کنید"
-
-msgid "Icon can be configured in Battery Service (BAS) Settings"
-msgstr ""
-
-msgid "Go to Battery Service (BAS) Settings to change the icon"
-msgstr ""
-
-msgid "Icon can be configured in the BudsLink app"
-msgstr ""
-
-msgid "Open the BudsLink app to change the icon"
-msgstr ""
-
-msgid "Quick Menu"
-msgstr "فهرست سریع"
-
-msgid "Display Battery Level"
-msgstr "نمایش مقدار باتری"
-
-msgid "Display battery level in the Bluetooth panel quick menu"
-msgstr "نمایش مقدار باتری در پنل منوی سریع"
-
-msgid "Indicator"
-msgstr "شاخص"
-
-msgid "Configure Indicator"
-msgstr "پیکربندی شاخص"
-
-msgid "Choose how the indicator should behave"
-msgstr "چگونگی عملکرد شاخص را انتخاب کنید"
-
-msgid "Do not show Icon"
-msgstr "نماد را نشان نده"
-
-msgid "Show Icon without Battery level"
-msgstr "نمایش نماد بدون نمایش مقدار باتری"
-
-msgid "Show Icon with Battery Level"
-msgstr "نمایش نماد با مقدار باتری"
-
-msgid "Hide Icon"
-msgstr "پنهان کردن نماد"
-
-msgid "Show Icon"
-msgstr "نمایش نماد"
-
-msgid "Configure device."
-msgstr "پیکربندی دستگاه ها."
-
-msgid ""
-"Delete device information: The button is available after unpairing device"
-msgstr "حذف اطلاعات دستگاه ها: دکمه بعد از قطع شدن جفت سازی دستگاه"
-
-msgid "(Removed)"
-msgstr "(حذف کردن)"
-
-msgid "(Paired)"
-msgstr "(جفت شده)"
-
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:58
 msgid ""
 "Install BudsLink from Flathub to monitor battery levels for multiple devices "
 "and access advanced controls such as noise control, equalizer, and gestures, "
 "when supported by the device"
 msgstr ""
+"برای پایش مقدار باتری چند دستگاه و دسترسی به واپایش‌های پیشرفته مانند کنترل "
+"نوفه، هم‌ساز و اشاره‌ها (در صورت پشتیبانی دستگاه)، BudsLink را از Flathub نصب "
+"کنید"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:62
 msgid "Currently supported earbuds and headbands are:"
-msgstr ""
+msgstr "گوشی‌ها و هدبندهای پشتیبانی‌شدهٔ کنونی:"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:65
 msgid "AirPods"
 msgstr "AirPods"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:66
 msgid "Beats"
 msgstr "Beats"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:67
 msgid "Sony"
 msgstr "Sony"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:68
 msgid "Samsung Galaxy Buds"
 msgstr "Samsung Galaxy Buds"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:69
 msgid "Nothing / CMF"
 msgstr "Nothing / CMF"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:70
 msgid "Bose"
 msgstr "Bose"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:71
 msgid "Sennheiser"
 msgstr "Sennheiser"
 
+#: src/bluetooth/preferences/budslinkCompanion.js:72
 msgid "Redmi / Xiaomi"
 msgstr "Redmi / Xiaomi"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:78
 msgid "Installed"
-msgstr ""
+msgstr "نصب‌شده"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:80
 msgid "Update Extension"
-msgstr ""
+msgstr "به‌روزرسانی افزونه"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:82
 msgid "Update BudsLink"
-msgstr ""
+msgstr "به‌روزرسانی BudsLink"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:84
 msgid "Not Installed"
-msgstr ""
+msgstr "نصب نشده"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/budslinkCompanion.js:88
 msgid "Refresh"
-msgstr ""
+msgstr "تازه‌سازی"
 
+#: src/bluetooth/preferences/device.js:50
+#: src/bluetooth/preferences/upowerDevices.js:41
+msgid "Battery Status:"
+msgstr "وضعیت باتری:"
+
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Reported"
+msgstr "گزارش شده"
+
+#: src/bluetooth/preferences/device.js:51
+#: src/bluetooth/preferences/upowerDevices.js:42
+msgid "Not Available"
+msgstr "در دسترس نیست"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:55
+msgid "Reported from Battery Service (BAS)"
+msgstr "گزارش‌شده از خدمت باتری (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:57
+msgid "Reported from BudsLink app"
+msgstr "گزارش‌شده از کارهٔ BudsLink"
+
+#: src/bluetooth/preferences/device.js:64
+#: src/bluetooth/preferences/upowerDevices.js:47
+msgid "Icon"
+msgstr "نماد"
+
+#: src/bluetooth/preferences/device.js:68
+#: src/bluetooth/preferences/gattBas.js:46
+#: src/bluetooth/preferences/gattBas.js:51
+#: src/bluetooth/preferences/upowerDevices.js:51
+msgid "Select Icon"
+msgstr "نماد را انتخاب کنید"
+
+#: src/bluetooth/preferences/device.js:69
+#: src/bluetooth/preferences/upowerDevices.js:52
+msgid "Select the icon used for the indicator and quick menu"
+msgstr "نماد را برای منوی سریع انتخاب کنید"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:76
+msgid "Icon can be configured in Battery Service (BAS) Settings"
+msgstr "نماد را می‌توان در تنظیمات خدمت باتری (BAS) پیکربندی کرد"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:77
+msgid "Go to Battery Service (BAS) Settings to change the icon"
+msgstr "برای تغییر نماد به تنظیمات خدمت باتری (BAS) بروید"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:79
+msgid "Icon can be configured in the BudsLink app"
+msgstr "نماد را می‌توان در کارهٔ BudsLink پیکربندی کرد"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/device.js:80
+msgid "Open the BudsLink app to change the icon"
+msgstr "برای تغییر نماد، کارهٔ BudsLink را بگشایید"
+
+#: src/bluetooth/preferences/device.js:141 src/bluetooth/ui/quickSettings.ui:5
+#: src/prefs/BluetoothPage.js:33
+msgid "Quick Menu"
+msgstr "فهرست سریع"
+
+#: src/bluetooth/preferences/device.js:145
+msgid "Display Battery Level"
+msgstr "نمایش مقدار باتری"
+
+#: src/bluetooth/preferences/device.js:146
+msgid "Display battery level in the Bluetooth panel quick menu"
+msgstr "نمایش مقدار باتری در پنل منوی سریع"
+
+#: src/bluetooth/preferences/device.js:166
+#: src/bluetooth/preferences/upowerDevices.js:129
+#: src/bluetooth/ui/indicator.ui:5 src/prefs/BluetoothPage.js:34
+msgid "Indicator"
+msgstr "شاخص"
+
+#: src/bluetooth/preferences/device.js:170
+#: src/bluetooth/preferences/upowerDevices.js:133
+msgid "Configure Indicator"
+msgstr "پیکربندی شاخص"
+
+#: src/bluetooth/preferences/device.js:171
+#: src/bluetooth/preferences/upowerDevices.js:134
+msgid "Choose how the indicator should behave"
+msgstr "چگونگی عملکرد شاخص را انتخاب کنید"
+
+#: src/bluetooth/preferences/device.js:175
+msgid "Do not show Icon"
+msgstr "نماد را نشان نده"
+
+#: src/bluetooth/preferences/device.js:176
+msgid "Show Icon without Battery level"
+msgstr "نمایش نماد بدون نمایش مقدار باتری"
+
+#: src/bluetooth/preferences/device.js:177
+msgid "Show Icon with Battery Level"
+msgstr "نمایش نماد با مقدار باتری"
+
+#: src/bluetooth/preferences/device.js:180
+#: src/bluetooth/preferences/upowerDevices.js:138
+msgid "Hide Icon"
+msgstr "پنهان کردن نماد"
+
+#: src/bluetooth/preferences/device.js:181
+#: src/bluetooth/preferences/upowerDevices.js:139
+msgid "Show Icon"
+msgstr "نمایش نماد"
+
+#: src/bluetooth/preferences/device.js:229
+#: src/bluetooth/preferences/gattBas.js:173
+#: src/bluetooth/preferences/upowerDevices.js:186
+msgid "Configure device."
+msgstr "پیکربندی دستگاه ها."
+
+#: src/bluetooth/preferences/device.js:243
+msgid ""
+"Delete device information: The button is available after unpairing device"
+msgstr "حذف اطلاعات دستگاه ها: دکمه بعد از قطع شدن جفت سازی دستگاه"
+
+#: src/bluetooth/preferences/device.js:275
+msgid "(Removed)"
+msgstr "(حذف کردن)"
+
+#: src/bluetooth/preferences/device.js:276
+msgid "(Paired)"
+msgstr "(جفت شده)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:47
+msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
+msgstr "تک‌شاخص، دکمهٔ تابلو، فهرست سریع، جلد آلبوم"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:52
+msgid "Multiple Indicators, Circular Battery Widgets"
+msgstr "چند شاخص، ویجت‌های دایره‌ای باتری"
+
+#: src/bluetooth/preferences/gattBas.js:60
+msgid "Icon "
+msgstr "نماد "
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:69
+msgid "Battery 1 Icon"
+msgstr "نماد باتری ۱"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:78
+msgid "Battery 2 Icon"
+msgstr "نماد باتری ۲"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:87
+msgid "Battery 3 Icon"
+msgstr "نماد باتری ۳"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:185 src/bluetooth/ui/gattBas.ui:5
+#: src/prefs/BluetoothPage.js:41
+msgid "Battery Service (BAS)"
+msgstr "خدمت باتری (BAS)"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/gattBas.js:188
 #, javascript-format
-msgid "Assign color for %d – %d%%"
-msgstr "انتخاب رنگ برای %d - %d"
+msgid "The button is available after disabling %s mode"
+msgstr "دکمه پس از از کار انداختن حالت %s در دسترس است"
 
-#, javascript-format
-msgid "Set color for the battery level range of %d – %d%%"
-msgstr "انتخاب رنگ برای مقدار درصد باتری %d - %d"
-
+#: src/bluetooth/preferences/quickSettings.js:78
 #, javascript-format
 msgid ""
 "Certain Bluetooth devices do not report battery level until Bluez's "
@@ -202,248 +331,487 @@ msgstr ""
 "وقتی که حالت آزمایشی Bluez در سیستمشان فعال نباشد. برای اطلاعات بیشتر <a "
 "href=\"%s\"> کلیک </a> کنید."
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:101
 msgid "Alias"
-msgstr ""
+msgstr "نام مستعار"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:105
 msgid "Device Alias"
-msgstr ""
+msgstr "نام مستعار دستگاه"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:199
 msgid ""
 "Delete device information: The button is available after upower device are "
 "removed"
-msgstr ""
+msgstr "حذف اطّلاعات دستگاه: دکمه پس از برداشتن دستگاه UPower در دسترس است"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:232
 msgid "(Offline)"
-msgstr ""
+msgstr "(برون‌خط)"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/preferences/upowerDevices.js:233
 msgid "(Online)"
-msgstr ""
-
-msgid "GNU General Public License, version 3 or later"
-msgstr "نگارش ۳ یا بالاتر پروانهٔ جامع همگانی گنو"
-
-#, javascript-format
-msgid "© %s %s"
-msgstr "کپی رایت %s %s"
-
-#, javascript-format
-msgid ""
-"This application comes with absolutely no warranty. See the <a "
-"href=\"%s\">%s</a> for details."
-msgstr ""
-"این برنامه بی هیچ ضمانتی می‌آید. برای جزيیات <a href=\"%s\">%s</a> را ببینید."
-
-msgid "Single Indicator, Panel Button, Quick Menu, Album Art"
-msgstr ""
-
-msgid "Multiple Indicators, Circular Battery Widgets"
-msgstr ""
-
-msgid "Icon "
-msgstr "نماد "
-
-msgid "Battery 1 Icon"
-msgstr ""
-
-msgid "Battery 2 Icon"
-msgstr ""
-
-msgid "Battery 3 Icon"
-msgstr ""
+msgstr "(برخط)"
 
 # Machine translation, not reviewed.
-msgid "Battery Service (BAS)"
-msgstr "خدمت باتری (BAS)"
-
-#, javascript-format
-msgid "The button is available after disabling %s mode"
-msgstr ""
-
-msgid "UPower"
-msgstr "UPower"
-
-msgid "Enable UPower Devices"
-msgstr ""
-
-msgid "Enable indicator for UPower devices"
-msgstr ""
-
-msgid ""
-"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
-"report battery levels if supported by the kernel or third-party drivers. "
-"Enable this option to display their battery status in the GNOME system tray."
-msgstr ""
-
-msgid "Configuration by Device"
-msgstr ""
-
-msgid "Note: General settings override device-specific settings"
-msgstr "نکته: تنظیمات عمومی ، تنظیمات منحصر به دستگاه را تغییر می دهد"
-
-msgid "No compatible device found!"
-msgstr ""
-
-# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:5 src/prefs/BluetoothPage.js:35
 msgid "Battery Widget Settings"
 msgstr "تنظیمات ابزارک باتری"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:9
 msgid "Indicator Widget Settings"
 msgstr "تنظیمات ویجت شاخص"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:12
 msgid ""
 "Indicator Battery Widget Settings available only for System Tray mode or "
 "Panel Button mode with multiple indicators"
 msgstr ""
+"تنظیمات ویجت باتری شاخص تنها در حالت سینی سامانه یا حالت دکمهٔ تابلو با چند "
+"شاخص در دسترس است"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:17
 msgid "Show icon only (Hide Bar/Dots)"
-msgstr ""
+msgstr "فقط نمایش نماد (نهفتن نوار/نقطه‌ها)"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:18
 msgid ""
 "Hides the battery level indicator on the icon. Pair with text percentage for "
 "battery information"
 msgstr ""
+"شاخص مقدار باتری روی نماد را می‌نهفد. برای اطّلاعات باتری آن را با درصد متنی "
+"همراه کنید"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:23
 msgid "Display battery percentage as text"
 msgstr "نمایش درصد مقدار باتری به صورت متنی"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:24
 msgid "Displays battery percentage beside the Bluetooth device icon"
 msgstr "نمایش درصد باتری بعد از نماد دستگاه بلوتوثی"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:29
 msgid "Battery Level Indicator Type"
 msgstr "نوع شاخص مقدار باتری"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:30
 msgid "Dots offer better visibility"
 msgstr "نقطه ها بهتر دیده میشوند"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:42
 msgid "Battery Bar Position"
-msgstr ""
+msgstr "جایگاه نوار باتری"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:43
 msgid "Choose where to display the battery bar relative to the device icon"
-msgstr ""
+msgstr "گزینش جای نمایش نوار باتری نسبت به نماد دستگاه"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:55
 msgid "Device Icon Size"
-msgstr ""
+msgstr "اندازهٔ نماد دستگاه"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:56
 msgid ""
 "Adjust the size of the device icon displayed above the battery level "
 "indicator"
-msgstr ""
+msgstr "تنظیم اندازهٔ نماد دستگاه که بالای شاخص مقدار باتری نشان داده می‌شود"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:71
 msgid "Battery Indicator Color Scheme"
 msgstr "رنگ شاخص باتری"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:72
 msgid "Choose color scheme for level bar/dots"
 msgstr "رنگی را برای مقدار باتری انتخاب کنید"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:89
 msgid "Circle Widget Settings"
-msgstr ""
+msgstr "تنظیمات ویجت دایره‌ای"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:92
 msgid "Circle Widget Color Scheme"
-msgstr ""
+msgstr "طرح رنگ ویجت دایره‌ای"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:93
 msgid "Choose color scheme for battery circle widget"
-msgstr ""
+msgstr "گزینش طرح رنگ برای ویجت دایره‌ای باتری"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:111
 msgid "Battery Level Bar"
 msgstr "درصد باتری نواری"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:112
 msgid "Battery Level Dot"
 msgstr "درصد باتری نقطه ای"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:117 src/prefs/TrayPage.js:23
 msgid "Left"
 msgstr "چپ"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:118 src/prefs/TrayPage.js:25
 msgid "Right"
 msgstr "راست"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/batteryWidgetSettings.ui:119
 msgid "Below"
-msgstr ""
+msgstr "زیر"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:124
+#: src/bluetooth/ui/batteryWidgetSettings.ui:131
 msgid "Symbolic"
 msgstr "دارای نماد"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:125
+#: src/bluetooth/ui/batteryWidgetSettings.ui:132
 msgid "Colored"
 msgstr "رنگی"
 
+#: src/bluetooth/ui/batteryWidgetSettings.ui:126
+#: src/bluetooth/ui/batteryWidgetSettings.ui:133
 msgid "Customized"
 msgstr "سفارشی کردن"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:5
+#: src/bluetooth/ui/budslinkCompanion.ui:9 src/prefs/BluetoothPage.js:42
+msgid "BudsLink Companion"
+msgstr "BudsLink Companion"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:16
+msgid "Enable BudsLink integration"
+msgstr "به کار انداختن یکپارچگی با BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:17
+msgid ""
+"Acts as a Companion with the BudsLink app, which runs in the background to "
+"provide additional features for supported headphones and earbuds"
+msgstr ""
+"همراه کارهٔ BudsLink است که در پس‌زمینه اجرا می‌شود تا ویژگی‌های بیش‌تری برای "
+"هدفون‌ها و گوشی‌های پشتیبانی‌شده فراهم کند"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:22
+msgid "Disable Google Fast Pair Services"
+msgstr "از کار انداختن خدمات Google Fast Pair"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:23
+msgid ""
+"Some devices support Google Fast Pair but do not report battery levels. "
+"Disable GFPS detection to use BlueZ battery reporting instead."
+msgstr ""
+"برخی دستگاه‌ها از Google Fast Pair پشتیبانی می‌کنند ولی مقدار باتری را گزارش "
+"نمی‌دهند. تشخیص GFPS را از کار بیندازید تا به جایش از گزارش باتری BlueZ "
+"استفاده شود."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:28
+msgid "Hide from Background Apps"
+msgstr "نهفتن از کاره‌های پس‌زمینه"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:29
+msgid "Hide BudsLink from the GNOME Background Apps list"
+msgstr "نهفتن BudsLink از سیاههٔ کاره‌های پس‌زمینهٔ GNOME"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:37
+msgid "Installation Status"
+msgstr "وضعیت نصب"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:46
+msgid "BudsLink Installation Status"
+msgstr "وضعیت نصب BudsLink"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:55
+msgid "BudsLink on Flathub"
+msgstr "‏BudsLink در Flathub"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/budslinkCompanion.ui:67
+msgid "BudsLink Documentation"
+msgstr "مستندات BudsLink"
+
+#: src/bluetooth/ui/device.ui:5 src/prefs/BluetoothPage.js:39
 msgid "Device"
 msgstr "دستگاه"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/device.ui:9 src/bluetooth/ui/gattBas.ui:30
+#: src/bluetooth/ui/upowerDevices.ui:20
+msgid "Configuration by Device"
+msgstr "پیکربندی بر پایهٔ دستگاه"
+
+#: src/bluetooth/ui/device.ui:10 src/bluetooth/ui/upowerDevices.ui:21
+msgid "Note: General settings override device-specific settings"
+msgstr "نکته: تنظیمات عمومی ، تنظیمات منحصر به دستگاه را تغییر می دهد"
+
+#: src/bluetooth/ui/device.ui:13
 msgid "No Bluetooth device paired!"
 msgstr "هیچ دستگاه بلوتوثی جفت نشده!"
 
-msgid "About"
-msgstr "درباره"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:16
+msgid "Experimental"
+msgstr "آزمایشی"
 
-msgid "Read me"
-msgstr "مرا بخوان"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:19
+msgid "Battery Service (BAS) Settings"
+msgstr "تنظیمات خدمت باتری (BAS)"
 
-msgid "Report an Issue"
-msgstr "گزارش مشکل"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:22
+msgid "Enable GATT Battery Service Reporting"
+msgstr "به کار انداختن گزارش خدمت باتری GATT"
 
-msgid "Translations"
-msgstr "ترجمه ها"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:23
+msgid ""
+"Display battery levels for Bluetooth devices using the GATT Battery Service "
+"(BAS)."
+msgstr "نمایش مقدار باتری دستگاه‌های بلوتوث با خدمت باتری GATT ‏(BAS)."
 
-msgid "View sources on Github"
-msgstr "منابع را در گیت هاب ببینید"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/gattBas.ui:33
+msgid "No compatible device paired!"
+msgstr "هیچ دستگاه سازگاری جفت نشده!"
 
-msgid "Legal"
-msgstr "حقوقی"
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:9
+msgid "Bluetooth System Indicator Settings"
+msgstr "تنظیمات شاخص سامانهٔ بلوتوث"
 
-msgid "Weblate"
-msgstr "Weblate"
+#: src/bluetooth/ui/indicator.ui:12
+msgid "Bluetooth Connection Status Indicator"
+msgstr "شاخص وضعیت اتصال بلوتوث"
 
-msgid "Online Tutorials"
-msgstr "دوره های آنلاین"
+#: src/bluetooth/ui/indicator.ui:13
+msgid ""
+"Hide conditionally: Displayed only when no other bluetooth related "
+"indicators are present"
+msgstr ""
+"مخفی کردن شرطی: فقط وقتی نشان بده که هیچ شاخص بلوتوثی مربوط وجود نداشته باشد"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:27
+msgid "Battery Indicator Settings"
+msgstr "تنظیمات شاخص باتری"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:30
+msgid "Choose Indicator mode"
+msgstr "گزینش حالت شاخص"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:31
+msgid ""
+"Off: No battery indicator.\n"
+"System Indicator: Battery icon in top bar.\n"
+"Panel Button: Battery icon with menu."
+msgstr ""
+"خاموش: بدون شاخص باتری.\n"
+"شاخص سامانه: نماد باتری در نوار بالایی.\n"
+"دکمهٔ تابلو: نماد باتری با فهرست."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:45
+msgid "Panel Button Mode"
+msgstr "حالت دکمهٔ تابلو"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:48
+msgid "Panel button indicator mode."
+msgstr "حالت شاخص دکمهٔ تابلو."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:49
+msgid "On: Show one selected device. Off: Show all devices"
+msgstr "روشن: نمایش یک دستگاه گزیده. خاموش: نمایش همهٔ دستگاه‌ها"
+
+#: src/bluetooth/ui/indicator.ui:56
+msgid "Indicator Settings"
+msgstr "تنظیمات شاخص"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:59
+msgid "Show Multiple Battery Indicators per Device"
+msgstr "نمایش چند شاخص باتری برای هر دستگاه"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:60
+msgid ""
+"For devices with multiple batteries, when enabled, shows a separate "
+"indicator for each battery. When disabled, shows a single indicator "
+"representing the most critical (lowest) battery level of the device."
+msgstr ""
+"برای دستگاه‌هایی با چند باتری: اگر به کار بیفتد برای هر باتری شاخصی جدا نشان "
+"می‌دهد. اگر از کار بیفتد یک شاخص با بحرانی‌ترین (کم‌ترین) مقدار باتری دستگاه "
+"نشان می‌دهد."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:67
+msgid "Show Popup on Hover"
+msgstr "نمایش واشو هنگام درنگ اشاره‌گر"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:70
+msgid "Show Detailed Info on Hover"
+msgstr "نمایش اطّلاعات مفصّل هنگام درنگ اشاره‌گر"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:71
+msgid ""
+"Displays a popup with battery info and controls when the mouse pointer "
+"hovers over the indicator for a custom delay"
+msgstr ""
+"وقتی اشاره‌گر موشی به مدّت دلخواه روی شاخص بماند، واشویی با اطّلاعات باتری و "
+"واپایش‌ها نشان می‌دهد"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:76
+msgid "Hover Activation Delay"
+msgstr "تأخیر فعّال‌سازی درنگ"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:77
+msgid ""
+"Specify the number of seconds the mouse must hover over the indicator before "
+"detailed information is displayed."
+msgstr ""
+"تعیین شمار ثانیه‌هایی که موشی باید روی شاخص بماند تا اطّلاعات مفصّل نشان داده "
+"شود."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:95
+msgid "Tooltips"
+msgstr "راهنمای ابزارها"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:98
+msgid "Enable tooltips"
+msgstr "به کار انداختن راهنمای ابزارها"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:99
+msgid "Show tooltips when hovering over unlabeled buttons"
+msgstr "نمایش راهنما هنگام درنگ روی دکمه‌های بی‌برچسب"
+
+#: src/bluetooth/ui/indicator.ui:107
+msgid "Default Behaviour"
+msgstr "رفتار پیش فرض"
+
+#: src/bluetooth/ui/indicator.ui:108
+msgid "Hide Always"
+msgstr "همیشه مخفی"
+
+#: src/bluetooth/ui/indicator.ui:109
+msgid "Hide Conditionally"
+msgstr "مخفی کردن شرطی"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:114
+msgid "Off"
+msgstr "خاموش"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:115
+msgid "System Tray"
+msgstr "سینی سامانه"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/indicator.ui:116
+msgid "Panel Button"
+msgstr "دکمهٔ تابلو"
+
+#: src/bluetooth/ui/quickSettings.ui:9
 msgid "Note!"
 msgstr "یادداشت!"
 
+#: src/bluetooth/ui/quickSettings.ui:17
 msgid "Quick Menu Settings"
 msgstr "تنظیمات منوی سریع"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:20
 msgid "Modify Bluetooth device menu"
-msgstr ""
+msgstr "تغییر فهرست دستگاه‌های بلوتوث"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:21
 msgid "Add battery information and device controls to the menu"
-msgstr ""
+msgstr "افزودن اطّلاعات باتری و واپایش‌های دستگاه به فهرست"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:26
 msgid "Enable popup submenu widget mode"
-msgstr ""
+msgstr "به کار انداختن حالت ویجت زیرفهرست واشو"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:27
 msgid ""
 "Adds a submenu that displays battery levels and other controls (ANC) if "
 "available"
 msgstr ""
+"زیرفهرستی می‌افزاید که مقدار باتری و دیگر واپایش‌ها (ANC) را در صورت وجود نشان "
+"می‌دهد"
 
+#: src/bluetooth/ui/quickSettings.ui:32
 msgid "Show battery icon for Bluetooth devices"
 msgstr "نمایش نماد باتری برای دستگاه های بلوتوثی"
 
+#: src/bluetooth/ui/quickSettings.ui:33
 msgid "Displays an icon in the popup menu for Bluetooth device battery level"
 msgstr "نمایش نماد در منو آبشاری برای مقدار باتری دستگاه بلوتوثی"
 
+#: src/bluetooth/ui/quickSettings.ui:38
 msgid "Show Bluetooth device battery percentage"
 msgstr "نمایش درصد باتری دستگاه بلوتوثی"
 
+#: src/bluetooth/ui/quickSettings.ui:39
 msgid "Displays Bluetooth device battery level percentage in text"
 msgstr "نمایش مقدار باتری دستگاه بلوتوثی به صورت درصد متنی"
 
+#: src/bluetooth/ui/quickSettings.ui:44
 msgid "Display battery level icon before text"
 msgstr "نمایش نماد مقدار باتری قبل از متن"
 
+#: src/bluetooth/ui/quickSettings.ui:45
 msgid "Swaps position of battery level icon and percentage text"
 msgstr "جابه جایی موقعیت نماد مقدار باتری و درصد متنی"
 
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/quickSettings.ui:52
 msgid "Sort By History"
-msgstr ""
+msgstr "چینش بر پایهٔ تاریخچه"
 
+#: src/bluetooth/ui/quickSettings.ui:55
 msgid "Sort devices by connection history"
 msgstr "مرتب کردن برا اساس تاریخچه اتصال"
 
+#: src/bluetooth/ui/quickSettings.ui:56
 msgid ""
 "Enable to sort devices by connection history, or disable to sort by "
 "connection status and alias"
@@ -451,186 +819,94 @@ msgstr ""
 "فعالسازی مرتب کردن دستگاه ها بر اساس تاریخچه اتصال یا غیر فعال سازی مرتب "
 "کردن بر اساس وضعیت و الیاس"
 
-msgid "Bluetooth System Indicator Settings"
-msgstr ""
-
-msgid "Bluetooth Connection Status Indicator"
-msgstr "شاخص وضعیت اتصال بلوتوث"
-
-msgid ""
-"Hide conditionally: Displayed only when no other bluetooth related "
-"indicators are present"
-msgstr ""
-"مخفی کردن شرطی: فقط وقتی نشان بده که هیچ شاخص بلوتوثی مربوط وجود نداشته باشد"
-
-msgid "Battery Indicator Settings"
-msgstr ""
-
-msgid "Choose Indicator mode"
-msgstr ""
-
-msgid ""
-"Off: No battery indicator.\n"
-"System Indicator: Battery icon in top bar.\n"
-"Panel Button: Battery icon with menu."
-msgstr ""
-
-msgid "Panel Button Mode"
-msgstr ""
-
-msgid "Panel button indicator mode."
-msgstr ""
-
-msgid "On: Show one selected device. Off: Show all devices"
-msgstr ""
-
-msgid "Indicator Settings"
-msgstr "تنظیمات شاخص"
-
-msgid "Show Multiple Battery Indicators per Device"
-msgstr ""
-
-msgid ""
-"For devices with multiple batteries, when enabled, shows a separate "
-"indicator for each battery. When disabled, shows a single indicator "
-"representing the most critical (lowest) battery level of the device."
-msgstr ""
-
-msgid "Show Popup on Hover"
-msgstr ""
-
-msgid "Show Detailed Info on Hover"
-msgstr ""
-
-msgid ""
-"Displays a popup with battery info and controls when the mouse pointer "
-"hovers over the indicator for a custom delay"
-msgstr ""
-
-msgid "Hover Activation Delay"
-msgstr ""
-
-msgid ""
-"Specify the number of seconds the mouse must hover over the indicator before "
-"detailed information is displayed."
-msgstr ""
-
-msgid "Tooltips"
-msgstr ""
-
-msgid "Enable tooltips"
-msgstr ""
-
-msgid "Show tooltips when hovering over unlabeled buttons"
-msgstr ""
-
-msgid "Default Behaviour"
-msgstr "رفتار پیش فرض"
-
-msgid "Hide Always"
-msgstr "همیشه مخفی"
-
-msgid "Hide Conditionally"
-msgstr "مخفی کردن شرطی"
-
-msgid "Off"
-msgstr ""
-
-msgid "System Tray"
-msgstr ""
-
-msgid "Panel Button"
-msgstr ""
+#: src/bluetooth/ui/upowerDevices.ui:5 src/prefs/BluetoothPage.js:40
+msgid "UPower"
+msgstr "UPower"
 
 # Machine translation, not reviewed.
-msgid "BudsLink Companion"
-msgstr "BudsLink Companion"
-
-msgid "Enable BudsLink integration"
-msgstr ""
-
-msgid ""
-"Acts as a Companion with the BudsLink app, which runs in the background to "
-"provide additional features for supported headphones and earbuds"
-msgstr ""
-
-msgid "Hide from Background Apps"
-msgstr ""
-
-msgid "Hide BudsLink from the GNOME Background Apps list"
-msgstr ""
-
-msgid "Installation Status"
-msgstr ""
-
-msgid "BudsLink Installation Status"
-msgstr ""
-
-msgid "BudsLink on Flathub"
-msgstr ""
-
-msgid "BudsLink Documentation"
-msgstr ""
-
-msgid "Experimental"
-msgstr ""
-
-msgid "Battery Service (BAS) Settings"
-msgstr ""
-
-msgid "Enable GATT Battery Service Reporting"
-msgstr ""
-
-msgid ""
-"Display battery levels for Bluetooth devices using the GATT Battery Service "
-"(BAS)."
-msgstr ""
-
-msgid "No compatible device paired!"
-msgstr ""
+#: src/bluetooth/ui/upowerDevices.ui:9
+msgid "Enable UPower Devices"
+msgstr "به کار انداختن دستگاه‌های UPower"
 
 # Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:12
+msgid "Enable indicator for UPower devices"
+msgstr "به کار انداختن شاخص برای دستگاه‌های UPower"
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:13
+msgid ""
+"Certain UPower devices, such as 2.4GHz wireless mouse, keyboard, etc, can "
+"report battery levels if supported by the kernel or third-party drivers. "
+"Enable this option to display their battery status in the GNOME system tray."
+msgstr ""
+"برخی دستگاه‌های UPower، مانند موشی و صفحه‌کلید بی‌سیم ۲٫۴ گیگاهرتز، در صورت "
+"پشتیبانی هسته یا راه‌اندازهای سوم‌شخص می‌توانند مقدار باتری را گزارش دهند. این "
+"گزینه را به کار بیندازید تا وضعیت باتریشان در سینی سامانهٔ GNOME نشان داده "
+"شود."
+
+# Machine translation, not reviewed.
+#: src/bluetooth/ui/upowerDevices.ui:24
+msgid "No compatible device found!"
+msgstr "هیچ دستگاه سازگاری پیدا نشد!"
+
+# Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:31
 msgid "Tray icons. By Jonas Kümmerlin, Marco Trevisan and many other authors"
 msgstr ""
 "نقشک‌های سینی. از Jonas Kümmerlin، Marco Trevisan و نویسندگان بسیار دیگر"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:36
 msgid "Bluetooth battery levels. By maniacx and contributors"
 msgstr "سطح باتری بلوتوث. از maniacx و مشارکت‌کنندگان"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:41
 msgid "Hiding the bar. By Thomas Vogt, Mathieu Lutfy and contributors"
 msgstr "پنهان کردن نوار. از Thomas Vogt، Mathieu Lutfy و مشارکت‌کنندگان"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:46
 msgid "The idea of the see-through bar. By Enrico Sorio"
 msgstr "ایدهٔ نوار شفاف. از Enrico Sorio"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:51
 msgid "The widgets of this settings window, by way of Tare Dock. By NarkAgni"
 msgstr "اجزای این پنجرهٔ تنظیمات، از راه Tare Dock. از NarkAgni"
 
+#: src/prefs/AboutPage.js:59
+msgid "About"
+msgstr "درباره"
+
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:79
 msgid "Links"
 msgstr "پیوندها"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:82
 msgid "GitHub Repository"
 msgstr "مخزن گیت‌هاب"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:89
 msgid "Credits"
 msgstr "قدردانی"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:90
 msgid "Tare Topbar joins the work of these projects into one extension"
 msgstr "Tare Topbar کار این پروژه‌ها را در یک افزونه گرد می‌آورد"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:98
 msgid "Disclaimer"
 msgstr "سلب مسئولیت"
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:99
 msgid ""
 "Tare Topbar is an independent open-source project. The projects above do not "
 "support it: report problems with Tare Topbar to Tare Topbar."
@@ -639,239 +915,358 @@ msgstr ""
 "نمی‌کنند: مشکلات Tare Topbar را به Tare Topbar گزارش کنید."
 
 # Machine translation, not reviewed.
+#: src/prefs/AboutPage.js:126
 msgid ""
 "A see-through top bar that hides, with tray icons and Bluetooth battery "
 "levels"
 msgstr "نوار بالایی شفافی که پنهان می‌شود، با نقشک‌های سینی و سطح باتری بلوتوث"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "Groups"
 msgstr "گروه‌ها"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:19
 msgid "The bar is clear, with a background behind each group of items"
 msgstr "نوار شفاف است و پشت هر گروه از موارد پس‌زمینه‌ای دارد"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "Whole Bar"
 msgstr "کل نوار"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:20
 msgid "The bar is tinted from edge to edge"
 msgstr "نوار از لبه تا لبه رنگی است"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:28 src/prefs/BluetoothPage.js:68
 msgid "Look"
 msgstr "ظاهر"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:33
 msgid "See-Through Top Bar"
 msgstr "نوار بالایی شفاف"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:34
 msgid "The wallpaper shows through, behind the items or behind the whole bar"
 msgstr "کاغذدیواری از پشت موارد یا از پشت کل نوار دیده می‌شود"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:36
 msgid "Background"
 msgstr "پس‌زمینه"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:38
 msgid "Behind"
 msgstr "پشتِ"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:45
 msgid "Match What Is Behind"
 msgstr "هماهنگی با آنچه پشت آن است"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:46
 msgid ""
 "The background takes the main colour of the window or wallpaper behind it"
 msgstr "پس‌زمینه رنگ اصلی پنجره یا کاغذدیواری پشت خود را می‌گیرد"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:47
 msgid "Colour"
 msgstr "رنگ"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:48
 msgid "Black suits most wallpapers"
 msgstr "سیاه به بیشتر کاغذدیواری‌ها می‌آید"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:50 src/prefs/TrayPage.js:56
+msgid "Opacity"
+msgstr "ماتی"
+
+# Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:51
 msgid "0% shows only the wallpaper, 100% is a solid colour"
 msgstr "۰٪ فقط کاغذدیواری را نشان می‌دهد، ۱۰۰٪ رنگ یکدست است"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:52
 msgid "Corner Radius"
 msgstr "شعاع گوشه‌ها"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:57 src/prefs/HidingPage.js:41
 msgid "Windows"
 msgstr "پنجره‌ها"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:60
 msgid "Fill the Bar Under Windows"
 msgstr "پر کردن نوار کنار پنجره‌ها"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:61
 msgid "When a window reaches the bar, such as a maximized one"
 msgstr "وقتی پنجره‌ای به نوار می‌رسد، مانند پنجرهٔ بیشینه‌شده"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:62
 msgid "Opacity Under Windows"
 msgstr "ماتی کنار پنجره‌ها"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:65 src/prefs/HidingPage.js:72
 msgid "Overview"
 msgstr "نمای کلی"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:66
 msgid "Same Look in the Overview"
 msgstr "همان ظاهر در نمای کلی"
 
 # Machine translation, not reviewed.
+#: src/prefs/AppearancePage.js:67
 msgid "Off: the overview shows the bar the way GNOME draws it there"
 msgstr "خاموش: نمای کلی نوار را همان‌گونه که گنوم آنجا می‌کشد نشان می‌دهد"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:33
 msgid "Battery levels in the Bluetooth menu of Quick Settings"
 msgstr "سطح باتری در فهرست بلوتوث تنظیمات سریع"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:34
 msgid "Battery levels in the bar"
 msgstr "سطح باتری در نوار"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:35
 msgid "Shape, size and colours of the battery icons"
 msgstr "شکل، اندازه و رنگ نقشک‌های باتری"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:39
 msgid "Choose the icon of each paired device, or leave one out"
 msgstr "نقشک هر دستگاه جفت‌شده را برگزینید یا یکی را کنار بگذارید"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:40
 msgid "Mice, keyboards and controllers that report their battery to the system"
 msgstr "موشی‌ها، صفحه‌کلیدها و دسته‌هایی که باتری خود را به سامانه گزارش می‌دهند"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:41
 msgid "Devices that report their battery over Bluetooth Low Energy"
 msgstr "دستگاه‌هایی که باتری خود را با Bluetooth Low Energy گزارش می‌دهند"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:42
 msgid "Earbuds with a level for each bud and the case"
 msgstr "گوشی‌هایی با سطح جداگانه برای هر گوشی و جعبه"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:53
 msgid "Bluetooth"
 msgstr "بلوتوث"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:58
 msgid "Bluetooth Battery Levels"
 msgstr "سطح باتری بلوتوث"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:59
 msgid "See how much battery your headphones, mouse or keyboard have left"
 msgstr "ببینید هدفون، موشی یا صفحه‌کلیدتان چقدر باتری دارد"
 
 # Machine translation, not reviewed.
+#: src/prefs/BluetoothPage.js:69
 msgid "Devices"
 msgstr "دستگاه‌ها"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:28
 msgid "Stays"
 msgstr "می‌ماند"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:33
 msgid "Hiding"
 msgstr "پنهان‌سازی"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:38
 msgid "Hide the Top Bar"
 msgstr "پنهان کردن نوار بالا"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:39
 msgid "The bar slides away and gives its space to your windows"
 msgstr "نوار کنار می‌رود و جایش را به پنجره‌های شما می‌دهد"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:41
 msgid "When the bar steps out of the way"
 msgstr "نوار کی کنار می‌رود"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:44
+msgid "Only hide panel when a window takes the space"
+msgstr "پنهان کردن نوار فقط وقتی پنجره‌ای جای آن را می‌گیرد"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:45
 msgid "Off: the bar is always hidden"
 msgstr "خاموش: نوار همیشه پنهان است"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:47
+msgid "Only when the active window takes the space"
+msgstr "فقط وقتی پنجرهٔ فعال جا را می‌گیرد"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "Screen Edge"
 msgstr "لبهٔ صفحه"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:51
 msgid "What brings the bar back"
 msgstr "چه چیزی نوار را برمی‌گرداند"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:54
+msgid "Show panel when mouse approaches edge of the screen"
+msgstr "نمایش نوار وقتی موشی به لبهٔ صفحه نزدیک می‌شود"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:58
+msgid "In the above case, also show panel when fullscreen"
+msgstr "در این حالت، نوار در تمام‌صفحه هم نشان داده شود"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:60
+msgid "In the above case show overview, too"
+msgstr "در این حالت، نمای کلی هم نشان داده شود"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:61
 msgid "Edge Push"
 msgstr "فشار به لبه"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:62
 msgid "How hard the pointer has to push against the edge"
 msgstr "نشانگر باید با چه نیرویی به لبه فشار بیاورد"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:64
 msgid "Edge Push Time"
 msgstr "زمان فشار به لبه"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:65
 msgid "The push has to happen within this time"
 msgstr "فشار باید در این مدت رخ دهد"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:70
+msgid "Keep hot corner sensitive, even in hidden state"
+msgstr "حساس ماندن گوشهٔ داغ، حتی هنگام پنهان بودن نوار"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:74
+msgid "Show panel in overview"
+msgstr "نمایش نوار در نمای کلی"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:76
+msgid "Keep round corners when top bar is hidden"
+msgstr "نگه داشتن گوشه‌های گرد هنگام پنهان بودن نوار بالا"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:77
 msgid "For themes that draw rounded screen corners under the bar"
 msgstr "برای زمینه‌هایی که زیر نوار گوشه‌های گرد برای صفحه می‌کشند"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:79
+msgid "Animation"
+msgstr "پویانمایی"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:81
 msgid "Slide at the Screen Edge"
 msgstr "لغزش در لبهٔ صفحه"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:83
 msgid "Slide for the Overview"
 msgstr "لغزش برای نمای کلی"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:86
+msgid "Keyboard shortcuts"
+msgstr "میان‌برهای صفحه‌کلید"
+
+# Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "Show the Bar"
 msgstr "نمایش نوار"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:89
 msgid "A key combination that brings the bar back"
 msgstr "ترکیب کلیدی که نوار را برمی‌گرداند"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:90
 msgid "Hides Again After"
 msgstr "پنهان شدن دوباره پس از"
 
 # Machine translation, not reviewed.
+#: src/prefs/HidingPage.js:93
+msgid "Pressing the shortcut again rehides the panel"
+msgstr "فشار دوبارهٔ میان‌بر نوار را پنهان می‌کند"
+
+# Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:37
 msgid "Turn It Off"
 msgstr "خاموشش کنید"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:50
+#, javascript-format
 msgid "%s is still on"
 msgstr "%s هنوز روشن است"
 
 # Machine translation, not reviewed.
+#: src/prefs/ModuleSwitch.js:51
 msgid ""
 "It does the same job, so this part of Tare Topbar waits until you turn it off"
 msgstr ""
 "همان کار را می‌کند، پس این بخش از Tare Topbar منتظر می‌ماند تا آن را خاموش کنید"
 
 # Machine translation, not reviewed.
+#: src/prefs/ResetButtons.js:45
 msgid "Reset all in this group"
 msgstr "بازنشانی همهٔ موارد این گروه"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:38
 msgid "Set Shortcut"
 msgstr "تنظیم میان‌بر"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:56
 msgid ""
 "Press a key combination, e.g. Super+Alt+T\n"
 "Esc cancels, Backspace clears"
@@ -880,137 +1275,122 @@ msgstr ""
 "Esc لغو می‌کند، Backspace پاک می‌کند"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:92
 msgid "None"
 msgstr "هیچ‌کدام"
 
 # Machine translation, not reviewed.
+#: src/prefs/ShortcutRow.js:96
 msgid "Remove shortcut"
 msgstr "برداشتن میان‌بر"
 
 # Machine translation, not reviewed.
-msgid "Automatic"
-msgstr "خودکار"
-
-# Machine translation, not reviewed.
-msgid "Tray"
-msgstr "سینی"
-
-# Machine translation, not reviewed.
-msgid "Tray Icons"
-msgstr "نقشک‌های سینی"
-
-# Machine translation, not reviewed.
-msgid "Apps that keep running in the background show their icon in the bar"
-msgstr "برنامه‌هایی که در پس‌زمینه اجرا می‌مانند، نقشک خود را در نوار نشان می‌دهند"
-
-# Machine translation, not reviewed.
-msgid "Icons"
-msgstr "نقشک‌ها"
-
-# Machine translation, not reviewed.
-msgid "Icon Look"
-msgstr "ظاهر نقشک‌ها"
-
-# Machine translation, not reviewed.
-msgid "100% makes every icon grey"
-msgstr "۱۰۰٪ همهٔ نقشک‌ها را خاکستری می‌کند"
-
-# Machine translation, not reviewed.
-msgid "Give the tray icon of an app another icon"
-msgstr "به نقشک سینی یک برنامه نقشک دیگری بدهید"
-
-# Machine translation, not reviewed.
-msgid "Opacity"
-msgstr "ماتی"
-
-# Machine translation, not reviewed.
-msgid "Only hide panel when a window takes the space"
-msgstr "پنهان کردن نوار فقط وقتی پنجره‌ای جای آن را می‌گیرد"
-
-# Machine translation, not reviewed.
-msgid "Only when the active window takes the space"
-msgstr "فقط وقتی پنجرهٔ فعال جا را می‌گیرد"
-
-# Machine translation, not reviewed.
-msgid "Show panel when mouse approaches edge of the screen"
-msgstr "نمایش نوار وقتی موشی به لبهٔ صفحه نزدیک می‌شود"
-
-# Machine translation, not reviewed.
-msgid "In the above case, also show panel when fullscreen"
-msgstr "در این حالت، نوار در تمام‌صفحه هم نشان داده شود"
-
-# Machine translation, not reviewed.
-msgid "In the above case show overview, too"
-msgstr "در این حالت، نمای کلی هم نشان داده شود"
-
-# Machine translation, not reviewed.
-msgid "Keep hot corner sensitive, even in hidden state"
-msgstr "حساس ماندن گوشهٔ داغ، حتی هنگام پنهان بودن نوار"
-
-# Machine translation, not reviewed.
-msgid "Show panel in overview"
-msgstr "نمایش نوار در نمای کلی"
-
-# Machine translation, not reviewed.
-msgid "Keep round corners when top bar is hidden"
-msgstr "نگه داشتن گوشه‌های گرد هنگام پنهان بودن نوار بالا"
-
-# Machine translation, not reviewed.
-msgid "Animation"
-msgstr "پویانمایی"
-
-# Machine translation, not reviewed.
-msgid "Keyboard shortcuts"
-msgstr "میان‌برهای صفحه‌کلید"
-
-# Machine translation, not reviewed.
-msgid "Pressing the shortcut again rehides the panel"
-msgstr "فشار دوبارهٔ میان‌بر نوار را پنهان می‌کند"
-
-# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:24
 msgid "Center"
 msgstr "وسط"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:29
+msgid "Automatic"
+msgstr "خودکار"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:36
+msgid "Tray"
+msgstr "سینی"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:41
+msgid "Tray Icons"
+msgstr "نقشک‌های سینی"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:42
+msgid "Apps that keep running in the background show their icon in the bar"
+msgstr "برنامه‌هایی که در پس‌زمینه اجرا می‌مانند، نقشک خود را در نوار نشان می‌دهند"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:44
+msgid "Icons"
+msgstr "نقشک‌ها"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:46
 msgid "Tray Horizontal Alignment"
 msgstr "تراز افقی سینی"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Compact Mode"
 msgstr "حالت فشرده"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:48
 msgid "Puts tray indicators closer together"
 msgstr "نشانگرهای سینی را به هم نزدیک‌تر می‌کند"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Enable Legacy Tray Icons support"
 msgstr "به کار انداختن پشتیبانی نقشک‌های قدیمی سینی"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:50
 msgid "Add X11 legacy tray icons to the panel area"
 msgstr "نقشک‌های قدیمی سینی X11 را به نوار می‌افزاید"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:52
+msgid "Icon Look"
+msgstr "ظاهر نقشک‌ها"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:54
 msgid "Icon Size"
 msgstr "اندازهٔ نقشک"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:58
 msgid "Desaturation"
 msgstr "کاهش اشباع"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:59
+msgid "100% makes every icon grey"
+msgstr "۱۰۰٪ همهٔ نقشک‌ها را خاکستری می‌کند"
+
+# Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:60
 msgid "Brightness"
 msgstr "روشنایی"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:62
 msgid "Contrast"
 msgstr "سایه‌روشن"
 
 # Machine translation, not reviewed.
+#: src/prefs/TrayPage.js:65 src/prefs/TrayPage.js:67
+#: src/tray/preferences/customIconPage.js:88
 msgid "Custom Icons"
 msgstr "نقشک‌های سفارشی"
 
 # Machine translation, not reviewed.
-msgid "Charging"
-msgstr "در حال شارژ شدن"
+#: src/prefs/TrayPage.js:68
+msgid "Give the tray icon of an app another icon"
+msgstr "به نقشک سینی یک برنامه نقشک دیگری بدهید"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:130
+msgid "Indicator ID"
+msgstr "شناسهٔ شاخص"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:131
+msgid "Icon Name"
+msgstr "نام نماد"
+
+# Machine translation, not reviewed.
+#: src/tray/preferences/customIconPage.js:132
+msgid "Attention Icon Name"
+msgstr "نام نماد توجّه"

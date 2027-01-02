@@ -3,6 +3,8 @@
 set -euo pipefail
 
 packages=(
+	appstream
+	desktop-file-utils
 	gettext
 	gjs
 	libglib2.0-bin
