@@ -7,7 +7,7 @@
 <p>The top bar of tare-OS, for GNOME Shell.<br>
 Four top-bar extensions joined into one, with one settings window.</p>
 
-<a href="https://github.com/tare-OS/tare-topbar/releases"><img src="https://img.shields.io/badge/GNOME_Shell-46_to_51-4A86CF?style=flat-square&logo=gnome&logoColor=white" alt="GNOME Shell 46 to 51"></a>
+<a href="https://github.com/tare-OS/tare-topbar/releases"><img src="https://img.shields.io/badge/GNOME_Shell-51-4A86CF?style=flat-square&logo=gnome&logoColor=white" alt="GNOME Shell 51"></a>
 <a href="https://github.com/tare-OS/tare-topbar/releases"><img src="https://img.shields.io/github/v/release/tare-OS/tare-topbar?style=flat-square" alt="Latest release"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL_v3-blue.svg?style=flat-square" alt="GPL-3.0 license"></a>
 
@@ -64,7 +64,7 @@ Two kinds of test check a change. The unit tests (`make test`) check the code th
 
 ## Installation
 
-Tare Topbar needs GNOME Shell 46 or newer.
+Tare Topbar needs GNOME Shell 51.
 
 ### Before you install
 
