@@ -9,7 +9,7 @@ Four top-bar extensions joined into one, with one settings window.</p>
 
 <a href="https://github.com/tare-OS/tare-topbar/releases"><img src="https://img.shields.io/badge/GNOME_Shell-51-4A86CF?style=flat-square&logo=gnome&logoColor=white" alt="GNOME Shell 51"></a>
 <a href="https://github.com/tare-OS/tare-topbar/releases"><img src="https://img.shields.io/github/v/release/tare-OS/tare-topbar?style=flat-square" alt="Latest release"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL_v3-blue.svg?style=flat-square" alt="GPL-3.0 license"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL_v3_or_later-blue.svg?style=flat-square" alt="GPL-3.0-or-later license"></a>
 
 <p>
 <a href="#what-it-does"><b>What it does</b></a> &nbsp;·&nbsp;
@@ -266,5 +266,5 @@ Tare Topbar joins the work of these projects. Their authors keep the copyright o
 <a href="NOTICE">NOTICE</a> has the details.
 
 <div align="center">
-<sub>Released under the <a href="LICENSE">GPL-3.0 license</a></sub>
+<sub>Released under the <a href="LICENSE">GNU General Public License</a>, version 3 or any later version</sub>
 </div>
