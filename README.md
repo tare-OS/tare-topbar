@@ -132,7 +132,7 @@ journalctl -b -o cat /usr/bin/gnome-shell
 
 ### Security problems
 
-Please don't report a security problem in a public issue. Use GitHub's <a href="https://github.com/tare-OS/tare-topbar/security/advisories/new">private vulnerability reporting</a>, so that only the maintainer sees the report until a fixed release is out. <a href="SECURITY.md">SECURITY.md</a> says what to put in it.
+Please don't report a security problem in a public issue. Use GitHub's <a href="https://github.com/tare-OS/tare-topbar/security/advisories/new">private vulnerability reporting</a>, so that only the maintainer sees the report until a fixed release is out. <a href="https://github.com/tare-OS/.github/blob/main/SECURITY.md">SECURITY.md</a> says what to put in it.
 
 ## Memory
 
